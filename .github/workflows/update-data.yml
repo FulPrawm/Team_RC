@@ -1,0 +1,73 @@
+# Baixa da Audace (crono.audacetech.com.br) o volta a volta das sessões novas, os grids, os
+# resultados e os campeonatos, e abre (ou atualiza) um pull request com o que mudou.
+# Nada entra no app sem o merge do pull request.
+#
+# Para rodar na hora: aba Actions › "Atualizar dados da Audace" › Run workflow.
+# Requer em Settings › Actions › General › Workflow permissions:
+#   "Allow GitHub Actions to create and approve pull requests".
+
+name: Atualizar dados da Audace
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 1 * * *'      # todo dia às 22:30 (horário de Brasília)
+    - cron: '30 17 * * 0,6'   # sábado e domingo também às 14:30 (horário de Brasília)
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BRANCH: dados-audace
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependências
+        run: pip install pandas openpyxl pdfplumber
+
+      - name: Baixar e converter os dados da Audace
+        run: python tools/update_official_data.py --summary "$RUNNER_TEMP/resumo.md"
+
+      - name: Abrir ou atualizar o pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain -- Data)" ]; then
+            echo "Nada novo na Audace."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add -A Data
+          git commit -m "Dados da Audace atualizados em $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M')"
+          git push --force origin "$BRANCH"
+
+          title="Dados novos da Audace"
+          if grep -q '⚠️' "$RUNNER_TEMP/resumo.md"; then title="$title (conferir avisos)"; fi
+          {
+            cat "$RUNNER_TEMP/resumo.md"
+            echo
+            echo "Gerado automaticamente pelo workflow **Atualizar dados da Audace** em $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M'). Confira e faça o merge para o app usar os dados novos."
+          } > "$RUNNER_TEMP/body.md"
+
+          pr=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+            echo "Pull request #$pr atualizado."
+          else
+            gh pr create --base main --head "$BRANCH" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          fi
