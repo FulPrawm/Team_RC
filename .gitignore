@@ -1,0 +1,6 @@
+# Streamlit secrets (app password) — set them in Streamlit Cloud › App settings › Secrets
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc

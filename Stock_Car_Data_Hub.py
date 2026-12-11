@@ -1,42 +1,13 @@
 import os
 import streamlit as st
 
+from auth import require_password
+
 # ======================================
-# Password Gate
+# Password Gate (password in st.secrets["app_password"])
 # ======================================
 
-def _check_password() -> bool:
-    """Returns True if the user has entered the correct password."""
-
-    def _submit():
-        if st.session_state["pwd_input"] == "Meinharc#01":
-            st.session_state["authenticated"] = True
-        else:
-            st.session_state["auth_error"] = True
-
-    if st.session_state.get("authenticated"):
-        return True
-
-    st.title("Sistema de Análise de Corridas")
-    st.subheader("🔒 Digite a senha para continuar")
-
-    st.text_input(
-        "Senha",
-        type="password",
-        key="pwd_input",
-        on_change=_submit,
-        placeholder="Digite a senha e pressione Enter",
-    )
-
-    if st.session_state.get("auth_error"):
-        st.error("Senha incorreta. Por favor, tente novamente.")
-        st.session_state["auth_error"] = False
-
-    return False
-
-
-if not _check_password():
-    st.stop()
+require_password()
 
 # ======================================
 # Imports (only after auth)
