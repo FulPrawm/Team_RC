@@ -31,7 +31,7 @@ TEAMS_DICT: dict[int, str] = {
     97: 'RTR Racing Team',   25: 'RTR Racing Team',
     8:  'Scuderia Bandeiras', 33: 'Scuderia Bandeiras',
     51: 'Scuderia Bandeiras Sports', 111: 'Scuderia Bandeiras Sports',
-    0:  'Scudeira Chiarelli', 22: 'Scuderia Chiarelli',
+    0:  'Scuderia Chiarelli', 22: 'Scuderia Chiarelli',
     121: 'Sterling Racing',  444: 'Sterling Racing',
     7:  'Team RC',           38: 'Team RC',
     4:  'TMG Racing',        19: 'TMG Racing',

@@ -89,7 +89,7 @@ def _load_season(base_dir: Path, dir_signature: tuple, year: int) -> pd.DataFram
                 if tag in SKIP_STEMS:
                     continue
                 # Determine session type
-                if tag.startswith('R'):
+                if tag.startswith('R') or tag.startswith('END'):  # R1, R2, Endurance
                     stype = 'Race'
                 elif tag.startswith('TL'):
                     stype = 'Free Practice'
@@ -285,12 +285,16 @@ def show(year: int = 2026):
             disabled=filtro_10_5,
         )
 
-    class_limit = df['Lap Tm (S)'].min() * (1 + percentual_sessao / 100)
-    drv_fast    = df.groupby('Driver')['Lap Tm (S)'].transform('min')
+    # O filtro é aplicado sessão por sessão (cada arquivo), como nas páginas de corrida e treino.
+    # Calcular a volta mais rápida sobre a temporada inteira deixava só as voltas da pista mais
+    # curta (ex.: Velopark) e eliminava todas as outras etapas dos rankings.
+    _sess       = df['Session File']
+    class_limit = df.groupby(_sess)['Lap Tm (S)'].transform('min') * (1 + percentual_sessao / 100)
+    drv_fast    = df.groupby([_sess, df['Driver']])['Lap Tm (S)'].transform('min')
     df = df[(df['Lap Tm (S)'] <= class_limit) & (df['Lap Tm (S)'] <= drv_fast * (1 + percentual_piloto / 100))].copy()
     if metade_voltas:
-        _rk  = df.groupby('Driver')['Lap Tm (S)'].rank(method='first')
-        _cnt = df.groupby('Driver')['Lap Tm (S)'].transform('count')
+        _rk  = df.groupby(['Session File', 'Driver'])['Lap Tm (S)'].rank(method='first')
+        _cnt = df.groupby(['Session File', 'Driver'])['Lap Tm (S)'].transform('count')
         df = df[_rk <= (_cnt + 1) // 2].copy()
     st.write(f"Voltas consideradas: dentro de {percentual_sessao:.1f}% da sessão e {percentual_piloto:.1f}% do piloto")
 
