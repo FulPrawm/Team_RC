@@ -96,3 +96,27 @@ Esta página é voltada para análise e visualização de dados avançada:
 - Requer pré-processamento dos arquivos Excel antes de carregá-los.
 - Ajuda a visualizar diferenças de desempenho entre pilotos, voltas e sessões.
 """)
+
+# Section for the season race pace view
+st.subheader("Ritmo da Temporada")
+st.info(
+    "Em **Escolha a sessão › Ritmo da Temporada**, o ritmo de corrida é comparado ao longo do ano. Cada corrida é "
+    "filtrada sozinha, com as mesmas regras da página Dados de Corrida, e o gap de cada piloto é medido em % para a "
+    "melhor média daquela corrida, o que deixa pistas diferentes comparáveis.\n"
+    "- **Pilotos:** ranking pelo gap mediano, mapa corrida a corrida e constância.\n"
+    "- **Companheiros de equipe:** quem teve o ritmo melhor e quem chegou na frente.\n"
+    "- **Fabricantes:** os dois melhores colocados de cada marca, como no BoP da página de corrida.\n"
+    "- **Queda de ritmo no stint:** quem perde mais tempo que o pelotão com o passar das voltas.\n"
+    "- **Posições ganhas** e **Ritmo × pontos:** usam o grid e o resultado oficiais e os pontos do campeonato."
+)
+
+# Section for the Championship View page
+st.subheader("Página Championship View")
+st.info(
+    "A página **Championship View** mostra os campeonatos oficiais de montadoras, equipes e pilotos: classificação, "
+    "evolução prova a prova, pontos por prova e quem pontuou para cada marca.\n\n"
+    "**Atualizar os dados oficiais depois de cada etapa** (grids, resultados e campeonatos):\n"
+    "1. `pip install pdfplumber`\n"
+    "2. `python tools/update_official_data.py`\n"
+    "3. Faça commit dos arquivos atualizados em `Data/Y26/Official`."
+)
