@@ -1,0 +1,1210 @@
+Pos,Make,Car_ID,Name,Team,Round,Event,Type,Raw,Points,Discarded,Locked,Championship
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,1,ET01 R1,race,38,38,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,1,ET01 R2,race,80,80,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,2,ET02 R1,race,30,30,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,2,ET02 R2,race,64,64,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,3,ET03 R1,race,34,34,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,3,ET03 R2,race,69,69,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,4,ET04 R1,race,55,55,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,4,ET04 R2,race,17,17,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,5,ET05 R1,race,38,38,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,5,ET05 R2,race,74,74,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,6,ET06 R1,race,46,46,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,6,ET06 R2,race,74,74,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,7,ET07 R1,race,4,4,True,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,7,ET07 R2,race,80,80,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,8,ET08 R1,race,32,32,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,8,ET08 R2,race,9,9,True,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,9,ET09 ES,race,18,18,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,9,ET09 End.,race,25,25,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,10,ET10 R1,race,55,55,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,10,ET10 R2,race,40,40,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,11,ET11 R1,race,42,42,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,11,ET11 R2,race,51,51,False,False,drivers
+1,Mitsubishi,1.0,FELIPE FRAGA,EUROFARMA RC,7,ET07 R1,pole,2,2,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,1,ET01 R1,race,NC,0,True,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,1,ET01 R2,race,NC,0,True,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,2,ET02 R1,race,NC,0,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,2,ET02 R2,race,69,69,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,3,ET03 R1,race,46,46,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,3,ET03 R2,race,43,43,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,4,ET04 R1,race,26,26,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,4,ET04 R2,race,80,80,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,5,ET05 R1,race,34,34,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,5,ET05 R2,race,NC,0,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,6,ET06 R1,race,55,55,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,6,ET06 R2,race,51,51,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,7,ET07 R1,race,5,5,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,7,ET07 R2,race,69,69,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,8,ET08 R1,race,46,46,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,8,ET08 R2,race,64,64,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,9,ET09 ES,race,42,42,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,9,ET09 End.,race,43,43,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,10,ET10 R1,race,42,42,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,10,ET10 R2,race,NC,0,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,11,ET11 R1,race,55,55,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,11,ET11 R2,race,64,64,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,1,ET01 R1,pole,2,2,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,2,ET02 R1,pole,2,2,False,False,drivers
+2,Mitsubishi,11.0,GAETANO DI MAURO,EUROFARMA RC,4,ET04 R1,pole,2,2,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,1,ET01 R1,race,36,36,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,1,ET01 R2,race,69,69,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,2,ET02 R1,race,36,36,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,2,ET02 R2,race,19,19,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,3,ET03 R1,race,36,36,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,3,ET03 R2,race,64,64,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,4,ET04 R1,race,38,38,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,4,ET04 R2,race,64,64,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,5,ET05 R1,race,42,42,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,5,ET05 R2,race,19,19,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,6,ET06 R1,race,16,16,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,6,ET06 R2,race,NC,0,True,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,7,ET07 R1,race,28,28,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,7,ET07 R2,race,55,55,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,8,ET08 R1,race,38,38,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,8,ET08 R2,race,43,43,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,9,ET09 ES,race,32,32,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,9,ET09 End.,race,10,10,True,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,10,ET10 R1,race,30,30,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,10,ET10 R2,race,80,80,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,11,ET11 R1,race,30,30,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,11,ET11 R2,race,59,59,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,9,ET09 ES,pole,2,2,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,10,ET10 R1,pole,2,2,False,False,drivers
+3,Chevrolet,83.0,GABRIEL CASAGRANDE,VOGEL MOTORSPORT,11,ET11 R1,pole,2,2,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,1,ET01 R1,race,NC,0,True,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,1,ET01 R2,race,6,6,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,2,ET02 R1,race,55,55,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,2,ET02 R2,race,31,31,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,3,ET03 R1,race,38,38,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,3,ET03 R2,race,80,80,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,4,ET04 R1,race,16,16,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,4,ET04 R2,race,25,25,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,5,ET05 R1,race,24,24,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,5,ET05 R2,race,34,34,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,6,ET06 R1,race,NC,0,True,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,6,ET06 R2,race,55,55,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,7,ET07 R1,race,30,30,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,7,ET07 R2,race,12,12,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,8,ET08 R1,race,36,36,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,8,ET08 R2,race,74,74,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,9,ET09 ES,race,46,46,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,9,ET09 End.,race,74,74,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,10,ET10 R1,race,46,46,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,10,ET10 R2,race,59,59,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,11,ET11 R1,race,32,32,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,11,ET11 R2,race,55,55,False,False,drivers
+4,Chevrolet,85.0,GUILHERME SALAS,VALDA-CAVALEIRO SPORTS,3,ET03 R1,pole,2,2,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,1,ET01 R1,race,42,42,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,1,ET01 R2,race,55,55,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,2,ET02 R1,race,22,22,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,2,ET02 R2,race,43,43,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,3,ET03 R1,race,32,32,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,3,ET03 R2,race,74,74,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,4,ET04 R1,race,34,34,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,4,ET04 R2,race,34,34,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,5,ET05 R1,race,26,26,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,5,ET05 R2,race,15,15,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,6,ET06 R1,race,NC,0,True,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,6,ET06 R2,race,43,43,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,7,ET07 R1,race,NC,0,True,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,7,ET07 R2,race,17,17,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,8,ET08 R1,race,28,28,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,8,ET08 R2,race,59,59,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,9,ET09 ES,race,50,50,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,9,ET09 End.,race,47,47,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,10,ET10 R1,race,36,36,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,10,ET10 R2,race,17,17,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,11,ET11 R1,race,38,38,False,False,drivers
+5,Chevrolet,8.0,RAFAEL SUZUKI,FULL TIME SPORTS,11,ET11 R2,race,28,28,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,1,ET01 R1,race,55,55,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,1,ET01 R2,race,43,43,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,2,ET02 R1,race,32,32,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,2,ET02 R2,race,59,59,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,3,ET03 R1,race,8,8,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,3,ET03 R2,race,6,6,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,4,ET04 R1,race,36,36,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,4,ET04 R2,race,51,51,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,5,ET05 R1,race,1,1,True,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,5,ET05 R2,race,11,11,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,6,ET06 R1,race,38,38,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,6,ET06 R2,race,NC,0,True,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,7,ET07 R1,race,20,20,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,7,ET07 R2,race,43,43,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,8,ET08 R1,race,34,34,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,8,ET08 R2,race,69,69,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,9,ET09 ES,race,55,55,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,9,ET09 End.,race,17,17,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,10,ET10 R1,race,5,5,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,10,ET10 R2,race,64,64,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,11,ET11 R1,race,26,26,False,False,drivers
+6,Toyota,73.0,ENZO ELIAS,AMATTHEIS/TMG,11,ET11 R2,race,10,10,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,1,ET01 R1,race,7,7,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,1,ET01 R2,race,12,12,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,2,ET02 R1,race,24,24,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,2,ET02 R2,race,37,37,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,3,ET03 R1,race,NC,0,True,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,3,ET03 R2,race,47,47,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,4,ET04 R1,race,12,12,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,4,ET04 R2,race,69,69,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,5,ET05 R1,race,55,55,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,5,ET05 R2,race,55,55,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,6,ET06 R1,race,NC,0,True,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,6,ET06 R2,race,80,80,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,7,ET07 R1,race,55,55,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,7,ET07 R2,race,NC,0,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,8,ET08 R1,race,24,24,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,8,ET08 R2,race,22,22,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,9,ET09 ES,race,NC,0,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,9,ET09 End.,race,NC,0,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,10,ET10 R1,race,16,16,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,10,ET10 R2,race,37,37,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,11,ET11 R1,race,50,50,False,False,drivers
+7,Mitsubishi,121.0,FELIPE BAPTISTA,STERLING RACING,11,ET11 R2,race,80,80,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,1,ET01 R1,race,30,30,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,1,ET01 R2,race,74,74,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,2,ET02 R1,race,38,38,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,2,ET02 R2,race,8,8,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,3,ET03 R1,race,11,11,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,3,ET03 R2,race,51,51,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,4,ET04 R1,race,NC,0,True,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,4,ET04 R2,race,NC,0,True,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,5,ET05 R1,race,12,12,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,5,ET05 R2,race,NC,0,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,6,ET06 R1,race,34,34,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,6,ET06 R2,race,10,10,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,7,ET07 R1,race,50,50,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,7,ET07 R2,race,59,59,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,8,ET08 R1,race,30,30,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,8,ET08 R2,race,55,55,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,9,ET09 ES,race,11,11,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,9,ET09 End.,race,28,28,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,10,ET10 R1,race,3,3,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,10,ET10 R2,race,69,69,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,11,ET11 R1,race,34,34,False,False,drivers
+8,Chevrolet,4.0,JULIO CAMPOS,TIME LUBRAX TMG,11,ET11 R2,race,74,74,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,1,ET01 R1,race,34,34,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,1,ET01 R2,race,40,40,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,2,ET02 R1,race,18,18,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,2,ET02 R2,race,51,51,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,3,ET03 R1,race,9,9,True,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,3,ET03 R2,race,28,28,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,4,ET04 R1,race,24,24,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,4,ET04 R2,race,74,74,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,5,ET05 R1,race,46,46,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,5,ET05 R2,race,59,59,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,6,ET06 R1,race,32,32,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,6,ET06 R2,race,40,40,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,7,ET07 R1,race,12,12,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,7,ET07 R2,race,22,22,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,8,ET08 R1,race,26,26,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,8,ET08 R2,race,DSC,0,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,9,ET09 ES,race,28,28,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,9,ET09 End.,race,80,80,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,10,ET10 R1,race,6,6,True,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,10,ET10 R2,race,12,12,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,11,ET11 R1,race,12,12,False,False,drivers
+9,Mitsubishi,7.0,SERGIO SETTE CAMARA,TEAM RC,11,ET11 R2,race,37,37,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,1,ET01 R1,race,32,32,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,1,ET01 R2,race,22,22,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,2,ET02 R1,race,42,42,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,2,ET02 R2,race,47,47,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,3,ET03 R1,race,30,30,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,3,ET03 R2,race,59,59,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,4,ET04 R1,race,8,8,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,4,ET04 R2,race,5,5,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,5,ET05 R1,race,9,9,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,5,ET05 R2,race,NC,0,True,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,6,ET06 R1,race,20,20,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,6,ET06 R2,race,69,69,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,7,ET07 R1,race,26,26,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,7,ET07 R2,race,64,64,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,8,ET08 R1,race,50,50,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,8,ET08 R2,race,NC,0,True,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,9,ET09 ES,race,38,38,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,9,ET09 End.,race,51,51,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,10,ET10 R1,race,14,14,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,10,ET10 R2,race,19,19,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,11,ET11 R1,race,36,36,False,False,drivers
+10,Toyota,81.0,ARTHUR LEIST,CROWN RACING,11,ET11 R2,race,34,34,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,1,ET01 R1,race,NC,0,True,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,1,ET01 R2,race,17,17,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,2,ET02 R1,race,20,20,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,2,ET02 R2,race,11,11,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,3,ET03 R1,race,42,42,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,3,ET03 R2,race,55,55,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,4,ET04 R1,race,28,28,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,4,ET04 R2,race,55,55,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,5,ET05 R1,race,14,14,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,5,ET05 R2,race,NC,0,True,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,6,ET06 R1,race,22,22,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,6,ET06 R2,race,31,31,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,7,ET07 R1,race,38,38,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,7,ET07 R2,race,40,40,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,8,ET08 R1,race,16,16,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,8,ET08 R2,race,80,80,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,9,ET09 ES,race,5,5,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,9,ET09 End.,race,13,13,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,10,ET10 R1,race,26,26,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,10,ET10 R2,race,51,51,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,11,ET11 R1,race,28,28,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,11,ET11 R2,race,40,40,False,False,drivers
+11,Toyota,30.0,CESAR RAMOS,MERCADO LIVRE RACING,8,ET08 R1,pole,2,2,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,1,ET01 R1,race,26,26,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,1,ET01 R2,race,51,51,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,2,ET02 R1,race,46,46,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,2,ET02 R2,race,74,74,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,3,ET03 R1,race,24,24,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,3,ET03 R2,race,37,37,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,4,ET04 R1,race,42,42,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,4,ET04 R2,race,47,47,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,5,ET05 R1,race,50,50,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,5,ET05 R2,race,13,13,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,6,ET06 R1,race,8,8,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,6,ET06 R2,race,37,37,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,7,ET07 R1,race,34,34,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,7,ET07 R2,race,8,8,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,8,ET08 R1,race,10,10,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,8,ET08 R2,race,25,25,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,9,ET09 ES,race,NC,0,True,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,9,ET09 End.,race,NC,0,True,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,10,ET10 R1,race,38,38,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,10,ET10 R2,race,NC,0,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,11,ET11 R1,race,7,7,False,False,drivers
+12,Chevrolet,19.0,FELIPE MASSA,TIME LUBRAX TMG,11,ET11 R2,race,31,31,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,1,ET01 R1,race,20,20,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,1,ET01 R2,race,47,47,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,2,ET02 R1,race,16,16,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,2,ET02 R2,race,40,40,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,3,ET03 R1,race,55,55,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,3,ET03 R2,race,NC,0,True,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,4,ET04 R1,race,20,20,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,4,ET04 R2,race,15,15,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,5,ET05 R1,race,30,30,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,5,ET05 R2,race,37,37,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,6,ET06 R1,race,9,9,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,6,ET06 R2,race,47,47,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,7,ET07 R1,race,NP,0,True,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,7,ET07 R2,race,NC,0,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,8,ET08 R1,race,55,55,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,8,ET08 R2,race,51,51,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,9,ET09 ES,race,NC,0,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,9,ET09 End.,race,NC,0,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,10,ET10 R1,race,32,32,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,10,ET10 R2,race,34,34,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,11,ET11 R1,race,46,46,False,False,drivers
+13,Toyota,293.0,LEONARDO REIS,CAR RACING,11,ET11 R2,race,43,43,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,1,ET01 R1,race,50,50,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,1,ET01 R2,race,25,25,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,2,ET02 R1,race,5,5,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,2,ET02 R2,race,NC,0,True,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,3,ET03 R1,race,16,16,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,3,ET03 R2,race,19,19,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,4,ET04 R1,race,2,2,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,4,ET04 R2,race,43,43,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,5,ET05 R1,race,18,18,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,5,ET05 R2,race,40,40,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,6,ET06 R1,race,28,28,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,6,ET06 R2,race,34,34,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,7,ET07 R1,race,42,42,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,7,ET07 R2,race,74,74,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,8,ET08 R1,race,18,18,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,8,ET08 R2,race,31,31,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,9,ET09 ES,race,6,6,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,9,ET09 End.,race,19,19,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,10,ET10 R1,race,NC,0,True,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,10,ET10 R2,race,74,74,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,11,ET11 R1,race,NC,0,False,False,drivers
+14,Toyota,21.0,THIAGO CAMILO,MERCADO LIVRE RACING TEAM,11,ET11 R2,race,25,25,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,1,ET01 R1,race,DSC,0,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,1,ET01 R2,race,5,5,True,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,2,ET02 R1,race,50,50,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,2,ET02 R2,race,9,9,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,3,ET03 R1,race,6,6,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,3,ET03 R2,race,5,5,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,4,ET04 R1,race,46,46,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,4,ET04 R2,race,31,31,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,5,ET05 R1,race,32,32,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,5,ET05 R2,race,NC,0,True,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,6,ET06 R1,race,30,30,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,6,ET06 R2,race,59,59,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,7,ET07 R1,race,32,32,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,7,ET07 R2,race,51,51,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,8,ET08 R1,race,20,20,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,8,ET08 R2,race,15,15,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,9,ET09 ES,race,26,26,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,9,ET09 End.,race,31,31,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,10,ET10 R1,race,18,18,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,10,ET10 R2,race,31,31,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,11,ET11 R1,race,22,22,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,11,ET11 R2,race,47,47,False,False,drivers
+15,Mitsubishi,38.0,ZEZINHO MUGGIATI,TEAM RC,6,ET06 R1,pole,2,2,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,1,ET01 R1,race,28,28,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,1,ET01 R2,race,64,64,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,2,ET02 R1,race,NC,0,True,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,2,ET02 R2,race,NC,0,True,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,3,ET03 R1,race,NP,0,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,3,ET03 R2,race,25,25,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,4,ET04 R1,race,11,11,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,4,ET04 R2,race,12,12,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,5,ET05 R1,race,28,28,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,5,ET05 R2,race,69,69,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,6,ET06 R1,race,24,24,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,6,ET06 R2,race,9,9,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,7,ET07 R1,race,24,24,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,7,ET07 R2,race,31,31,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,8,ET08 R1,race,9,9,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,8,ET08 R2,race,34,34,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,9,ET09 ES,race,16,16,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,9,ET09 End.,race,11,11,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,10,ET10 R1,race,50,50,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,10,ET10 R2,race,47,47,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,11,ET11 R1,race,20,20,False,False,drivers
+16,Mitsubishi,29.0,DANIEL SERRA,BLAU MOTORSPORT,11,ET11 R2,race,17,17,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,1,ET01 R1,race,14,14,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,1,ET01 R2,race,28,28,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,2,ET02 R1,race,3,3,True,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,2,ET02 R2,race,NC,0,True,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,3,ET03 R1,race,18,18,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,3,ET03 R2,race,22,22,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,4,ET04 R1,race,30,30,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,4,ET04 R2,race,22,22,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,5,ET05 R1,race,13,13,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,5,ET05 R2,race,47,47,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,6,ET06 R1,race,13,13,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,6,ET06 R2,race,28,28,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,7,ET07 R1,race,9,9,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,7,ET07 R2,race,25,25,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,8,ET08 R1,race,13,13,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,8,ET08 R2,race,37,37,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,9,ET09 ES,race,24,24,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,9,ET09 End.,race,34,34,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,10,ET10 R1,race,22,22,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,10,ET10 R2,race,28,28,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,11,ET11 R1,race,13,13,False,False,drivers
+17,Chevrolet,0.0,CACA BUENO,SCUDERIA CHIARELLI,11,ET11 R2,race,13,13,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,1,ET01 R1,race,18,18,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,1,ET01 R2,race,37,37,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,2,ET02 R1,race,14,14,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,2,ET02 R2,race,28,28,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,3,ET03 R1,race,28,28,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,3,ET03 R2,race,40,40,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,4,ET04 R1,race,9,9,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,4,ET04 R2,race,11,11,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,5,ET05 R1,race,20,20,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,5,ET05 R2,race,NC,0,True,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,6,ET06 R1,race,42,42,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,6,ET06 R2,race,64,64,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,7,ET07 R1,race,13,13,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,7,ET07 R2,race,NC,0,True,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,8,ET08 R1,race,7,7,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,8,ET08 R2,race,NC,0,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,9,ET09 ES,race,14,14,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,9,ET09 End.,race,64,64,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,10,ET10 R1,race,11,11,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,10,ET10 R2,race,9,9,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,11,ET11 R1,race,3,3,False,False,drivers
+18,Mitsubishi,18.0,ALLAM KHODAIR,BLAU MOTORSPORT,11,ET11 R2,race,15,15,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,1,ET01 R1,race,12,12,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,1,ET01 R2,race,9,9,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,2,ET02 R1,race,10,10,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,2,ET02 R2,race,NC,0,True,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,3,ET03 R1,race,50,50,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,3,ET03 R2,race,15,15,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,4,ET04 R1,race,22,22,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,4,ET04 R2,race,59,59,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,5,ET05 R1,race,4,4,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,5,ET05 R2,race,NC,0,True,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,6,ET06 R1,race,50,50,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,6,ET06 R2,race,17,17,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,7,ET07 R1,race,36,36,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,7,ET07 R2,race,NC,0,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,8,ET08 R1,race,8,8,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,8,ET08 R2,race,28,28,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,9,ET09 ES,race,12,12,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,9,ET09 End.,race,59,59,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,10,ET10 R1,race,20,20,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,10,ET10 R2,race,8,8,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,11,ET11 R1,race,16,16,False,False,drivers
+19,Toyota,80.0,ALFREDINHO IBIAPINA,FULL TIME GAZOO RACING,11,ET11 R2,race,8,8,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,1,ET01 R1,race,NC,0,True,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,1,ET01 R2,race,13,13,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,2,ET02 R1,race,11,11,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,2,ET02 R2,race,25,25,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,3,ET03 R1,race,4,4,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,3,ET03 R2,race,34,34,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,4,ET04 R1,race,10,10,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,4,ET04 R2,race,10,10,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,5,ET05 R1,race,8,8,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,5,ET05 R2,race,51,51,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,6,ET06 R1,race,NC,0,True,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,6,ET06 R2,race,13,13,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,7,ET07 R1,race,14,14,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,7,ET07 R2,race,28,28,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,8,ET08 R1,race,12,12,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,8,ET08 R2,race,47,47,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,9,ET09 ES,race,36,36,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,9,ET09 End.,race,NC,0,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,10,ET10 R1,race,28,28,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,10,ET10 R2,race,55,55,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,11,ET11 R1,race,24,24,False,False,drivers
+20,Chevrolet,90.0,RICARDO MAURICIO,VALDA-CAVALEIRO SPORTS,11,ET11 R2,race,NC,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,1,ET01 R1,race,24,24,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,1,ET01 R2,race,8,8,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,2,ET02 R1,race,34,34,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,2,ET02 R2,race,80,80,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,3,ET03 R1,race,DSC,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,3,ET03 R2,race,DSC,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,4,ET04 R1,race,50,50,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,4,ET04 R2,race,37,37,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,5,ET05 R1,race,22,22,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,5,ET05 R2,race,80,80,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,6,ET06 R1,race,NP,0,True,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,6,ET06 R2,race,NP,0,True,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,7,ET07 R1,race,NP,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,7,ET07 R2,race,NP,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,8,ET08 R1,race,NP,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,8,ET08 R2,race,NP,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,9,ET09 ES,race,NP,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,9,ET09 End.,race,NP,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,10,ET10 R1,race,NP,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,10,ET10 R2,race,NP,0,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,11,ET11 R1,race,11,11,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,11,ET11 R2,race,69,69,False,False,drivers
+21,Chevrolet,33.0,NELSON PIQUET JR,SCUDERIA BANDEIRAS,5,ET05 R1,pole,2,2,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,1,ET01 R1,race,11,11,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,1,ET01 R2,race,7,7,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,2,ET02 R1,race,13,13,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,2,ET02 R2,race,55,55,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,3,ET03 R1,race,22,22,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,3,ET03 R2,race,12,12,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,4,ET04 R1,race,18,18,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,4,ET04 R2,race,NC,0,True,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,5,ET05 R1,race,NP,0,True,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,5,ET05 R2,race,NP,0,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,6,ET06 R1,race,36,36,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,6,ET06 R2,race,22,22,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,7,ET07 R1,race,18,18,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,7,ET07 R2,race,34,34,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,8,ET08 R1,race,22,22,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,8,ET08 R2,race,13,13,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,9,ET09 ES,race,7,7,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,9,ET09 End.,race,15,15,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,10,ET10 R1,race,9,9,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,10,ET10 R2,race,25,25,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,11,ET11 R1,race,9,9,False,False,drivers
+22,Toyota,10.0,RICARDO ZONTA,FULL TIME GAZOO RACING,11,ET11 R2,race,22,22,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,1,ET01 R1,race,NP,0,True,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,1,ET01 R2,race,NC,0,True,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,2,ET02 R1,race,8,8,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,2,ET02 R2,race,10,10,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,3,ET03 R1,race,13,13,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,3,ET03 R2,race,9,9,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,4,ET04 R1,race,4,4,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,4,ET04 R2,race,9,9,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,5,ET05 R1,race,11,11,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,5,ET05 R2,race,25,25,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,6,ET06 R1,race,NC,0,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,6,ET06 R2,race,19,19,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,7,ET07 R1,race,16,16,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,7,ET07 R2,race,15,15,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,8,ET08 R1,race,42,42,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,8,ET08 R2,race,40,40,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,9,ET09 ES,race,9,9,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,9,ET09 End.,race,69,69,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,10,ET10 R1,race,10,10,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,10,ET10 R2,race,15,15,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,11,ET11 R1,race,18,18,False,False,drivers
+23,Toyota,301.0,RAFAEL REIS,CAR RACING,11,ET11 R2,race,19,19,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,1,ET01 R1,race,22,22,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,1,ET01 R2,race,34,34,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,2,ET02 R1,race,NC,0,True,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,2,ET02 R2,race,13,13,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,3,ET03 R1,race,NC,0,True,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,3,ET03 R2,race,10,10,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,4,ET04 R1,race,14,14,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,4,ET04 R2,race,19,19,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,5,ET05 R1,race,0,0,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,5,ET05 R2,race,22,22,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,6,ET06 R1,race,26,26,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,6,ET06 R2,race,EXC,0,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,7,ET07 R1,race,22,22,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,7,ET07 R2,race,47,47,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,8,ET08 R1,race,NC,0,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,8,ET08 R2,race,NC,0,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,9,ET09 ES,race,30,30,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,9,ET09 End.,race,22,22,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,10,ET10 R1,race,24,24,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,10,ET10 R2,race,22,22,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,11,ET11 R1,race,8,8,False,False,drivers
+24,Chevrolet,12.0,LUCAS FORESTI,VOGEL MOTORSPORT,11,ET11 R2,race,12,12,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,1,ET01 R1,race,46,46,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,1,ET01 R2,race,59,59,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,2,ET02 R1,race,26,26,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,2,ET02 R2,race,34,34,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,3,ET03 R1,race,NC,0,True,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,3,ET03 R2,race,DSC,0,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,4,ET04 R1,race,13,13,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,4,ET04 R2,race,40,40,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,5,ET05 R1,race,36,36,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,5,ET05 R2,race,64,64,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,6,ET06 R1,race,NP,0,True,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,6,ET06 R2,race,NP,0,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,7,ET07 R1,race,NP,0,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,7,ET07 R2,race,NP,0,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,8,ET08 R1,race,NP,0,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,8,ET08 R2,race,NP,0,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,9,ET09 ES,race,8,8,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,9,ET09 End.,race,9,9,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,10,ET10 R1,race,NP,0,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,10,ET10 R2,race,NP,0,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,11,ET11 R1,race,NP,0,False,False,drivers
+25,Mitsubishi,111.0,RUBENS BARRICHELLO,FULL TIME SPORTS,11,ET11 R2,race,NP,0,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,1,ET01 R1,race,NC,0,True,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,1,ET01 R2,race,15,15,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,2,ET02 R1,race,4,4,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,2,ET02 R2,race,17,17,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,3,ET03 R1,race,12,12,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,3,ET03 R2,race,17,17,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,4,ET04 R1,race,7,7,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,4,ET04 R2,race,13,13,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,5,ET05 R1,race,7,7,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,5,ET05 R2,race,28,28,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,6,ET06 R1,race,NC,0,True,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,6,ET06 R2,race,11,11,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,7,ET07 R1,race,6,6,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,7,ET07 R2,race,9,9,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,8,ET08 R1,race,11,11,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,8,ET08 R2,race,11,11,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,9,ET09 ES,race,22,22,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,9,ET09 End.,race,12,12,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,10,ET10 R1,race,34,34,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,10,ET10 R2,race,43,43,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,11,ET11 R1,race,14,14,False,False,drivers
+26,Chevrolet,22.0,ANDRE MORAES JR,SCUDERIA CHIARELLI,11,ET11 R2,race,9,9,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,1,ET01 R1,race,10,10,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,1,ET01 R2,race,10,10,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,2,ET02 R1,race,6,6,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,2,ET02 R2,race,15,15,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,3,ET03 R1,race,20,20,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,3,ET03 R2,race,11,11,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,4,ET04 R1,race,NP,0,True,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,4,ET04 R2,race,NP,0,True,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,5,ET05 R1,race,10,10,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,5,ET05 R2,race,43,43,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,6,ET06 R1,race,12,12,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,6,ET06 R2,race,NC,0,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,7,ET07 R1,race,7,7,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,7,ET07 R2,race,19,19,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,8,ET08 R1,race,6,6,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,8,ET08 R2,race,10,10,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,9,ET09 ES,race,34,34,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,9,ET09 End.,race,40,40,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,10,ET10 R1,race,8,8,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,10,ET10 R2,race,13,13,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,11,ET11 R1,race,6,6,False,False,drivers
+27,Toyota,6.0,HELIO CASTRONEVES,MERCADO LIVRE RACING,11,ET11 R2,race,6,6,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,1,ET01 R1,race,NC,0,True,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,1,ET01 R2,race,4,4,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,2,ET02 R1,race,12,12,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,2,ET02 R2,race,NC,0,True,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,3,ET03 R1,race,5,5,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,3,ET03 R2,race,8,8,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,4,ET04 R1,race,5,5,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,4,ET04 R2,race,7,7,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,5,ET05 R1,race,3,3,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,5,ET05 R2,race,12,12,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,6,ET06 R1,race,14,14,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,6,ET06 R2,race,25,25,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,7,ET07 R1,race,46,46,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,7,ET07 R2,race,37,37,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,8,ET08 R1,race,14,14,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,8,ET08 R2,race,12,12,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,9,ET09 ES,race,NC,0,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,9,ET09 End.,race,NC,0,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,10,ET10 R1,race,13,13,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,10,ET10 R2,race,10,10,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,11,ET11 R1,race,10,10,False,False,drivers
+28,Toyota,95.0,LUCAS KOHL,CROWN RACING,11,ET11 R2,race,11,11,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,1,ET01 R1,race,9,9,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,1,ET01 R2,race,11,11,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,2,ET02 R1,race,9,9,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,2,ET02 R2,race,22,22,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,3,ET03 R1,race,26,26,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,3,ET03 R2,race,13,13,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,4,ET04 R1,race,NC,0,True,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,4,ET04 R2,race,6,6,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,5,ET05 R1,race,6,6,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,5,ET05 R2,race,31,31,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,6,ET06 R1,race,18,18,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,6,ET06 R2,race,15,15,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,7,ET07 R1,race,11,11,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,7,ET07 R2,race,13,13,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,8,ET08 R1,race,5,5,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,8,ET08 R2,race,8,8,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,9,ET09 ES,race,13,13,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,9,ET09 End.,race,NC,0,True,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,10,ET10 R1,race,12,12,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,10,ET10 R2,race,NC,0,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,11,ET11 R1,race,5,5,False,False,drivers
+29,Toyota,27.0,RENAN GUERRA,AMATTHEIS/TMG,11,ET11 R2,race,NC,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,1,ET01 R1,race,16,16,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,1,ET01 R2,race,31,31,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,2,ET02 R1,race,28,28,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,2,ET02 R2,race,NC,0,True,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,3,ET03 R1,race,14,14,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,3,ET03 R2,race,31,31,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,4,ET04 R1,race,32,32,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,4,ET04 R2,race,28,28,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,5,ET05 R1,race,16,16,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,5,ET05 R2,race,17,17,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,6,ET06 R1,race,NP,0,True,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,6,ET06 R2,race,NP,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,7,ET07 R1,race,NP,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,7,ET07 R2,race,NP,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,8,ET08 R1,race,NP,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,8,ET08 R2,race,NP,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,9,ET09 ES,race,NP,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,9,ET09 End.,race,NP,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,10,ET10 R1,race,NP,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,10,ET10 R2,race,NP,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,11,ET11 R1,race,NP,0,False,False,drivers
+30,Mitsubishi,51.0,ATILA ABREU,SCUDERIA BANDEIRAS SPORTS,11,ET11 R2,race,NP,0,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,1,ET01 R1,race,13,13,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,1,ET01 R2,race,19,19,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,2,ET02 R1,race,7,7,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,2,ET02 R2,race,12,12,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,3,ET03 R1,race,10,10,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,3,ET03 R2,race,NC,0,True,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,4,ET04 R1,race,6,6,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,4,ET04 R2,race,NC,0,True,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,5,ET05 R1,race,5,5,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,5,ET05 R2,race,NC,0,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,6,ET06 R1,race,11,11,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,6,ET06 R2,race,NC,0,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,7,ET07 R1,race,8,8,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,7,ET07 R2,race,10,10,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,8,ET08 R1,race,4,4,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,8,ET08 R2,race,17,17,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,9,ET09 ES,race,20,20,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,9,ET09 End.,race,37,37,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,10,ET10 R1,race,7,7,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,10,ET10 R2,race,NC,0,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,11,ET11 R1,race,4,4,False,False,drivers
+31,Mitsubishi,444.0,VICENTE ORIGE,STERLING RACING,11,ET11 R2,race,7,7,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,1,ET01 R1,race,8,8,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,1,ET01 R2,race,3,3,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,2,ET02 R1,race,NP,0,True,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,2,ET02 R2,race,NP,0,True,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,3,ET03 R1,race,7,7,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,3,ET03 R2,race,7,7,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,4,ET04 R1,race,3,3,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,4,ET04 R2,race,8,8,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,5,ET05 R1,race,2,2,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,5,ET05 R2,race,NC,0,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,6,ET06 R1,race,10,10,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,6,ET06 R2,race,12,12,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,7,ET07 R1,race,10,10,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,7,ET07 R2,race,11,11,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,8,ET08 R1,race,3,3,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,8,ET08 R2,race,19,19,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,9,ET09 ES,race,10,10,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,9,ET09 End.,race,55,55,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,10,ET10 R1,race,4,4,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,10,ET10 R2,race,11,11,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,11,ET11 R1,race,NC,0,False,False,drivers
+32,Mitsubishi,24.0,FELIPE BARTZ,SG28 POWERED RTR,11,ET11 R2,race,NC,0,False,False,drivers
+1,Mitsubishi,,EUROFARMA RC,,1,ET01 R1,race,38,38,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,1,ET01 R2,race,80,80,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,2,ET02 R1,race,30,30,True,False,teams
+1,Mitsubishi,,EUROFARMA RC,,2,ET02 R2,race,133,133,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,3,ET03 R1,race,80,80,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,3,ET03 R2,race,112,112,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,4,ET04 R1,race,81,81,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,4,ET04 R2,race,97,97,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,5,ET05 R1,race,72,72,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,5,ET05 R2,race,74,74,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,6,ET06 R1,race,101,101,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,6,ET06 R2,race,125,125,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,7,ET07 R1,race,9,9,True,False,teams
+1,Mitsubishi,,EUROFARMA RC,,7,ET07 R2,race,149,149,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,8,ET08 R1,race,78,78,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,8,ET08 R2,race,73,73,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,9,ET09 ES,race,60,60,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,9,ET09 End.,race,68,68,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,10,ET10 R1,race,97,97,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,10,ET10 R2,race,40,40,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,11,ET11 R1,race,97,97,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,11,ET11 R2,race,115,115,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,1,ET01 R1,pole,2,2,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,2,ET02 R1,pole,2,2,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,4,ET04 R1,pole,2,2,False,False,teams
+1,Mitsubishi,,EUROFARMA RC,,7,ET07 R1,pole,2,2,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,1,ET01 R1,race,0,0,True,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,1,ET01 R2,race,19,19,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,2,ET02 R1,race,66,66,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,2,ET02 R2,race,56,56,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,3,ET03 R1,race,42,42,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,3,ET03 R2,race,114,114,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,4,ET04 R1,race,26,26,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,4,ET04 R2,race,35,35,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,5,ET05 R1,race,46,46,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,5,ET05 R2,race,85,85,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,6,ET06 R1,race,0,0,True,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,6,ET06 R2,race,68,68,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,7,ET07 R1,race,44,44,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,7,ET07 R2,race,40,40,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,8,ET08 R1,race,48,48,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,8,ET08 R2,race,121,121,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,9,ET09 ES,race,82,82,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,9,ET09 End.,race,74,74,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,10,ET10 R1,race,74,74,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,10,ET10 R2,race,114,114,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,11,ET11 R1,race,56,56,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,11,ET11 R2,race,55,55,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,3,ET03 R1,pole,2,2,False,False,teams
+3,Mitsubishi,,TEAM RC,,1,ET01 R1,race,34,34,False,True,teams
+3,Mitsubishi,,TEAM RC,,1,ET01 R2,race,45,45,False,False,teams
+3,Mitsubishi,,TEAM RC,,2,ET02 R1,race,68,68,False,False,teams
+3,Mitsubishi,,TEAM RC,,2,ET02 R2,race,60,60,False,False,teams
+3,Mitsubishi,,TEAM RC,,3,ET03 R1,race,15,15,True,False,teams
+3,Mitsubishi,,TEAM RC,,3,ET03 R2,race,33,33,False,False,teams
+3,Mitsubishi,,TEAM RC,,4,ET04 R1,race,70,70,False,False,teams
+3,Mitsubishi,,TEAM RC,,4,ET04 R2,race,105,105,False,False,teams
+3,Mitsubishi,,TEAM RC,,5,ET05 R1,race,78,78,False,False,teams
+3,Mitsubishi,,TEAM RC,,5,ET05 R2,race,59,59,False,False,teams
+3,Mitsubishi,,TEAM RC,,6,ET06 R1,race,62,62,False,False,teams
+3,Mitsubishi,,TEAM RC,,6,ET06 R2,race,99,99,False,False,teams
+3,Mitsubishi,,TEAM RC,,7,ET07 R1,race,44,44,False,False,teams
+3,Mitsubishi,,TEAM RC,,7,ET07 R2,race,73,73,False,False,teams
+3,Mitsubishi,,TEAM RC,,8,ET08 R1,race,46,46,False,False,teams
+3,Mitsubishi,,TEAM RC,,8,ET08 R2,race,15,15,False,True,teams
+3,Mitsubishi,,TEAM RC,,9,ET09 ES,race,54,54,False,False,teams
+3,Mitsubishi,,TEAM RC,,9,ET09 End.,race,111,111,False,False,teams
+3,Mitsubishi,,TEAM RC,,10,ET10 R1,race,24,24,True,False,teams
+3,Mitsubishi,,TEAM RC,,10,ET10 R2,race,43,43,False,False,teams
+3,Mitsubishi,,TEAM RC,,11,ET11 R1,race,34,34,False,False,teams
+3,Mitsubishi,,TEAM RC,,11,ET11 R2,race,84,84,False,False,teams
+3,Mitsubishi,,TEAM RC,,6,ET06 R1,pole,2,2,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,1,ET01 R1,race,56,56,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,1,ET01 R2,race,125,125,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,2,ET02 R1,race,84,84,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,2,ET02 R2,race,82,82,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,3,ET03 R1,race,35,35,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,3,ET03 R2,race,88,88,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,4,ET04 R1,race,42,42,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,4,ET04 R2,race,47,47,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,5,ET05 R1,race,62,62,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,5,ET05 R2,race,13,13,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,6,ET06 R1,race,42,42,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,6,ET06 R2,race,47,47,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,7,ET07 R1,race,84,84,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,7,ET07 R2,race,8,8,True,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,8,ET08 R1,race,40,40,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,8,ET08 R2,race,80,80,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,9,ET09 ES,race,11,11,True,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,9,ET09 End.,race,28,28,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,10,ET10 R1,race,41,41,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,10,ET10 R2,race,69,69,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,11,ET11 R1,race,41,41,False,False,teams
+4,Chevrolet,,TIME LUBRAX TMG,,11,ET11 R2,race,105,105,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,1,ET01 R1,race,58,58,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,1,ET01 R2,race,103,103,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,2,ET02 R1,race,36,36,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,2,ET02 R2,race,32,32,True,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,3,ET03 R1,race,36,36,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,3,ET03 R2,race,74,74,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,4,ET04 R1,race,52,52,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,4,ET04 R2,race,83,83,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,5,ET05 R1,race,42,42,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,5,ET05 R2,race,41,41,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,6,ET06 R1,race,42,42,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,6,ET06 R2,race,0,0,False,True,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,7,ET07 R1,race,50,50,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,7,ET07 R2,race,102,102,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,8,ET08 R1,race,38,38,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,8,ET08 R2,race,43,43,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,9,ET09 ES,race,62,62,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,9,ET09 End.,race,32,32,True,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,10,ET10 R1,race,54,54,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,10,ET10 R2,race,102,102,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,11,ET11 R1,race,38,38,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,11,ET11 R2,race,71,71,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,9,ET09 ES,pole,2,2,False,False,teams
+5,Chevrolet,,VOGEL MOTORSPORT,,10,ET10 R1,pole,2,2,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,1,ET01 R1,race,46,46,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,1,ET01 R2,race,101,101,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,2,ET02 R1,race,14,14,True,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,2,ET02 R2,race,28,28,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,3,ET03 R1,race,28,28,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,3,ET03 R2,race,65,65,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,4,ET04 R1,race,20,20,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,4,ET04 R2,race,23,23,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,5,ET05 R1,race,48,48,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,5,ET05 R2,race,69,69,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,6,ET06 R1,race,66,66,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,6,ET06 R2,race,73,73,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,7,ET07 R1,race,37,37,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,7,ET07 R2,race,31,31,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,8,ET08 R1,race,16,16,True,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,8,ET08 R2,race,34,34,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,9,ET09 ES,race,30,30,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,9,ET09 End.,race,75,75,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,10,ET10 R1,race,61,61,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,10,ET10 R2,race,56,56,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,11,ET11 R1,race,23,23,False,False,teams
+6,Mitsubishi,,BLAU MOTORSPORT,,11,ET11 R2,race,32,32,False,False,teams
+7,Toyota,,CAR RACING,,1,ET01 R1,race,20,20,False,False,teams
+7,Toyota,,CAR RACING,,1,ET01 R2,race,47,47,False,False,teams
+7,Toyota,,CAR RACING,,2,ET02 R1,race,24,24,False,False,teams
+7,Toyota,,CAR RACING,,2,ET02 R2,race,53,53,False,False,teams
+7,Toyota,,CAR RACING,,3,ET03 R1,race,68,68,False,False,teams
+7,Toyota,,CAR RACING,,3,ET03 R2,race,9,9,True,False,teams
+7,Toyota,,CAR RACING,,4,ET04 R1,race,23,23,False,False,teams
+7,Toyota,,CAR RACING,,4,ET04 R2,race,24,24,False,False,teams
+7,Toyota,,CAR RACING,,5,ET05 R1,race,41,41,False,False,teams
+7,Toyota,,CAR RACING,,5,ET05 R2,race,62,62,False,False,teams
+7,Toyota,,CAR RACING,,6,ET06 R1,race,9,9,True,False,teams
+7,Toyota,,CAR RACING,,6,ET06 R2,race,66,66,False,False,teams
+7,Toyota,,CAR RACING,,7,ET07 R1,race,16,16,False,False,teams
+7,Toyota,,CAR RACING,,7,ET07 R2,race,15,15,False,False,teams
+7,Toyota,,CAR RACING,,8,ET08 R1,race,97,97,False,False,teams
+7,Toyota,,CAR RACING,,8,ET08 R2,race,91,91,False,False,teams
+7,Toyota,,CAR RACING,,9,ET09 ES,race,9,9,False,False,teams
+7,Toyota,,CAR RACING,,9,ET09 End.,race,69,69,False,False,teams
+7,Toyota,,CAR RACING,,10,ET10 R1,race,42,42,False,False,teams
+7,Toyota,,CAR RACING,,10,ET10 R2,race,49,49,False,False,teams
+7,Toyota,,CAR RACING,,11,ET11 R1,race,64,64,False,False,teams
+7,Toyota,,CAR RACING,,11,ET11 R2,race,62,62,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,1,ET01 R1,race,10,10,True,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,1,ET01 R2,race,27,27,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,2,ET02 R1,race,26,26,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,2,ET02 R2,race,26,26,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,3,ET03 R1,race,62,62,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,3,ET03 R2,race,66,66,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,4,ET04 R1,race,33,33,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,4,ET04 R2,race,55,55,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,5,ET05 R1,race,24,24,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,5,ET05 R2,race,55,55,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,6,ET06 R1,race,34,34,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,6,ET06 R2,race,31,31,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,7,ET07 R1,race,45,45,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,7,ET07 R2,race,59,59,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,8,ET08 R1,race,22,22,True,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,8,ET08 R2,race,90,90,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,9,ET09 ES,race,39,39,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,9,ET09 End.,race,53,53,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,10,ET10 R1,race,34,34,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,10,ET10 R2,race,64,64,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,11,ET11 R1,race,34,34,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,11,ET11 R2,race,46,46,False,False,teams
+8,Toyota,,MERCADO LIVRE RACING,,8,ET08 R1,pole,2,2,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,1,ET01 R1,race,64,64,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,1,ET01 R2,race,54,54,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,2,ET02 R1,race,41,41,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,2,ET02 R2,race,81,81,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,3,ET03 R1,race,34,34,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,3,ET03 R2,race,19,19,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,4,ET04 R1,race,36,36,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,4,ET04 R2,race,57,57,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,5,ET05 R1,race,7,7,True,False,teams
+9,Toyota,,AMATTHEIS/TMG,,5,ET05 R2,race,42,42,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,6,ET06 R1,race,56,56,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,6,ET06 R2,race,15,15,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,7,ET07 R1,race,31,31,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,7,ET07 R2,race,56,56,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,8,ET08 R1,race,39,39,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,8,ET08 R2,race,77,77,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,9,ET09 ES,race,68,68,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,9,ET09 End.,race,17,17,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,10,ET10 R1,race,17,17,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,10,ET10 R2,race,64,64,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,11,ET11 R1,race,31,31,False,False,teams
+9,Toyota,,AMATTHEIS/TMG,,11,ET11 R2,race,10,10,True,False,teams
+10,Toyota,,CROWN RACING,,1,ET01 R1,race,32,32,False,False,teams
+10,Toyota,,CROWN RACING,,1,ET01 R2,race,26,26,False,False,teams
+10,Toyota,,CROWN RACING,,2,ET02 R1,race,54,54,False,False,teams
+10,Toyota,,CROWN RACING,,2,ET02 R2,race,47,47,False,False,teams
+10,Toyota,,CROWN RACING,,3,ET03 R1,race,35,35,False,False,teams
+10,Toyota,,CROWN RACING,,3,ET03 R2,race,67,67,False,False,teams
+10,Toyota,,CROWN RACING,,4,ET04 R1,race,12,12,True,False,teams
+10,Toyota,,CROWN RACING,,4,ET04 R2,race,12,12,True,False,teams
+10,Toyota,,CROWN RACING,,5,ET05 R1,race,12,12,False,False,teams
+10,Toyota,,CROWN RACING,,5,ET05 R2,race,12,12,False,False,teams
+10,Toyota,,CROWN RACING,,6,ET06 R1,race,34,34,False,False,teams
+10,Toyota,,CROWN RACING,,6,ET06 R2,race,94,94,False,False,teams
+10,Toyota,,CROWN RACING,,7,ET07 R1,race,72,72,False,False,teams
+10,Toyota,,CROWN RACING,,7,ET07 R2,race,101,101,False,False,teams
+10,Toyota,,CROWN RACING,,8,ET08 R1,race,64,64,False,False,teams
+10,Toyota,,CROWN RACING,,8,ET08 R2,race,12,12,False,False,teams
+10,Toyota,,CROWN RACING,,9,ET09 ES,race,38,38,False,False,teams
+10,Toyota,,CROWN RACING,,9,ET09 End.,race,51,51,False,False,teams
+10,Toyota,,CROWN RACING,,10,ET10 R1,race,27,27,False,False,teams
+10,Toyota,,CROWN RACING,,10,ET10 R2,race,29,29,False,False,teams
+10,Toyota,,CROWN RACING,,11,ET11 R1,race,46,46,False,False,teams
+10,Toyota,,CROWN RACING,,11,ET11 R2,race,45,45,False,False,teams
+11,Mitsubishi,,STERLING RACING,,1,ET01 R1,race,20,20,False,False,teams
+11,Mitsubishi,,STERLING RACING,,1,ET01 R2,race,31,31,False,False,teams
+11,Mitsubishi,,STERLING RACING,,2,ET02 R1,race,31,31,False,False,teams
+11,Mitsubishi,,STERLING RACING,,2,ET02 R2,race,49,49,False,False,teams
+11,Mitsubishi,,STERLING RACING,,3,ET03 R1,race,10,10,True,False,teams
+11,Mitsubishi,,STERLING RACING,,3,ET03 R2,race,47,47,False,False,teams
+11,Mitsubishi,,STERLING RACING,,4,ET04 R1,race,19,19,False,False,teams
+11,Mitsubishi,,STERLING RACING,,4,ET04 R2,race,69,69,False,False,teams
+11,Mitsubishi,,STERLING RACING,,5,ET05 R1,race,60,60,False,False,teams
+11,Mitsubishi,,STERLING RACING,,5,ET05 R2,race,55,55,False,False,teams
+11,Mitsubishi,,STERLING RACING,,6,ET06 R1,race,11,11,False,False,teams
+11,Mitsubishi,,STERLING RACING,,6,ET06 R2,race,80,80,False,False,teams
+11,Mitsubishi,,STERLING RACING,,7,ET07 R1,race,63,63,False,False,teams
+11,Mitsubishi,,STERLING RACING,,7,ET07 R2,race,10,10,True,False,teams
+11,Mitsubishi,,STERLING RACING,,8,ET08 R1,race,28,28,False,False,teams
+11,Mitsubishi,,STERLING RACING,,8,ET08 R2,race,39,39,False,False,teams
+11,Mitsubishi,,STERLING RACING,,9,ET09 ES,race,20,20,False,False,teams
+11,Mitsubishi,,STERLING RACING,,9,ET09 End.,race,37,37,False,False,teams
+11,Mitsubishi,,STERLING RACING,,10,ET10 R1,race,23,23,False,False,teams
+11,Mitsubishi,,STERLING RACING,,10,ET10 R2,race,37,37,False,False,teams
+11,Mitsubishi,,STERLING RACING,,11,ET11 R1,race,54,54,False,False,teams
+11,Mitsubishi,,STERLING RACING,,11,ET11 R2,race,87,87,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,1,ET01 R1,race,23,23,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,1,ET01 R2,race,16,16,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,2,ET02 R1,race,23,23,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,2,ET02 R2,race,55,55,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,3,ET03 R1,race,72,72,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,3,ET03 R2,race,27,27,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,4,ET04 R1,race,40,40,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,4,ET04 R2,race,59,59,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,5,ET05 R1,race,4,4,True,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,5,ET05 R2,race,0,0,True,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,6,ET06 R1,race,86,86,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,6,ET06 R2,race,39,39,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,7,ET07 R1,race,54,54,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,7,ET07 R2,race,34,34,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,8,ET08 R1,race,30,30,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,8,ET08 R2,race,41,41,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,9,ET09 ES,race,19,19,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,9,ET09 End.,race,74,74,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,10,ET10 R1,race,29,29,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,10,ET10 R2,race,33,33,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,11,ET11 R1,race,25,25,False,False,teams
+12,Toyota,,FULL TIME GAZOO RACING,,11,ET11 R2,race,30,30,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,1,ET01 R1,race,14,14,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,1,ET01 R2,race,43,43,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,2,ET02 R1,race,7,7,True,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,2,ET02 R2,race,17,17,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,3,ET03 R1,race,30,30,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,3,ET03 R2,race,39,39,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,4,ET04 R1,race,37,37,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,4,ET04 R2,race,35,35,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,5,ET05 R1,race,20,20,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,5,ET05 R2,race,75,75,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,6,ET06 R1,race,13,13,True,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,6,ET06 R2,race,39,39,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,7,ET07 R1,race,15,15,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,7,ET07 R2,race,34,34,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,8,ET08 R1,race,24,24,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,8,ET08 R2,race,48,48,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,9,ET09 ES,race,46,46,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,9,ET09 End.,race,46,46,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,10,ET10 R1,race,56,56,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,10,ET10 R2,race,71,71,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,11,ET11 R1,race,27,27,False,False,teams
+13,Chevrolet,,SCUDERIA CHIARELLI,,11,ET11 R2,race,22,22,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,1,ET01 R1,race,66,66,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,1,ET01 R2,race,63,63,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,2,ET02 R1,race,56,56,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,2,ET02 R2,race,123,123,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,3,ET03 R1,race,32,32,False,True,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,3,ET03 R2,race,74,74,False,True,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,4,ET04 R1,race,84,84,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,4,ET04 R2,race,71,71,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,5,ET05 R1,race,48,48,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,5,ET05 R2,race,95,95,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,6,ET06 R1,race,0,0,True,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,6,ET06 R2,race,0,0,True,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,7,ET07 R1,race,0,0,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,7,ET07 R2,race,0,0,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,8,ET08 R1,race,0,0,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,8,ET08 R2,race,0,0,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,9,ET09 ES,race,0,0,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,9,ET09 End.,race,0,0,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,10,ET10 R1,race,0,0,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,10,ET10 R2,race,0,0,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,11,ET11 R1,race,0,0,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,11,ET11 R2,race,0,0,False,False,teams
+14,Chevrolet,,SCUDERIA BANDEIRAS,,5,ET05 R1,pole,2,2,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,1,ET01 R1,race,50,50,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,1,ET01 R2,race,25,25,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,2,ET02 R1,race,5,5,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,2,ET02 R2,race,0,0,True,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,3,ET03 R1,race,16,16,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,3,ET03 R2,race,19,19,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,4,ET04 R1,race,1,1,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,4,ET04 R2,race,43,43,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,5,ET05 R1,race,18,18,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,5,ET05 R2,race,40,40,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,6,ET06 R1,race,28,28,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,6,ET06 R2,race,34,34,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,7,ET07 R1,race,42,42,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,7,ET07 R2,race,74,74,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,8,ET08 R1,race,18,18,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,8,ET08 R2,race,31,31,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,9,ET09 ES,race,6,6,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,9,ET09 End.,race,19,19,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,10,ET10 R1,race,0,0,True,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,10,ET10 R2,race,74,74,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,11,ET11 R1,race,0,0,False,False,teams
+15,Toyota,,MERCADO LIVRE RACING TEAM,,11,ET11 R2,race,25,25,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,1,ET01 R1,race,62,62,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,1,ET01 R2,race,90,90,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,2,ET02 R1,race,54,54,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,2,ET02 R2,race,34,34,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,3,ET03 R1,race,14,14,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,3,ET03 R2,race,31,31,False,True,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,4,ET04 R1,race,45,45,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,4,ET04 R2,race,68,68,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,5,ET05 R1,race,52,52,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,5,ET05 R2,race,81,81,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,6,ET06 R1,race,0,0,True,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,6,ET06 R2,race,0,0,True,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,7,ET07 R1,race,0,0,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,7,ET07 R2,race,0,0,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,8,ET08 R1,race,0,0,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,8,ET08 R2,race,0,0,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,9,ET09 ES,race,0,0,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,9,ET09 End.,race,0,0,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,10,ET10 R1,race,0,0,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,10,ET10 R2,race,0,0,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,11,ET11 R1,race,0,0,False,False,teams
+16,Mitsubishi,,SCUDERIA BANDEIRAS SPORTS,,11,ET11 R2,race,0,0,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,1,ET01 R1,race,0,0,True,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,1,ET01 R2,race,0,0,True,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,2,ET02 R1,race,0,0,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,2,ET02 R2,race,0,0,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,3,ET03 R1,race,7,7,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,3,ET03 R2,race,7,7,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,4,ET04 R1,race,2,2,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,4,ET04 R2,race,8,8,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,5,ET05 R1,race,2,2,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,5,ET05 R2,race,0,0,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,6,ET06 R1,race,10,10,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,6,ET06 R2,race,12,12,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,7,ET07 R1,race,10,10,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,7,ET07 R2,race,11,11,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,8,ET08 R1,race,3,3,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,8,ET08 R2,race,19,19,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,9,ET09 ES,race,10,10,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,9,ET09 End.,race,55,55,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,10,ET10 R1,race,4,4,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,10,ET10 R2,race,11,11,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,11,ET11 R1,race,0,0,False,False,teams
+17,Mitsubishi,,ALBATROZ RACING,,11,ET11 R2,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,1,ET01 R1,race,8,8,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,1,ET01 R2,race,3,3,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,2,ET02 R1,race,0,0,True,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,2,ET02 R2,race,0,0,True,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,3,ET03 R1,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,3,ET03 R2,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,4,ET04 R1,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,4,ET04 R2,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,5,ET05 R1,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,5,ET05 R2,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,6,ET06 R1,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,6,ET06 R2,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,7,ET07 R1,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,7,ET07 R2,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,8,ET08 R1,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,8,ET08 R2,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,9,ET09 ES,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,9,ET09 End.,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,10,ET10 R1,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,10,ET10 R2,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,11,ET11 R1,race,0,0,False,False,teams
+18,Mitsubishi,,SG28 POWERED RTR,,11,ET11 R2,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,1,ET01 R1,race,0,0,True,False,teams
+19,Toyota,,SG28 BY RTR,,1,ET01 R2,race,0,0,True,False,teams
+19,Toyota,,SG28 BY RTR,,2,ET02 R1,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,2,ET02 R2,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,3,ET03 R1,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,3,ET03 R2,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,4,ET04 R1,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,4,ET04 R2,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,5,ET05 R1,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,5,ET05 R2,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,6,ET06 R1,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,6,ET06 R2,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,7,ET07 R1,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,7,ET07 R2,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,8,ET08 R1,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,8,ET08 R2,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,9,ET09 ES,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,9,ET09 End.,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,10,ET10 R1,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,10,ET10 R2,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,11,ET11 R1,race,0,0,False,False,teams
+19,Toyota,,SG28 BY RTR,,11,ET11 R2,race,0,0,False,False,teams
+1,Mitsubishi,,Mitsubishi,,1,ET01 R1,race,84,84,False,False,makes
+1,Mitsubishi,,Mitsubishi,,1,ET01 R2,race,144,144,False,False,makes
+1,Mitsubishi,,Mitsubishi,,2,ET02 R1,race,80,80,False,False,makes
+1,Mitsubishi,,Mitsubishi,,2,ET02 R2,race,133,133,False,False,makes
+1,Mitsubishi,,Mitsubishi,,3,ET03 R1,race,80,80,False,False,makes
+1,Mitsubishi,,Mitsubishi,,3,ET03 R2,race,116,116,False,False,makes
+1,Mitsubishi,,Mitsubishi,,4,ET04 R1,race,101,101,False,False,makes
+1,Mitsubishi,,Mitsubishi,,4,ET04 R2,race,154,154,False,False,makes
+1,Mitsubishi,,Mitsubishi,,5,ET05 R1,race,101,101,False,False,makes
+1,Mitsubishi,,Mitsubishi,,5,ET05 R2,race,143,143,False,False,makes
+1,Mitsubishi,,Mitsubishi,,6,ET06 R1,race,103,103,False,False,makes
+1,Mitsubishi,,Mitsubishi,,6,ET06 R2,race,154,154,False,False,makes
+1,Mitsubishi,,Mitsubishi,,7,ET07 R1,race,87,87,False,False,makes
+1,Mitsubishi,,Mitsubishi,,7,ET07 R2,race,149,149,False,False,makes
+1,Mitsubishi,,Mitsubishi,,8,ET08 R1,race,78,78,False,False,makes
+1,Mitsubishi,,Mitsubishi,,8,ET08 R2,race,98,98,False,False,makes
+1,Mitsubishi,,Mitsubishi,,9,ET09 ES,race,70,70,False,False,makes
+1,Mitsubishi,,Mitsubishi,,9,ET09 End.,race,144,144,False,False,makes
+1,Mitsubishi,,Mitsubishi,,10,ET10 R1,race,105,105,False,False,makes
+1,Mitsubishi,,Mitsubishi,,10,ET10 R2,race,87,87,False,False,makes
+1,Mitsubishi,,Mitsubishi,,11,ET11 R1,race,105,105,False,False,makes
+1,Mitsubishi,,Mitsubishi,,11,ET11 R2,race,144,144,False,False,makes
+2,Chevrolet,,Chevrolet,,1,ET01 R1,race,78,78,False,False,makes
+2,Chevrolet,,Chevrolet,,1,ET01 R2,race,143,143,False,False,makes
+2,Chevrolet,,Chevrolet,,2,ET02 R1,race,101,101,False,False,makes
+2,Chevrolet,,Chevrolet,,2,ET02 R2,race,154,154,False,False,makes
+2,Chevrolet,,Chevrolet,,3,ET03 R1,race,74,74,False,False,makes
+2,Chevrolet,,Chevrolet,,3,ET03 R2,race,154,154,False,False,makes
+2,Chevrolet,,Chevrolet,,4,ET04 R1,race,92,92,False,False,makes
+2,Chevrolet,,Chevrolet,,4,ET04 R2,race,111,111,False,False,makes
+2,Chevrolet,,Chevrolet,,5,ET05 R1,race,92,92,False,False,makes
+2,Chevrolet,,Chevrolet,,5,ET05 R2,race,131,131,False,False,makes
+2,Chevrolet,,Chevrolet,,6,ET06 R1,race,60,60,False,False,makes
+2,Chevrolet,,Chevrolet,,6,ET06 R2,race,98,98,False,False,makes
+2,Chevrolet,,Chevrolet,,7,ET07 R1,race,84,84,False,False,makes
+2,Chevrolet,,Chevrolet,,7,ET07 R2,race,114,114,False,False,makes
+2,Chevrolet,,Chevrolet,,8,ET08 R1,race,74,74,False,False,makes
+2,Chevrolet,,Chevrolet,,8,ET08 R2,race,133,133,False,False,makes
+2,Chevrolet,,Chevrolet,,9,ET09 ES,race,96,96,False,False,makes
+2,Chevrolet,,Chevrolet,,9,ET09 End.,race,121,121,False,False,makes
+2,Chevrolet,,Chevrolet,,10,ET10 R1,race,84,84,False,False,makes
+2,Chevrolet,,Chevrolet,,10,ET10 R2,race,149,149,False,False,makes
+2,Chevrolet,,Chevrolet,,11,ET11 R1,race,72,72,False,False,makes
+2,Chevrolet,,Chevrolet,,11,ET11 R2,race,143,143,False,False,makes
+3,Toyota,,Toyota,,1,ET01 R1,race,105,105,False,False,makes
+3,Toyota,,Toyota,,1,ET01 R2,race,90,90,False,False,makes
+3,Toyota,,Toyota,,2,ET02 R1,race,74,74,False,False,makes
+3,Toyota,,Toyota,,2,ET02 R2,race,114,114,False,False,makes
+3,Toyota,,Toyota,,3,ET03 R1,race,105,105,False,False,makes
+3,Toyota,,Toyota,,3,ET03 R2,race,114,114,False,False,makes
+3,Toyota,,Toyota,,4,ET04 R1,race,64,64,False,False,makes
+3,Toyota,,Toyota,,4,ET04 R2,race,114,114,False,False,makes
+3,Toyota,,Toyota,,5,ET05 R1,race,48,48,False,False,makes
+3,Toyota,,Toyota,,5,ET05 R2,race,83,83,False,False,makes
+3,Toyota,,Toyota,,6,ET06 R1,race,88,88,False,False,makes
+3,Toyota,,Toyota,,6,ET06 R2,race,116,116,False,False,makes
+3,Toyota,,Toyota,,7,ET07 R1,race,88,88,False,False,makes
+3,Toyota,,Toyota,,7,ET07 R2,race,138,138,False,False,makes
+3,Toyota,,Toyota,,8,ET08 R1,race,105,105,False,False,makes
+3,Toyota,,Toyota,,8,ET08 R2,race,149,149,False,False,makes
+3,Toyota,,Toyota,,9,ET09 ES,race,93,93,False,False,makes
+3,Toyota,,Toyota,,9,ET09 End.,race,128,128,False,False,makes
+3,Toyota,,Toyota,,10,ET10 R1,race,58,58,False,False,makes
+3,Toyota,,Toyota,,10,ET10 R2,race,138,138,False,False,makes
+3,Toyota,,Toyota,,11,ET11 R1,race,82,82,False,False,makes
+3,Toyota,,Toyota,,11,ET11 R2,race,83,83,False,False,makes

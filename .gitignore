@@ -4,3 +4,6 @@
 # Python cache
 __pycache__/
 *.pyc
+
+# Official data downloads (tools/update_official_data.py)
+.official_cache/
