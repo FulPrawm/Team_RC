@@ -3,6 +3,10 @@ name: Claude Code Review
 on:
   pull_request:
     types: [opened, synchronize, ready_for_review, reopened]
+    # Pull requests that only change data files (e.g. the automatic "Dados novos da Audace"
+    # ones) have no code to review, so they don't start a review.
+    paths-ignore:
+      - "Data/**"
     # Optional: Only run on specific file changes
     # paths:
     #   - "src/**/*.ts"
