@@ -115,8 +115,21 @@ st.subheader("Página Championship View")
 st.info(
     "A página **Championship View** mostra os campeonatos oficiais de montadoras, equipes e pilotos: classificação, "
     "evolução prova a prova, pontos por prova e quem pontuou para cada marca.\n\n"
-    "**Atualizar os dados oficiais depois de cada etapa** (grids, resultados e campeonatos):\n"
-    "1. `pip install pdfplumber`\n"
+    "Os dados oficiais (grids, resultados e campeonatos) ficam em `Data/Y26/Official`."
+)
+
+# Section on how the data is updated
+st.subheader("Atualização dos dados")
+st.info(
+    "Os arquivos de volta a volta e os dados oficiais vêm da cronometragem (Audace). **Não é preciso montar os "
+    "Excel à mão**: o script `tools/update_official_data.py` baixa o CSV \"Volta a Volta\" de cada sessão e grava "
+    "os Excel nas pastas de sempre (`Races` e `Practice_And_Qualy`, com os `Q` e `Q1` combinados), além dos grids, "
+    "resultados e campeonatos. Arquivos que já existem nunca são sobrescritos.\n\n"
+    "**Automático:** o GitHub roda o script todo dia às 22:30 e, no sábado e no domingo, também às 14:30. Quando há "
+    "dados novos, ele abre (ou atualiza) um pull request \"Dados novos da Audace\" com o resumo e as conferências. "
+    "Basta conferir e fazer o merge. Para rodar na hora: aba **Actions › Atualizar dados da Audace › Run workflow**.\n\n"
+    "**Manual:**\n"
+    "1. `pip install pandas openpyxl pdfplumber`\n"
     "2. `python tools/update_official_data.py`\n"
-    "3. Faça commit dos arquivos atualizados em `Data/Y26/Official`."
+    "3. Faça commit das pastas novas em `Data/Y26`."
 )

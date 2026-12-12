@@ -1,33 +1,48 @@
 """
-Update the official Stock Car Pro data used by the app (grids, results, championships).
+Update the Stock Car Pro data used by the app from the timing provider (crono.audacetech.com.br).
 
-Downloads, from the timing provider's site (crono.audacetech.com.br), the Grid PDF and
-the Resultado PDF of every race of the season and the three championship PDFs
-(drivers, teams, manufacturers), reads them and writes:
+1. Lap by lap ("Volta a Volta CSV" of every session) -> the same Excel files as before:
+       Data/Y26/Excel_Files/Races/ET12_Interlagos_II/ET12_R1.xlsx               (R1, R2, Endurance)
+       Data/Y26/Excel_Files/Practice_And_Qualy/ET12_Interlagos_II/ET12_TL1.xlsx  (SD, TL, Q, WU...)
+   plus ET12_Q1 (Q1 G1 + Q1 G2) and ET12_Q (every qualifying session) once qualifying is over.
+   Existing files are never overwritten (unless --overwrite), so files edited by hand stay as they are.
+   By default only the round in progress and newer rounds are imported (see --round / --all-rounds).
 
-    Data/Y26/Official/results.csv          one row per car per race: grid, finish, status
-    Data/Y26/Official/race_notes.csv       penalty notes printed on each grid and result
-    Data/Y26/Official/championship.csv     points per race of each driver / team / make
-                                           (Type 'pole': the pole points, which count for race 1)
-    Data/Y26/Official/championship_totals.csv
-    Data/Y26/Official/sources.csv          which PDF each race came from
+2. Official documents -> Data/Y26/Official/*.csv (all rounds, rebuilt every time):
+       results.csv              grid (Grid PDF, with pre-race penalties) and official finish of every race
+       race_notes.csv           penalty notes printed on each grid and result
+       championship.csv         points per race of each driver / team / make
+                                (Type 'pole': the pole points, which count for race 1)
+       championship_totals.csv  official totals and discards
+       sources.csv              which PDF each race came from
 
-Run it after each round (the app does not need pdfplumber, only this script does):
+3. Checks: championship rows add up to the printed totals and discards, and finishing positions
+   match the points scale. Problems are printed and written to the --summary file.
 
-    pip install pdfplumber
-    python tools/update_official_data.py            # 2026
-    python tools/update_official_data.py --year 2026 --seed <url of any round page>
+Run it after each session or round (the app itself does not need pdfplumber):
+
+    pip install pandas openpyxl pdfplumber
+    python tools/update_official_data.py
+    python tools/update_official_data.py --round 12 --overwrite     # rebuild one round's Excel files
+    python tools/update_official_data.py --skip-laps                 # official documents only
+
+The GitHub workflow .github/workflows/update-data.yml runs it on a schedule and opens a pull request.
 """
 
 import argparse
+import functools
+import csv
 import html
+import io
 import re
 import sys
+import unicodedata
 import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 import pdfplumber
 
@@ -68,33 +83,220 @@ def round_pages(seed: str, year: int) -> list[tuple[int, str]]:
     return sorted(out.items())
 
 
-def race_files(round_no: int, url: str) -> list[dict]:
-    """Grid PDF and Resultado PDF links of each race on a round page."""
+@functools.lru_cache(maxsize=None)
+def round_page(url: str) -> tuple[str, list[dict]]:
+    """Venue name and every (session, label, url) link of a round page."""
     page = _get(url).decode('utf-8', 'replace')
+    m = re.search(r'<title>(.*?)</title>', page, re.S)
+    parts = [p.strip() for p in html.unescape(m.group(1)).split('—')] if m else []
+    venue = parts[1] if len(parts) >= 3 else ''
     toks = re.finditer(r'<div class="sg-nome"><b>(.*?)</b></div>|<a class="fbtn" href="([^"]+)"[^>]*>(.*?)</a>', page)
-    session, files = None, []
-    for m in toks:
-        if m.group(1) is not None:
-            session = html.unescape(re.sub('<[^>]+>', '', m.group(1))).strip()
+    session, items = None, []
+    for t in toks:
+        if t.group(1) is not None:
+            session = html.unescape(re.sub('<[^>]+>', '', t.group(1))).strip()
             continue
-        label = html.unescape(m.group(3)).replace('↓', '').strip()
-        if label not in ('Resultado PDF', 'Grid PDF') or not session:
-            continue
-        if session == 'Prova 1':
-            tag = 'R1'
-        elif session == 'Prova 2':
-            tag = 'R2'
-        elif session.lower().startswith('endurance'):
-            tag = 'ES' if re.search(r'segment|20v', session, re.I) else 'End'
-        else:
-            continue
-        files.append({'round': round_no, 'tag': tag, 'kind': 'grid' if label == 'Grid PDF' else 'result',
-                      'url': urllib.parse.urljoin(url, m.group(2)), 'session': session})
+        if session:
+            items.append({'session': session, 'label': html.unescape(t.group(3)).replace('↓', '').strip(),
+                          'url': urllib.parse.urljoin(url, t.group(2))})
+    return venue, items
+
+
+def race_tag(session: str) -> str | None:
+    if session == 'Prova 1':
+        return 'R1'
+    if session == 'Prova 2':
+        return 'R2'
+    if session.lower().startswith('endurance'):
+        return 'ES' if re.search(r'segment|20v', session, re.I) else 'End'
+    return None
+
+
+def race_files(round_no: int, items: list[dict]) -> list[dict]:
+    """Grid PDF and Resultado PDF links of each race of a round."""
+    files = []
+    for it in items:
+        tag = race_tag(it['session'])
+        if tag and it['label'] in ('Resultado PDF', 'Grid PDF'):
+            files.append({'round': round_no, 'tag': tag, 'kind': 'grid' if it['label'] == 'Grid PDF' else 'result',
+                          'url': it['url'], 'session': it['session']})
     return files
 
 
 def race_id(round_no: int, tag: str) -> str:
     return f'ET{round_no:02d} ' + {'End': 'End.', 'ES': 'ES'}.get(tag, tag)
+
+
+# ---------------------------------------------------------------------------
+# Lap by lap (Volta a Volta CSV) -> Excel files of the app
+# ---------------------------------------------------------------------------
+LAP_COLUMNS = ['Car_ID', 'Lap', 'Lap Tm (S)', 'Crossing Time', 'S1 Tm', 'S2 Tm', 'S3 Tm', 'SPT', 'Avg Speed']
+SESSION_STEMS = [  # session name on the round page -> file name of the app
+    (r'^shakedown titulares', 'SD1'), (r'^shakedown convidados', 'SD2'), (r'^shakedown', 'SD'),
+    (r'^treino livre (\d)', 'TL{}'), (r'^warm', 'WU'),
+    (r'^classifica\w* q1 g(\d)', 'Q1G{}'), (r'^classifica\w* q1 titulares', 'Q1'),
+    (r'^classifica\w* q2 convidados', 'Q2'), (r'^classifica\w* q(\d)$', 'Q{}'),
+    (r'^prova (\d)', 'R{}'), (r'^endurance$', 'Endurance'),
+]
+RACE_STEM = re.compile(r'^(R\d|Endurance)$')
+QUALI_STEM = re.compile(r'^Q\d(G\d)?$')
+
+
+def session_stem(session: str) -> str | None:
+    for pat, fmt in SESSION_STEMS:
+        m = re.match(pat, session.strip(), re.I)
+        if m:
+            return fmt.format(*m.groups())
+    return None
+
+
+def _secs(v: str) -> float:
+    v = (v or '').strip()
+    if not v:
+        return np.nan
+    parts = v.split(':')
+    try:
+        out = float(parts[-1])
+        for i, p in enumerate(reversed(parts[:-1])):
+            out += float(p) * 60 ** (i + 1)
+        return out
+    except ValueError:
+        return np.nan
+
+
+def _speed(v: str) -> float:
+    try:
+        return float((v or '').strip().replace(',', '.'))
+    except ValueError:
+        return np.nan
+
+
+def _time_of_day(v: str) -> str | None:
+    """'08:01:51.978' / '8:42.673' -> '8:01:51.978' / '0:08:42.673' (what pandas.to_timedelta reads)."""
+    t = _secs(v)
+    if np.isnan(t):
+        return None
+    h, rest = divmod(t, 3600)
+    m, sec = divmod(rest, 60)
+    return f'{int(h)}:{int(m):02d}:{sec:06.3f}'
+
+
+def parse_laps_csv(data: bytes) -> pd.DataFrame:
+    """Volta a Volta CSV: a line '121 - DRIVER - Stock Car Pro' starts each car, then one row per lap."""
+    text = data.decode('utf-8-sig', 'replace')
+    reader = csv.reader(io.StringIO(text))
+    header = next(reader, [])
+    if 'Lap Tm' not in header:
+        raise ValueError('not a lap-by-lap CSV')
+    idx = {h: i for i, h in enumerate(header)}
+    rows, car = [], None
+    for r in reader:
+        if not any(x.strip() for x in r):
+            continue
+        if len(r) == 1:
+            m = re.match(r'\s*(\d+)\s*-', r[0])
+            car = int(m.group(1)) if m else None
+            continue
+        if car is None:
+            continue
+        g = lambda k: r[idx[k]] if k in idx and idx[k] < len(r) else ''
+        rows.append({'Car_ID': car, 'Lap': int(g('Lap')), 'Lap Tm (S)': _secs(g('Lap Tm')),
+                     'Crossing Time': _time_of_day(g('Time of Day')), 'S1 Tm': _secs(g('S1 Tm')),
+                     'S2 Tm': _secs(g('S2 Tm')), 'S3 Tm': _secs(g('S3 Tm')), 'SPT': _speed(g('SPT')),
+                     'Avg Speed': _speed(g('Speed'))})
+    return pd.DataFrame(rows, columns=LAP_COLUMNS)
+
+
+def _plain(s: str) -> str:
+    return unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+
+
+def round_folder(excel_root: Path, rnd: int, venue: str) -> str:
+    """Existing folder of the round, or a new one named after the venue (ET12_Interlagos_II)."""
+    folders = {d.name for kind in ('Races', 'Practice_And_Qualy') if (excel_root / kind).exists()
+               for d in (excel_root / kind).iterdir() if d.is_dir()}
+    for name in sorted(folders):
+        if re.match(rf'ET{rnd:02d}_', name):
+            return name
+    base = re.sub(r'\s+', '_', venue.strip()) or f'Etapa{rnd}'
+    visits = sum(1 for n in folders if '_' in n and _plain(re.sub(r'_(I|II|III|IV)$', '', n.split('_', 1)[1])) == _plain(base))
+    roman = ['', '_II', '_III', '_IV', '_V']
+    return f'ET{rnd:02d}_{base}{roman[min(visits, 4)]}'
+
+
+def _signature(df: pd.DataFrame) -> set:
+    return set(zip(df['Car_ID'], df['Lap'], df['Lap Tm (S)'].round(3)))
+
+
+def import_laps(rnd: int, venue: str, items: list[dict], excel_root: Path, cache: Path,
+                overwrite: bool, log: dict) -> None:
+    """Write the Excel file of every session of a round that has a Volta a Volta CSV."""
+    folder = round_folder(excel_root, rnd, venue)
+    sessions = []
+    for it in items:
+        if it['label'] != 'Volta a Volta CSV':
+            continue
+        stem = session_stem(it['session'])
+        if stem is None:
+            log['warnings'].append(f"ET{rnd:02d}: sessão não reconhecida, pulada: {it['session']}")
+            continue
+        raw = _get(it['url'])
+        (cache / f'ET{rnd:02d}_{stem}.csv').write_bytes(raw)
+        try:
+            df = parse_laps_csv(raw)
+        except ValueError:
+            log['warnings'].append(f"ET{rnd:02d} {stem}: o link do CSV não traz um volta a volta ({it['url']})")
+            continue
+        if df.empty:
+            continue
+        sessions.append({'stem': stem, 'session': it['session'], 'df': df, 'sig': _signature(df)})
+
+    # A link that points to another session's file: same laps as another session
+    skip = set()
+    for i, a in enumerate(sessions):
+        for b in sessions[i + 1:]:
+            inter = len(a['sig'] & b['sig'])
+            if inter / max(1, len(a['sig'] | b['sig'])) < 0.9:
+                small, big = (a, b) if len(a['sig']) <= len(b['sig']) else (b, a)
+                if inter / max(1, len(small['sig'])) >= 0.9:
+                    log['warnings'].append(f"ET{rnd:02d} {big['stem']} ({big['session']}): o CSV publicado também traz "
+                                           f"as voltas de {small['stem']}; importado como publicado")
+                continue
+            ra, rb = bool(RACE_STEM.match(a['stem'])), bool(RACE_STEM.match(b['stem']))
+            if ra != rb:
+                bad = [b if ra else a]
+            else:
+                bad = [a, b]
+            for x in bad:
+                skip.add(x['stem'])
+                log['warnings'].append(f"ET{rnd:02d} {x['stem']} ({x['session']}): o CSV publicado tem as mesmas "
+                                       f"voltas de {(b if x is a else a)['stem']}, então não foi importado")
+    sessions = [x for x in sessions if x['stem'] not in skip]
+
+    # Combined qualifying files, as the app's folders always had them
+    by_stem = {x['stem']: x['df'] for x in sessions}
+    quali = [x['stem'] for x in sessions if QUALI_STEM.match(x['stem'])]
+    done_quali = any(RACE_STEM.match(x['stem']) for x in sessions) or 'Q3' in by_stem
+    extra = []
+    if 'Q1' not in by_stem and {'Q1G1', 'Q1G2'} <= set(by_stem) and ('Q2' in by_stem or done_quali):
+        extra.append(('Q1', pd.concat([by_stem['Q1G1'], by_stem['Q1G2']], ignore_index=True)
+                      .drop_duplicates(['Car_ID', 'Lap', 'Lap Tm (S)', 'Crossing Time'])))
+    if done_quali and quali:
+        extra.append(('Q', pd.concat([by_stem[q] for q in quali], ignore_index=True)
+                      .drop_duplicates(['Car_ID', 'Lap', 'Lap Tm (S)', 'Crossing Time'])))
+
+    for stem, df in [(x['stem'], x['df']) for x in sessions] + extra:
+        kind = 'Races' if RACE_STEM.match(stem) else 'Practice_And_Qualy'
+        out = excel_root / kind / folder / f'ET{rnd:02d}_{stem}.xlsx'
+        # the session is already there, even under another round prefix (e.g. ET08_SD1 in ET09's folder)
+        same = [f for f in out.parent.glob(f'ET*_{stem}.xlsx')] if out.parent.exists() else []
+        if same and not overwrite:
+            log['kept'].append(str(same[0].relative_to(excel_root)))
+            continue
+        out = same[0] if same else out
+        out.parent.mkdir(parents=True, exist_ok=True)
+        df.to_excel(out, index=False, sheet_name='Laps')
+        log['written'].append(f"`{out.relative_to(excel_root)}` ({df['Car_ID'].nunique()} carros, {len(df)} voltas)")
 
 
 # ---------------------------------------------------------------------------
@@ -349,14 +551,14 @@ def parse_championship(path: Path, kind: str) -> tuple[list[dict], list[dict]]:
 # ---------------------------------------------------------------------------
 # Build the CSVs
 # ---------------------------------------------------------------------------
-def build(year: int, seed: str, cache: Path, out_dir: Path) -> None:
+def build_official(year: int, seed: str, cache: Path, out_dir: Path, log: dict) -> None:
     cache.mkdir(parents=True, exist_ok=True)
     out_dir.mkdir(parents=True, exist_ok=True)
+    before = _official_state(out_dir)
     sources, results, gnotes = [], [], []
     for rnd, url in round_pages(seed, year):
-        files = race_files(rnd, url)
+        files = race_files(rnd, round_page(url)[1])
         if not files:
-            print(f'ET{rnd:02d}: no race documents yet')
             continue
         by_tag = {}
         for f in files:
@@ -385,13 +587,17 @@ def build(year: int, seed: str, cache: Path, out_dir: Path) -> None:
             m['Race'], m['Round'], m['Race Tag'] = rid, rnd, tag
             results.append(m)
             print(f'{rid}: grid {len(g)} cars, result {len(r)} cars')
+            if 'grid' in docs and 'result' in docs:
+                no_grid = m[m['Grid Slot'].isna() & m['Status'].ne('Não largou')]['Car_ID'].tolist()
+                if len(no_grid) > 2:
+                    log['warnings'].append(f'{rid}: {len(no_grid)} carros do resultado não foram achados no grid')
     res = pd.concat(results, ignore_index=True)
     # make of each car: its own code, else the code it had in other races
     code = res.dropna(subset=['Make Code']).groupby('Car_ID')['Make Code'].agg(lambda s: s.mode().iat[0])
     res['Make Code'] = res['Make Code'].fillna(res['Car_ID'].map(code))
     res['Make'] = res['Make Code'].map(MAKE_CODES)
     cols = ['Race', 'Round', 'Race Tag', 'Car_ID', 'Grid Name', 'Make', 'Grid Slot', 'Grid', 'Finish', 'Status', 'Laps']
-    res = res[cols].sort_values(['Round', 'Race Tag', 'Finish', 'Grid'], na_position='last')
+    res = res[cols].sort_values(['Round', 'Race Tag', 'Finish', 'Grid', 'Car_ID'], na_position='last')
     for c in ['Grid Slot', 'Grid', 'Finish', 'Laps']:
         res[c] = res[c].astype('Int64')
     res.to_csv(out_dir / 'results.csv', index=False)
@@ -422,18 +628,125 @@ def build(year: int, seed: str, cache: Path, out_dir: Path) -> None:
     pd.DataFrame(sources).to_csv(out_dir / 'sources.csv', index=False)
     print('written to', out_dir)
 
+    after = _official_state(out_dir)
+    new_races = [r for r in after['races'] if r not in before['races']]
+    new_events = [e for e in after['events'] if e not in before['events']]
+    if new_races:
+        log['official'].append('Grid e resultado oficiais novos: ' + ', '.join(new_races))
+    if new_events:
+        log['official'].append('Campeonato atualizado com: ' + ', '.join(new_events))
+    log['checks'] += check_official(out_dir)
+
+
+def _official_state(out_dir: Path) -> dict:
+    races, events = [], []
+    if (out_dir / 'results.csv').exists():
+        r = pd.read_csv(out_dir / 'results.csv')
+        races = r.dropna(subset=['Finish'])['Race'].drop_duplicates().tolist()
+    if (out_dir / 'championship.csv').exists():
+        events = pd.read_csv(out_dir / 'championship.csv')['Event'].drop_duplicates().tolist()
+    return {'races': races, 'events': events}
+
+
+def check_official(out_dir: Path) -> list[tuple[bool, str]]:
+    """Consistency checks of the extracted official data: (passed, message)."""
+    out = []
+    ev = pd.read_csv(out_dir / 'championship.csv')
+    tot = pd.read_csv(out_dir / 'championship_totals.csv')
+    res = pd.read_csv(out_dir / 'results.csv')
+    names = {'drivers': 'pilotos', 'teams': 'equipes', 'makes': 'montadoras'}
+    for kind, g in ev.groupby('Championship'):
+        kept = g[~g['Discarded'].astype(bool)].groupby('Pos')['Points'].sum()
+        alls = g.groupby('Pos')['Points'].sum()
+        t = tot[tot['Championship'] == kind].set_index('Pos')
+        bad = int(((kept.reindex(t.index).fillna(0) != t['Total']) |
+                   ((alls - kept).reindex(t.index).fillna(0) != t['Discards'])).sum())
+        out.append((bad == 0, f'Campeonato de {names.get(kind, kind)}: '
+                               + ('todas as linhas somam o total impresso e os descartes'
+                                  if bad == 0 else f'{bad} linhas não somam o total impresso')))
+    drv = ev[(ev['Championship'] == 'drivers') & (ev['Type'] == 'race')]
+    scorers = set(drv['Car_ID'].dropna().astype(int))
+    cls = res.dropna(subset=['Finish'])
+    cls = cls[cls['Car_ID'].isin(scorers)].copy()
+    cls['Scoring Pos'] = cls.groupby('Race')['Finish'].rank(method='first')
+    m = cls.merge(drv[['Event', 'Car_ID', 'Points']], left_on=['Race', 'Car_ID'], right_on=['Event', 'Car_ID'])
+    m['Scale'] = m['Race Tag'].replace({'ES': 'R1', 'End': 'R2'})
+    amb = m.groupby(['Scale', 'Scoring Pos'])['Points'].nunique()
+    bad = amb[amb > 1]
+    out.append((bad.empty, 'Resultados × pontos: cada posição de chegada vale sempre os mesmos pontos'
+                if bad.empty else f'Resultados × pontos: {len(bad)} posições com pontos diferentes entre provas '
+                                  '(conferir grid/resultado da etapa nova)'))
+    return out
+
+
+def lap_rounds(seed: str, year: int, excel_root: Path, only: list[int] | None, all_rounds: bool) -> list[tuple[int, str]]:
+    """Rounds whose lap files to import: by default the newest round already in the repo (if it is
+    still the newest on the site, i.e. in progress) and every newer round."""
+    site = [(rnd, url) for rnd, url in round_pages(seed, year)
+            if any(it['label'] == 'Volta a Volta CSV' for it in round_page(url)[1])]
+    if only:
+        return [x for x in site if x[0] in only]
+    if all_rounds or not site:
+        return site
+    have = [int(m.group(1)) for kind in ('Races', 'Practice_And_Qualy') if (excel_root / kind).exists()
+            for d in (excel_root / kind).iterdir() if (m := re.match(r'ET(\d+)_', d.name))]
+    latest = max(have) if have else 0
+    newest_site = max(r for r, _ in site)
+    return [x for x in site if x[0] > latest or (x[0] == latest == newest_site)]
+
+
+def write_summary(path: Path, log: dict) -> None:
+    lines = ['## Dados novos da Audace', '']
+    if log['written']:
+        lines += ['### Volta a volta (Excel)', ''] + [f'- {w}' for w in log['written']] + ['']
+    else:
+        lines += ['Nenhum arquivo de volta a volta novo.', '']
+    if log['official']:
+        lines += ['### Documentos oficiais', ''] + [f'- {o}' for o in log['official']] + ['']
+    if log['checks']:
+        lines += ['### Conferências', ''] + [f"- {'✅' if ok else '⚠️'} {msg}" for ok, msg in log['checks']] + ['']
+    if log['warnings']:
+        lines += ['### Avisos', ''] + [f'- ⚠️ {w}' for w in log['warnings']] + ['']
+    lines += ['Arquivos que já existiam no repositório não foram alterados.', '']
+    path.write_text('\n'.join(lines), encoding='utf-8')
+
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--year', type=int, default=2026)
     ap.add_argument('--seed', help='URL of any round page of the season (its calendar lists every round)')
+    ap.add_argument('--round', type=int, action='append', help='import the lap files of this round (repeatable)')
+    ap.add_argument('--all-rounds', action='store_true', help='import the lap files of every round of the season')
+    ap.add_argument('--overwrite', action='store_true', help='rewrite lap Excel files that already exist')
+    ap.add_argument('--skip-laps', action='store_true', help='official documents only')
+    ap.add_argument('--skip-official', action='store_true', help='lap files only')
+    ap.add_argument('--summary', help='write a Markdown summary of what changed to this file')
     ap.add_argument('--cache', default=str(ROOT / '.official_cache'))
     a = ap.parse_args()
     seed = a.seed or SEEDS.get(a.year)
     if not seed:
         sys.exit('Pass --seed with the URL of a round page of that season.')
-    out_dir = ROOT / 'Data' / f'Y{a.year % 100}' / 'Official'
-    build(a.year, seed, Path(a.cache), out_dir)
+    data_dir = ROOT / 'Data' / f'Y{a.year % 100}'
+    cache = Path(a.cache)
+    cache.mkdir(parents=True, exist_ok=True)
+    log = {'written': [], 'kept': [], 'official': [], 'checks': [], 'warnings': []}
+
+    if not a.skip_laps:
+        for rnd, url in lap_rounds(seed, a.year, data_dir / 'Excel_Files', a.round, a.all_rounds):
+            venue, items = round_page(url)
+            print(f'ET{rnd:02d} {venue}: lap files')
+            import_laps(rnd, venue, items, data_dir / 'Excel_Files', cache, a.overwrite, log)
+    if not a.skip_official:
+        build_official(a.year, seed, cache, data_dir / 'Official', log)
+
+    for w in log['written']:
+        print('written:', w)
+    for ok, msg in log['checks']:
+        print('check:', 'OK ' if ok else 'FAIL', msg)
+    for w in log['warnings']:
+        print('WARNING:', w)
+    if a.summary:
+        write_summary(Path(a.summary), log)
 
 
 if __name__ == '__main__':

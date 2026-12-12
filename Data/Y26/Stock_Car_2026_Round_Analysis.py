@@ -124,8 +124,8 @@ def show(year: int = 2026):
     races_dir    = BASE_DIR / 'Excel_Files' / 'Races'
     practice_dir = BASE_DIR / 'Excel_Files' / 'Practice_And_Qualy'
     etapas = sorted(set(
-        list(os.listdir(races_dir))    if races_dir.exists()    else [] +
-        list(os.listdir(practice_dir)) if practice_dir.exists() else []
+        (os.listdir(races_dir)    if races_dir.exists()    else []) +
+        (os.listdir(practice_dir) if practice_dir.exists() else [])
     ))
     etapas = [e for e in etapas if (races_dir / e).is_dir() or (practice_dir / e).is_dir()]
 
