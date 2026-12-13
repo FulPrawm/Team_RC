@@ -228,6 +228,35 @@ def _signature(df: pd.DataFrame) -> set:
     return set(zip(df['Car_ID'], df['Lap'], df['Lap Tm (S)'].round(3)))
 
 
+def _owner_of_duplicate(a: dict, b: dict, sessions: list[dict]) -> dict | None:
+    """
+    Two qualifying links with the same file: when one of them is a Q1 group and the laps
+    have no car of the other Q1 group, the file is that Q1 group's (Q2 always has cars of
+    both groups). Returns the session the file belongs to, or None when it can't be told.
+    """
+    for grp, other in ((a, b), (b, a)):
+        m = re.fullmatch(r'Q1G(\d)', grp['stem'])
+        if not m or not re.fullmatch(r'Q\d', other['stem']):
+            continue
+        rest = [x for x in sessions if re.fullmatch(r'Q1G\d', x['stem']) and x['stem'] != grp['stem']]
+        if rest and all(not (set(grp['df']['Car_ID']) & set(x['df']['Car_ID'])) for x in rest):
+            return grp
+    return None
+
+
+def _grows(path: Path, df: pd.DataFrame) -> bool:
+    """A combined file (Q, Q1) is rewritten only when the new one adds laps to it, so it
+    follows the sessions as they are published without undoing edits made by hand."""
+    try:
+        old = pd.read_excel(path)
+    except Exception:
+        return False
+    key = ['Car_ID', 'Lap', 'Crossing Time']
+    a = set(map(tuple, old[key].astype(str).values))
+    b = set(map(tuple, df[key].astype(str).values))
+    return a < b
+
+
 def import_laps(rnd: int, venue: str, items: list[dict], excel_root: Path, cache: Path,
                 overwrite: bool, log: dict) -> None:
     """Write the Excel file of every session of a round that has a Volta a Volta CSV."""
@@ -263,14 +292,20 @@ def import_laps(rnd: int, venue: str, items: list[dict], excel_root: Path, cache
                                            f"as voltas de {small['stem']}; importado como publicado")
                 continue
             ra, rb = bool(RACE_STEM.match(a['stem'])), bool(RACE_STEM.match(b['stem']))
+            owner = _owner_of_duplicate(a, b, sessions)
             if ra != rb:
                 bad = [b if ra else a]
+            elif owner is not None:
+                bad = [b if owner is a else a]
             else:
                 bad = [a, b]
             for x in bad:
                 skip.add(x['stem'])
-                log['warnings'].append(f"ET{rnd:02d} {x['stem']} ({x['session']}): o CSV publicado tem as mesmas "
-                                       f"voltas de {(b if x is a else a)['stem']}, então não foi importado")
+                other = b if x is a else a
+                why = (f"a Audace publicou no link dele o arquivo de {other['stem']} (os carros são os do "
+                       f"{other['stem']}), então {x['stem']} ficou de fora" if owner is not None and len(bad) == 1
+                       else f"o CSV publicado tem as mesmas voltas de {other['stem']}, então não foi importado")
+                log['warnings'].append(f"ET{rnd:02d} {x['stem']} ({x['session']}): {why}")
     sessions = [x for x in sessions if x['stem'] not in skip]
 
     # Combined qualifying files, as the app's folders always had them
@@ -285,18 +320,21 @@ def import_laps(rnd: int, venue: str, items: list[dict], excel_root: Path, cache
         extra.append(('Q', pd.concat([by_stem[q] for q in quali], ignore_index=True)
                       .drop_duplicates(['Car_ID', 'Lap', 'Lap Tm (S)', 'Crossing Time'])))
 
+    combined = {stem for stem, _ in extra}
     for stem, df in [(x['stem'], x['df']) for x in sessions] + extra:
         kind = 'Races' if RACE_STEM.match(stem) else 'Practice_And_Qualy'
         out = excel_root / kind / folder / f'ET{rnd:02d}_{stem}.xlsx'
         # the session is already there, even under another round prefix (e.g. ET08_SD1 in ET09's folder)
         same = [f for f in out.parent.glob(f'ET*_{stem}.xlsx')] if out.parent.exists() else []
-        if same and not overwrite:
+        if same and not overwrite and not (stem in combined and _grows(same[0], df)):
             log['kept'].append(str(same[0].relative_to(excel_root)))
             continue
+        updated = bool(same)
         out = same[0] if same else out
         out.parent.mkdir(parents=True, exist_ok=True)
         df.to_excel(out, index=False, sheet_name='Laps')
-        log['written'].append(f"`{out.relative_to(excel_root)}` ({df['Car_ID'].nunique()} carros, {len(df)} voltas)")
+        log['written'].append(f"`{out.relative_to(excel_root)}` ({df['Car_ID'].nunique()} carros, {len(df)} voltas)"
+                              + (' — atualizado com as sessões novas' if updated else ''))
 
 
 # ---------------------------------------------------------------------------
@@ -581,7 +619,11 @@ def build_official(year: int, seed: str, cache: Path, out_dir: Path, log: dict) 
             r = pd.DataFrame(res, columns=['Car_ID', 'Finish', 'Status', 'Laps', 'Make Code', 'Result Text'])
             m = g.merge(r, on='Car_ID', how='outer')
             # On the grid but missing from the result: did not take the start
-            m.loc[m['Status'].isna() & m['Grid Slot'].notna(), 'Status'] = 'Não largou'
+            # (only once the result is out: the grid of a race is published before it is run)
+            if 'result' in docs:
+                m.loc[m['Status'].isna() & m['Grid Slot'].notna(), 'Status'] = 'Não largou'
+            else:
+                log['official'].append(f'Grid oficial publicado, resultado ainda não: {rid}')
             # Grid position = order among the cars lined up on the grid (slot 1 is often left empty)
             m['Grid'] = m['Grid Slot'].rank(method='first')
             m['Race'], m['Round'], m['Race Tag'] = rid, rnd, tag
@@ -707,7 +749,8 @@ def write_summary(path: Path, log: dict) -> None:
         lines += ['### Conferências', ''] + [f"- {'✅' if ok else '⚠️'} {msg}" for ok, msg in log['checks']] + ['']
     if log['warnings']:
         lines += ['### Avisos', ''] + [f'- ⚠️ {w}' for w in log['warnings']] + ['']
-    lines += ['Arquivos que já existiam no repositório não foram alterados.', '']
+    lines += ['Arquivos que já existiam no repositório não foram alterados, a não ser os combinados `Q` e `Q1` '
+              'quando ganham voltas de sessões novas.', '']
     path.write_text('\n'.join(lines), encoding='utf-8')
 
 

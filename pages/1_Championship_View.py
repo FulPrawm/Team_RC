@@ -203,7 +203,7 @@ st.markdown('  \n'.join(x for x in [leader_line('drivers', 'pilotos'), leader_li
 
 tabs = st.tabs(['🏭 Montadoras', '👥 Equipes', '🏁 Pilotos'])
 
-full = res[res['Race Tag'].isin(O.FULL_RACES)]
+full = res[res['Race Tag'].isin(O.FULL_RACES) & res['Status'].notna()]  # races already run
 
 # ===========================================================================
 with tabs[0]:
