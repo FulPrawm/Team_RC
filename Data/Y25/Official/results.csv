@@ -1,0 +1,707 @@
+Race,Round,Race Tag,Car_ID,Grid Name,Make,Grid Slot,Grid,Finish,Status,Laps
+ET01 R1,1,R1,88,FELIPE FRAGA,Mitsubishi,2,1,1,Classificado,31
+ET01 R1,1,R1,11,GAETANO DI MAURO,Mitsubishi,9,8,2,Classificado,31
+ET01 R1,1,R1,85,GUILHERME SALAS,Chevrolet,22,21,3,Classificado,31
+ET01 R1,1,R1,121,FELIPE BAPTISTA,Mitsubishi,7,6,4,Classificado,31
+ET01 R1,1,R1,12,LUCAS FORESTI,Chevrolet,8,7,5,Classificado,31
+ET01 R1,1,R1,90,RICARDO MAURICIO,Chevrolet,24,23,6,Classificado,31
+ET01 R1,1,R1,5,DENIS NAVARRO,Toyota,14,13,7,Classificado,31
+ET01 R1,1,R1,44,BRUNO BAPTISTA,Mitsubishi,15,14,8,Classificado,31
+ET01 R1,1,R1,8,RAFAEL SUZUKI,Chevrolet,31,30,9,Classificado,31
+ET01 R1,1,R1,111,RUBENS BARRICHELLO,Toyota,18,17,10,Classificado,31
+ET01 R1,1,R1,30,CESAR RAMOS,Toyota,19,18,11,Classificado,31
+ET01 R1,1,R1,10,RICARDO ZONTA,Mitsubishi,3,2,12,Classificado,31
+ET01 R1,1,R1,7,JOAO PAULO DE OLIVEIRA,Toyota,11,10,13,Classificado,31
+ET01 R1,1,R1,95,LUCAS KOHL,Chevrolet,29,28,14,Classificado,31
+ET01 R1,1,R1,6,HELIO CASTRONEVES,Chevrolet,25,24,15,Classificado,31
+ET01 R1,1,R1,51,ATILA ABREU,Chevrolet,23,22,16,Classificado,31
+ET01 R1,1,R1,81,ARTHUR LEIST,Toyota,16,15,17,Classificado,31
+ET01 R1,1,R1,38,ZEZINHO MUGIATTI,Toyota,20,19,18,Classificado,31
+ET01 R1,1,R1,444,VICENTE ORIGE,Mitsubishi,17,16,19,Classificado,31
+ET01 R1,1,R1,18,ALLAM KHODAIR,Mitsubishi,6,5,20,Classificado,30
+ET01 R1,1,R1,73,ENZO ELIAS,Chevrolet,28,27,21,Classificado,30
+ET01 R1,1,R1,21,THIAGO CAMILO,Toyota,5,4,22,Classificado,30
+ET01 R1,1,R1,29,DANIEL SERRA,Mitsubishi,12,11,23,Classificado,28
+ET01 R1,1,R1,101,GIANLUCA PETECOF,Mitsubishi,32,31,24,Classificado,24
+ET01 R1,1,R1,0,CACA BUENO,Chevrolet,4,3,,Não classificado,16
+ET01 R1,1,R1,9,ARTHUR GAMA,Toyota,10,9,,Não classificado,15
+ET01 R1,1,R1,33,NELSON PIQUET JR,Mitsubishi,13,12,,Não classificado,14
+ET01 R1,1,R1,83,GABRIEL CASAGRANDE,Chevrolet,21,20,,Não classificado,17
+ET01 R1,1,R1,301,RAFAEL REIS,Toyota,26,25,,Não classificado,18
+ET01 R1,1,R1,4,JULIO CAMPOS,Toyota,27,26,,Não classificado,9
+ET01 R1,1,R1,19,FELIPE MASSA,Chevrolet,30,29,,Não classificado,17
+ET02 R1,2,R1,101,GIANLUCA PETECOF,Mitsubishi,4,4,1,Classificado,29
+ET02 R1,2,R1,11,GAETANO DI MAURO,Mitsubishi,9,9,2,Classificado,29
+ET02 R1,2,R1,85,GUILHERME SALAS,Chevrolet,6,6,3,Classificado,29
+ET02 R1,2,R1,33,NELSON PIQUET JR,Mitsubishi,18,18,4,Classificado,29
+ET02 R1,2,R1,38,ZEZINHO MUGIATTI,Toyota,15,15,5,Classificado,29
+ET02 R1,2,R1,88,FELIPE FRAGA,Mitsubishi,11,11,6,Classificado,29
+ET02 R1,2,R1,83,GABRIEL CASAGRANDE,Chevrolet,12,12,7,Classificado,29
+ET02 R1,2,R1,121,FELIPE BAPTISTA,Mitsubishi,7,7,8,Classificado,29
+ET02 R1,2,R1,111,RUBENS BARRICHELLO,Toyota,21,21,9,Classificado,29
+ET02 R1,2,R1,5,DENIS NAVARRO,Toyota,20,20,10,Classificado,29
+ET02 R1,2,R1,73,ENZO ELIAS,Chevrolet,25,25,11,Classificado,29
+ET02 R1,2,R1,0,CACA BUENO,Chevrolet,14,14,12,Classificado,29
+ET02 R1,2,R1,90,RICARDO MAURICIO,Chevrolet,22,22,13,Classificado,29
+ET02 R1,2,R1,4,JULIO CAMPOS,Toyota,23,23,14,Classificado,29
+ET02 R1,2,R1,21,THIAGO CAMILO,Toyota,13,13,15,Classificado,29
+ET02 R1,2,R1,19,FELIPE MASSA,Chevrolet,3,3,16,Classificado,29
+ET02 R1,2,R1,12,LUCAS FORESTI,Chevrolet,24,24,17,Classificado,29
+ET02 R1,2,R1,8,RAFAEL SUZUKI,Chevrolet,1,1,18,Classificado,29
+ET02 R1,2,R1,444,VICENTE ORIGE,Mitsubishi,28,28,19,Classificado,29
+ET02 R1,2,R1,301,RAFAEL REIS,Toyota,17,17,20,Classificado,29
+ET02 R1,2,R1,9,ARTHUR GAMA,Toyota,16,16,21,Classificado,29
+ET02 R1,2,R1,95,LUCAS KOHL,Chevrolet,29,29,22,Classificado,29
+ET02 R1,2,R1,51,ATILA ABREU,Chevrolet,26,26,23,Classificado,29
+ET02 R1,2,R1,18,ALLAM KHODAIR,Mitsubishi,8,8,24,Classificado,29
+ET02 R1,2,R1,29,DANIEL SERRA,Mitsubishi,10,10,25,Classificado,29
+ET02 R1,2,R1,7,JOAO PAULO DE OLIVEIRA,Toyota,27,27,26,Classificado,28
+ET02 R1,2,R1,30,CESAR RAMOS,Toyota,5,5,27,Classificado,25
+ET02 R1,2,R1,44,BRUNO BAPTISTA,Mitsubishi,30,30,28,Classificado,23
+ET02 R1,2,R1,10,RICARDO ZONTA,Mitsubishi,2,2,,Não classificado,10
+ET02 R1,2,R1,81,ARTHUR LEIST,Toyota,19,19,,Não classificado,1
+ET02 R2,2,R2,18,ALLAM KHODAIR,Mitsubishi,4,4,1,Classificado,48
+ET02 R2,2,R2,88,FELIPE FRAGA,Mitsubishi,1,1,2,Classificado,48
+ET02 R2,2,R2,29,DANIEL SERRA,Mitsubishi,2,2,3,Classificado,48
+ET02 R2,2,R2,85,GUILHERME SALAS,Chevrolet,6,6,4,Classificado,48
+ET02 R2,2,R2,121,FELIPE BAPTISTA,Mitsubishi,5,5,5,Classificado,48
+ET02 R2,2,R2,101,GIANLUCA PETECOF,Mitsubishi,8,8,6,Classificado,48
+ET02 R2,2,R2,30,CESAR RAMOS,Toyota,7,7,7,Classificado,48
+ET02 R2,2,R2,21,THIAGO CAMILO,Toyota,13,13,8,Classificado,48
+ET02 R2,2,R2,10,RICARDO ZONTA,Mitsubishi,10,10,9,Classificado,48
+ET02 R2,2,R2,83,GABRIEL CASAGRANDE,Chevrolet,12,12,10,Classificado,48
+ET02 R2,2,R2,90,RICARDO MAURICIO,Chevrolet,22,22,11,Classificado,48
+ET02 R2,2,R2,111,RUBENS BARRICHELLO,Toyota,21,21,12,Classificado,48
+ET02 R2,2,R2,73,ENZO ELIAS,Chevrolet,25,25,13,Classificado,48
+ET02 R2,2,R2,38,ZEZINHO MUGIATTI,Toyota,16,16,14,Classificado,48
+ET02 R2,2,R2,33,NELSON PIQUET JR,Mitsubishi,15,15,15,Classificado,48
+ET02 R2,2,R2,7,JOAO PAULO DE OLIVEIRA,Toyota,27,27,16,Classificado,48
+ET02 R2,2,R2,5,DENIS NAVARRO,Toyota,20,20,17,Classificado,48
+ET02 R2,2,R2,12,LUCAS FORESTI,Chevrolet,24,24,18,Classificado,48
+ET02 R2,2,R2,9,ARTHUR GAMA,Toyota,17,17,19,Classificado,47
+ET02 R2,2,R2,444,VICENTE ORIGE,Mitsubishi,28,28,20,Classificado,47
+ET02 R2,2,R2,81,ARTHUR LEIST,Toyota,19,19,21,Classificado,46
+ET02 R2,2,R2,19,FELIPE MASSA,Chevrolet,9,9,22,Classificado,43
+ET02 R2,2,R2,0,CACA BUENO,Chevrolet,14,14,23,Classificado,41
+ET02 R2,2,R2,8,RAFAEL SUZUKI,Chevrolet,11,11,24,Classificado,36
+ET02 R2,2,R2,11,GAETANO DI MAURO,Mitsubishi,3,3,,Não classificado,19
+ET02 R2,2,R2,301,RAFAEL REIS,Toyota,18,18,,Não classificado,22
+ET02 R2,2,R2,4,JULIO CAMPOS,Toyota,23,23,,Não classificado,28
+ET02 R2,2,R2,51,ATILA ABREU,Chevrolet,26,26,,Não classificado,25
+ET02 R2,2,R2,95,LUCAS KOHL,Chevrolet,29,29,,Não classificado,5
+ET02 R2,2,R2,44,BRUNO BAPTISTA,Mitsubishi,30,30,,Não classificado,9
+ET03 R1,3,R1,11,GAETANO DI MAURO,Mitsubishi,6,6,1,Classificado,29
+ET03 R1,3,R1,30,CESAR RAMOS,Toyota,3,3,2,Classificado,29
+ET03 R1,3,R1,81,ARTHUR LEIST,Toyota,5,5,3,Classificado,29
+ET03 R1,3,R1,4,JULIO CAMPOS,Toyota,9,9,4,Classificado,29
+ET03 R1,3,R1,85,GUILHERME SALAS,Chevrolet,12,12,5,Classificado,29
+ET03 R1,3,R1,33,NELSON PIQUET JR,Mitsubishi,16,16,6,Classificado,29
+ET03 R1,3,R1,12,LUCAS FORESTI,Chevrolet,20,20,7,Classificado,29
+ET03 R1,3,R1,301,RAFAEL REIS,Toyota,28,28,8,Classificado,29
+ET03 R1,3,R1,101,GIANLUCA PETECOF,Mitsubishi,27,27,9,Classificado,29
+ET03 R1,3,R1,21,THIAGO CAMILO,Toyota,13,13,10,Classificado,29
+ET03 R1,3,R1,7,JOAO PAULO DE OLIVEIRA,Toyota,2,2,11,Classificado,29
+ET03 R1,3,R1,73,ENZO ELIAS,Chevrolet,19,19,12,Classificado,29
+ET03 R1,3,R1,95,LUCAS KOHL,Chevrolet,31,31,13,Classificado,29
+ET03 R1,3,R1,111,RUBENS BARRICHELLO,Toyota,24,24,14,Classificado,29
+ET03 R1,3,R1,0,CACA BUENO,Chevrolet,7,7,15,Classificado,29
+ET03 R1,3,R1,121,FELIPE BAPTISTA,Mitsubishi,14,14,16,Classificado,29
+ET03 R1,3,R1,6,HELIO CASTRONEVES,Chevrolet,29,29,17,Classificado,28
+ET03 R1,3,R1,9,ARTHUR GAMA,Toyota,23,23,18,Classificado,28
+ET03 R1,3,R1,44,BRUNO BAPTISTA,Mitsubishi,25,25,19,Classificado,27
+ET03 R1,3,R1,10,RICARDO ZONTA,Mitsubishi,18,18,20,Classificado,25
+ET03 R1,3,R1,8,RAFAEL SUZUKI,Chevrolet,8,8,21,Classificado,23
+ET03 R1,3,R1,90,RICARDO MAURICIO,Chevrolet,1,1,22,Classificado,22
+ET03 R1,3,R1,83,GABRIEL CASAGRANDE,Chevrolet,4,4,,Não largou,0
+ET03 R1,3,R1,19,FELIPE MASSA,Chevrolet,10,10,,Não classificado,13
+ET03 R1,3,R1,29,DANIEL SERRA,Mitsubishi,11,11,,Não classificado,16
+ET03 R1,3,R1,18,ALLAM KHODAIR,Mitsubishi,15,15,,Não classificado,3
+ET03 R1,3,R1,38,ZEZINHO MUGGIATI,Toyota,17,17,,Não classificado,3
+ET03 R1,3,R1,5,DENIS NAVARRO,Toyota,21,21,,Não classificado,17
+ET03 R1,3,R1,51,ATILA ABREU,Chevrolet,22,22,,Não largou,0
+ET03 R1,3,R1,88,FELIPE FRAGA,Mitsubishi,26,26,,Não classificado,16
+ET03 R1,3,R1,444,VICENTE ORIGE,Mitsubishi,30,30,,Não largou,0
+ET03 R2,3,R2,85,GUILHERME SALAS,Chevrolet,1,1,1,Classificado,40
+ET03 R2,3,R2,4,JULIO CAMPOS,Toyota,4,4,2,Classificado,40
+ET03 R2,3,R2,8,RAFAEL SUZUKI,Chevrolet,5,5,3,Classificado,40
+ET03 R2,3,R2,0,CACA BUENO,Chevrolet,6,6,4,Classificado,40
+ET03 R2,3,R2,11,GAETANO DI MAURO,Mitsubishi,7,7,5,Classificado,40
+ET03 R2,3,R2,81,ARTHUR LEIST,Toyota,8,8,6,Classificado,40
+ET03 R2,3,R2,18,ALLAM KHODAIR,Mitsubishi,15,15,7,Classificado,40
+ET03 R2,3,R2,30,CESAR RAMOS,Toyota,10,10,8,Classificado,40
+ET03 R2,3,R2,7,JOAO PAULO DE OLIVEIRA,Toyota,11,11,9,Classificado,40
+ET03 R2,3,R2,51,ATILA ABREU,Chevrolet,22,22,10,Classificado,40
+ET03 R2,3,R2,111,RUBENS BARRICHELLO,Toyota,24,24,11,Classificado,40
+ET03 R2,3,R2,101,GIANLUCA PETECOF,Mitsubishi,27,27,12,Classificado,40
+ET03 R2,3,R2,444,VICENTE ORIGE,Mitsubishi,30,30,13,Classificado,40
+ET03 R2,3,R2,95,LUCAS KOHL,Chevrolet,31,31,14,Classificado,40
+ET03 R2,3,R2,33,NELSON PIQUET JR,Mitsubishi,16,16,15,Classificado,40
+ET03 R2,3,R2,121,FELIPE BAPTISTA,Mitsubishi,14,14,16,Classificado,40
+ET03 R2,3,R2,88,FELIPE FRAGA,Mitsubishi,26,26,17,Classificado,40
+ET03 R2,3,R2,29,DANIEL SERRA,Mitsubishi,2,2,18,Classificado,40
+ET03 R2,3,R2,38,ZEZINHO MUGGIATI,Toyota,17,17,19,Classificado,40
+ET03 R2,3,R2,301,RAFAEL REIS,Toyota,28,28,20,Classificado,39
+ET03 R2,3,R2,44,BRUNO BAPTISTA,Mitsubishi,25,25,21,Classificado,38
+ET03 R2,3,R2,73,ENZO ELIAS,Chevrolet,19,19,22,Classificado,38
+ET03 R2,3,R2,6,HELIO CASTRONEVES,Chevrolet,29,29,23,Classificado,38
+ET03 R2,3,R2,83,GABRIEL CASAGRANDE,Chevrolet,9,9,24,Classificado,35
+ET03 R2,3,R2,10,RICARDO ZONTA,Mitsubishi,18,18,25,Classificado,34
+ET03 R2,3,R2,21,THIAGO CAMILO,Toyota,13,13,26,Classificado,32
+ET03 R2,3,R2,90,RICARDO MAURICIO,Chevrolet,12,12,27,Classificado,32
+ET03 R2,3,R2,19,FELIPE MASSA,Chevrolet,3,3,,Não classificado,29
+ET03 R2,3,R2,12,LUCAS FORESTI,Chevrolet,20,20,,Não classificado,19
+ET03 R2,3,R2,5,DENIS NAVARRO,Toyota,21,21,,Não classificado,10
+ET03 R2,3,R2,9,ARTHUR GAMA,Toyota,23,23,,Não classificado,23
+ET04 R1,4,R1,73,ENZO ELIAS,Chevrolet,1,1,1,Classificado,21
+ET04 R1,4,R1,121,FELIPE BAPTISTA,Mitsubishi,12,12,2,Classificado,21
+ET04 R1,4,R1,30,CESAR RAMOS,Toyota,3,3,3,Classificado,21
+ET04 R1,4,R1,11,GAETANO DI MAURO,Mitsubishi,5,5,4,Classificado,21
+ET04 R1,4,R1,81,ARTHUR LEIST,Toyota,4,4,5,Classificado,21
+ET04 R1,4,R1,19,FELIPE MASSA,Chevrolet,6,6,6,Classificado,21
+ET04 R1,4,R1,88,FELIPE FRAGA,Mitsubishi,11,11,7,Classificado,21
+ET04 R1,4,R1,51,ATILA ABREU,Chevrolet,10,10,8,Classificado,21
+ET04 R1,4,R1,83,GABRIEL CASAGRANDE,Chevrolet,8,8,9,Classificado,21
+ET04 R1,4,R1,5,DENIS NAVARRO,Toyota,24,24,10,Classificado,21
+ET04 R1,4,R1,90,RICARDO MAURICIO,Chevrolet,22,22,11,Classificado,21
+ET04 R1,4,R1,12,LUCAS FORESTI,Chevrolet,14,14,12,Classificado,21
+ET04 R1,4,R1,9,ARTHUR GAMA,Toyota,16,16,13,Classificado,21
+ET04 R1,4,R1,101,GIANLUCA PETECOF,Mitsubishi,28,28,14,Classificado,21
+ET04 R1,4,R1,0,CACA BUENO,Chevrolet,27,27,15,Classificado,21
+ET04 R1,4,R1,29,DANIEL SERRA,Mitsubishi,17,17,16,Classificado,21
+ET04 R1,4,R1,4,JULIO CAMPOS,Toyota,7,7,17,Classificado,21
+ET04 R1,4,R1,38,ZEZINHO MUGGIATI,Toyota,25,25,18,Classificado,21
+ET04 R1,4,R1,301,RAFAEL REIS,Toyota,19,19,19,Classificado,21
+ET04 R1,4,R1,95,LUCAS KOHL,Chevrolet,30,30,20,Classificado,21
+ET04 R1,4,R1,444,VICENTE ORIGE,Mitsubishi,20,20,21,Classificado,21
+ET04 R1,4,R1,85,GUILHERME SALAS,Chevrolet,26,26,22,Classificado,21
+ET04 R1,4,R1,33,NELSON PIQUET JR,Mitsubishi,9,9,23,Classificado,21
+ET04 R1,4,R1,18,ALLAM KHODAIR,Mitsubishi,29,29,24,Classificado,21
+ET04 R1,4,R1,6,HELIO CASTRONEVES,Chevrolet,31,31,25,Classificado,21
+ET04 R1,4,R1,111,RUBENS BARRICHELLO,Toyota,23,23,26,Classificado,21
+ET04 R1,4,R1,10,RICARDO ZONTA,Mitsubishi,21,21,27,Classificado,21
+ET04 R1,4,R1,8,RAFAEL SUZUKI,Chevrolet,13,13,28,Classificado,21
+ET04 R1,4,R1,7,JOAO PAULO DE OLIVEIRA,Toyota,18,18,29,Classificado,21
+ET04 R1,4,R1,44,BRUNO BAPTISTA,Mitsubishi,15,15,30,Classificado,17
+ET04 R1,4,R1,21,THIAGO CAMILO,Toyota,2,2,,Não largou,0
+ET04 R2,4,R2,33,NELSON PIQUET JR,Mitsubishi,3,3,1,Classificado,32
+ET04 R2,4,R2,11,GAETANO DI MAURO,Mitsubishi,7,7,2,Classificado,32
+ET04 R2,4,R2,81,ARTHUR LEIST,Toyota,8,8,3,Classificado,32
+ET04 R2,4,R2,88,FELIPE FRAGA,Mitsubishi,12,12,4,Classificado,32
+ET04 R2,4,R2,73,ENZO ELIAS,Chevrolet,11,11,5,Classificado,32
+ET04 R2,4,R2,12,LUCAS FORESTI,Chevrolet,14,14,6,Classificado,32
+ET04 R2,4,R2,21,THIAGO CAMILO,Toyota,10,10,7,Classificado,32
+ET04 R2,4,R2,111,RUBENS BARRICHELLO,Toyota,24,24,8,Classificado,32
+ET04 R2,4,R2,121,FELIPE BAPTISTA,Mitsubishi,1,1,9,Classificado,32
+ET04 R2,4,R2,8,RAFAEL SUZUKI,Chevrolet,13,13,10,Classificado,32
+ET04 R2,4,R2,29,DANIEL SERRA,Mitsubishi,18,18,11,Classificado,32
+ET04 R2,4,R2,7,JOAO PAULO DE OLIVEIRA,Toyota,19,19,12,Classificado,32
+ET04 R2,4,R2,18,ALLAM KHODAIR,Mitsubishi,29,29,13,Classificado,32
+ET04 R2,4,R2,5,DENIS NAVARRO,Toyota,25,25,14,Classificado,32
+ET04 R2,4,R2,10,RICARDO ZONTA,Mitsubishi,22,22,15,Classificado,32
+ET04 R2,4,R2,90,RICARDO MAURICIO,Chevrolet,23,23,16,Classificado,32
+ET04 R2,4,R2,95,LUCAS KOHL,Chevrolet,30,30,17,Classificado,32
+ET04 R2,4,R2,83,GABRIEL CASAGRANDE,Chevrolet,4,4,18,Classificado,32
+ET04 R2,4,R2,9,ARTHUR GAMA,Toyota,17,17,19,Classificado,32
+ET04 R2,4,R2,4,JULIO CAMPOS,Toyota,5,5,20,Classificado,32
+ET04 R2,4,R2,38,ZEZINHO MUGGIATI,Toyota,15,15,21,Classificado,32
+ET04 R2,4,R2,0,CACA BUENO,Chevrolet,27,27,22,Classificado,32
+ET04 R2,4,R2,444,VICENTE ORIGE,Mitsubishi,21,21,23,Classificado,32
+ET04 R2,4,R2,30,CESAR RAMOS,Toyota,9,9,24,Classificado,25
+ET04 R2,4,R2,51,ATILA ABREU,Chevrolet,2,2,,Não classificado,11
+ET04 R2,4,R2,19,FELIPE MASSA,Chevrolet,6,6,,Não classificado,16
+ET04 R2,4,R2,44,BRUNO BAPTISTA,Mitsubishi,16,16,,Desclassificado,28
+ET04 R2,4,R2,301,RAFAEL REIS,Toyota,20,20,,Não classificado,3
+ET04 R2,4,R2,85,GUILHERME SALAS,Chevrolet,26,26,,Não classificado,10
+ET04 R2,4,R2,101,GIANLUCA PETECOF,Mitsubishi,28,28,,Não classificado,9
+ET04 R2,4,R2,6,HELIO CASTRONEVES,Chevrolet,31,31,,Não classificado,19
+ET05 R1,5,R1,11,GAETANO DI MAURO,Mitsubishi,2,1,1,Classificado,23
+ET05 R1,5,R1,85,GUILHERME SALAS,Chevrolet,3,2,2,Classificado,23
+ET05 R1,5,R1,21,THIAGO CAMILO,Toyota,5,4,3,Classificado,23
+ET05 R1,5,R1,19,FELIPE MASSA,Chevrolet,7,6,4,Classificado,23
+ET05 R1,5,R1,83,GABRIEL CASAGRANDE,Chevrolet,9,8,5,Classificado,23
+ET05 R1,5,R1,88,FELIPE FRAGA,Mitsubishi,12,11,6,Classificado,23
+ET05 R1,5,R1,121,FELIPE BAPTISTA,Mitsubishi,8,7,7,Classificado,23
+ET05 R1,5,R1,30,CESAR RAMOS,Toyota,13,12,8,Classificado,23
+ET05 R1,5,R1,51,ATILA ABREU,Chevrolet,17,16,9,Classificado,23
+ET05 R1,5,R1,33,NELSON PIQUET JR,Mitsubishi,14,13,10,Classificado,23
+ET05 R1,5,R1,73,ENZO ELIAS,Chevrolet,10,9,11,Classificado,23
+ET05 R1,5,R1,5,DENIS NAVARRO,Toyota,15,14,12,Classificado,23
+ET05 R1,5,R1,44,BRUNO BAPTISTA,Mitsubishi,16,15,13,Classificado,23
+ET05 R1,5,R1,81,ARTHUR LEIST,Toyota,18,17,14,Classificado,23
+ET05 R1,5,R1,111,RUBENS BARRICHELLO,Toyota,21,20,15,Classificado,23
+ET05 R1,5,R1,29,DANIEL SERRA,Mitsubishi,20,19,16,Classificado,23
+ET05 R1,5,R1,444,VICENTE ORIGE,Mitsubishi,19,18,17,Classificado,23
+ET05 R1,5,R1,8,RAFAEL SUZUKI,Chevrolet,6,5,18,Classificado,23
+ET05 R1,5,R1,90,RICARDO MAURICIO,Chevrolet,29,28,19,Classificado,23
+ET05 R1,5,R1,7,JOAO PAULO DE OLIVEIRA,Toyota,24,23,20,Classificado,23
+ET05 R1,5,R1,38,ZEZINHO MUGGIATI,Toyota,32,31,21,Classificado,23
+ET05 R1,5,R1,0,CACA BUENO,Chevrolet,23,22,22,Classificado,23
+ET05 R1,5,R1,95,LUCAS KOHL,Chevrolet,31,30,23,Classificado,23
+ET05 R1,5,R1,301,RAFAEL REIS,Toyota,22,21,24,Classificado,23
+ET05 R1,5,R1,10,RICARDO ZONTA,Mitsubishi,27,26,25,Classificado,23
+ET05 R1,5,R1,9,ARTHUR GAMA,Toyota,28,27,26,Classificado,23
+ET05 R1,5,R1,101,GIANLUCA PETECOF,Mitsubishi,25,24,27,Classificado,23
+ET05 R1,5,R1,12,LUCAS FORESTI,Chevrolet,4,3,28,Classificado,19
+ET05 R1,5,R1,4,JULIO CAMPOS,Toyota,11,10,29,Classificado,18
+ET05 R1,5,R1,6,HELIO CASTRONEVES,Chevrolet,26,25,,Não classificado,14
+ET05 R1,5,R1,18,ALLAM KHODAIR,Mitsubishi,30,29,,Não largou,0
+ET05 R2,5,R2,30,CESAR RAMOS,Toyota,2,1,1,Classificado,36
+ET05 R2,5,R2,121,FELIPE BAPTISTA,Mitsubishi,7,6,2,Classificado,36
+ET05 R2,5,R2,88,FELIPE FRAGA,Mitsubishi,3,2,3,Classificado,36
+ET05 R2,5,R2,19,FELIPE MASSA,Chevrolet,8,7,4,Classificado,36
+ET05 R2,5,R2,73,ENZO ELIAS,Chevrolet,5,4,5,Classificado,36
+ET05 R2,5,R2,21,THIAGO CAMILO,Toyota,10,9,6,Classificado,36
+ET05 R2,5,R2,12,LUCAS FORESTI,Chevrolet,11,10,7,Classificado,36
+ET05 R2,5,R2,8,RAFAEL SUZUKI,Chevrolet,9,8,8,Classificado,36
+ET05 R2,5,R2,81,ARTHUR LEIST,Toyota,18,17,9,Classificado,36
+ET05 R2,5,R2,85,GUILHERME SALAS,Chevrolet,12,11,10,Classificado,36
+ET05 R2,5,R2,51,ATILA ABREU,Chevrolet,17,16,11,Classificado,36
+ET05 R2,5,R2,29,DANIEL SERRA,Mitsubishi,21,20,12,Classificado,36
+ET05 R2,5,R2,0,CACA BUENO,Chevrolet,20,19,13,Classificado,36
+ET05 R2,5,R2,111,RUBENS BARRICHELLO,Toyota,22,21,14,Classificado,36
+ET05 R2,5,R2,33,NELSON PIQUET JR,Mitsubishi,14,13,15,Classificado,36
+ET05 R2,5,R2,10,RICARDO ZONTA,Mitsubishi,27,26,16,Classificado,36
+ET05 R2,5,R2,18,ALLAM KHODAIR,Mitsubishi,30,29,17,Classificado,36
+ET05 R2,5,R2,95,LUCAS KOHL,Chevrolet,31,30,18,Classificado,36
+ET05 R2,5,R2,6,HELIO CASTRONEVES,Chevrolet,26,25,19,Classificado,36
+ET05 R2,5,R2,38,ZEZINHO MUGGIATI,Toyota,32,31,20,Classificado,36
+ET05 R2,5,R2,90,RICARDO MAURICIO,Chevrolet,29,28,21,Classificado,36
+ET05 R2,5,R2,11,GAETANO DI MAURO,Mitsubishi,13,12,22,Classificado,36
+ET05 R2,5,R2,44,BRUNO BAPTISTA,Mitsubishi,16,15,23,Classificado,36
+ET05 R2,5,R2,101,GIANLUCA PETECOF,Mitsubishi,25,24,24,Classificado,36
+ET05 R2,5,R2,5,DENIS NAVARRO,Toyota,15,14,25,Classificado,35
+ET05 R2,5,R2,83,GABRIEL CASAGRANDE,Chevrolet,6,5,26,Classificado,29
+ET05 R2,5,R2,4,JULIO CAMPOS,Toyota,4,3,27,Classificado,27
+ET05 R2,5,R2,444,VICENTE ORIGE,Mitsubishi,19,18,,Não classificado,2
+ET05 R2,5,R2,301,RAFAEL REIS,Toyota,23,22,,Não classificado,12
+ET05 R2,5,R2,7,JOAO PAULO DE OLIVEIRA,Toyota,24,23,,Não classificado,7
+ET05 R2,5,R2,9,ARTHUR GAMA,Toyota,28,27,,Não classificado,11
+ET06 R1,6,R1,9,ARTHUR GAMA,Toyota,1,1,1,Classificado,29
+ET06 R1,6,R1,4,JULIO CAMPOS,Toyota,2,2,2,Classificado,29
+ET06 R1,6,R1,7,JOAO PAULO DE OLIVEIRA,Toyota,4,4,3,Classificado,29
+ET06 R1,6,R1,88,FELIPE FRAGA,Mitsubishi,10,10,4,Classificado,29
+ET06 R1,6,R1,29,DANIEL SERRA,Mitsubishi,6,6,5,Classificado,29
+ET06 R1,6,R1,12,LUCAS FORESTI,Chevrolet,5,5,6,Classificado,29
+ET06 R1,6,R1,8,RAFAEL SUZUKI,Chevrolet,8,8,7,Classificado,29
+ET06 R1,6,R1,83,GABRIEL CASAGRANDE,Chevrolet,7,7,8,Classificado,29
+ET06 R1,6,R1,44,BRUNO BAPTISTA,Mitsubishi,3,3,9,Classificado,29
+ET06 R1,6,R1,73,ENZO ELIAS,Chevrolet,11,11,10,Classificado,29
+ET06 R1,6,R1,33,NELSON PIQUET JR,Mitsubishi,13,13,11,Classificado,29
+ET06 R1,6,R1,10,RICARDO ZONTA,Mitsubishi,9,9,12,Classificado,29
+ET06 R1,6,R1,85,GUILHERME SALAS,Chevrolet,22,22,13,Classificado,29
+ET06 R1,6,R1,101,GIANLUCA PETECOF,Mitsubishi,14,14,14,Classificado,29
+ET06 R1,6,R1,111,RUBENS BARRICHELLO,Toyota,26,26,15,Classificado,29
+ET06 R1,6,R1,30,CESAR RAMOS,Toyota,15,15,16,Classificado,29
+ET06 R1,6,R1,51,ATILA ABREU,Chevrolet,19,19,17,Classificado,29
+ET06 R1,6,R1,38,ZEZINHO MUGGIATI,Toyota,21,21,18,Classificado,29
+ET06 R1,6,R1,301,RAFAEL REIS,Toyota,23,23,19,Classificado,29
+ET06 R1,6,R1,19,FELIPE MASSA,Chevrolet,20,20,20,Classificado,29
+ET06 R1,6,R1,11,GAETANO DI MAURO,Mitsubishi,12,12,21,Classificado,29
+ET06 R1,6,R1,21,THIAGO CAMILO,Toyota,16,16,22,Classificado,29
+ET06 R1,6,R1,18,ALLAM KHODAIR,Mitsubishi,18,18,23,Classificado,29
+ET06 R1,6,R1,90,RICARDO MAURICIO,Chevrolet,29,29,24,Classificado,29
+ET06 R1,6,R1,444,VICENTE ORIGE,Mitsubishi,27,27,25,Classificado,29
+ET06 R1,6,R1,5,DENIS NAVARRO,Toyota,30,30,26,Classificado,29
+ET06 R1,6,R1,6,HELIO CASTRONEVES,Chevrolet,31,31,27,Classificado,29
+ET06 R1,6,R1,95,LUCAS KOHL,Chevrolet,28,28,28,Classificado,29
+ET06 R1,6,R1,81,ARTHUR LEIST,Toyota,24,24,29,Classificado,24
+ET06 R1,6,R1,121,FELIPE BAPTISTA,Mitsubishi,17,17,30,Classificado,23
+ET06 R1,6,R1,0,CACA BUENO,Chevrolet,25,25,,Não classificado,8
+ET06 R2,6,R2,11,GAETANO DI MAURO,Mitsubishi,1,1,1,Classificado,43
+ET06 R2,6,R2,88,FELIPE FRAGA,Mitsubishi,3,3,2,Classificado,43
+ET06 R2,6,R2,73,ENZO ELIAS,Chevrolet,2,2,3,Classificado,43
+ET06 R2,6,R2,83,GABRIEL CASAGRANDE,Chevrolet,6,6,4,Classificado,43
+ET06 R2,6,R2,21,THIAGO CAMILO,Toyota,16,16,5,Classificado,43
+ET06 R2,6,R2,8,RAFAEL SUZUKI,Chevrolet,5,5,6,Classificado,43
+ET06 R2,6,R2,29,DANIEL SERRA,Mitsubishi,7,7,7,Classificado,43
+ET06 R2,6,R2,33,NELSON PIQUET JR,Mitsubishi,13,13,8,Classificado,43
+ET06 R2,6,R2,101,GIANLUCA PETECOF,Mitsubishi,14,14,9,Classificado,43
+ET06 R2,6,R2,81,ARTHUR LEIST,Toyota,24,24,10,Classificado,43
+ET06 R2,6,R2,4,JULIO CAMPOS,Toyota,11,11,11,Classificado,43
+ET06 R2,6,R2,18,ALLAM KHODAIR,Mitsubishi,18,18,12,Classificado,43
+ET06 R2,6,R2,38,ZEZINHO MUGGIATI,Toyota,17,17,13,Classificado,43
+ET06 R2,6,R2,9,ARTHUR GAMA,Toyota,12,12,14,Classificado,43
+ET06 R2,6,R2,121,FELIPE BAPTISTA,Mitsubishi,20,20,15,Classificado,43
+ET06 R2,6,R2,90,RICARDO MAURICIO,Chevrolet,29,29,16,Classificado,43
+ET06 R2,6,R2,10,RICARDO ZONTA,Mitsubishi,4,4,17,Classificado,43
+ET06 R2,6,R2,19,FELIPE MASSA,Chevrolet,21,21,18,Classificado,43
+ET06 R2,6,R2,7,JOAO PAULO DE OLIVEIRA,Toyota,9,9,19,Classificado,43
+ET06 R2,6,R2,95,LUCAS KOHL,Chevrolet,28,28,20,Classificado,43
+ET06 R2,6,R2,44,BRUNO BAPTISTA,Mitsubishi,10,10,21,Classificado,43
+ET06 R2,6,R2,6,HELIO CASTRONEVES,Chevrolet,31,31,22,Classificado,43
+ET06 R2,6,R2,0,CACA BUENO,Chevrolet,25,25,23,Classificado,43
+ET06 R2,6,R2,12,LUCAS FORESTI,Chevrolet,8,8,24,Classificado,43
+ET06 R2,6,R2,51,ATILA ABREU,Chevrolet,19,19,25,Classificado,43
+ET06 R2,6,R2,444,VICENTE ORIGE,Mitsubishi,27,27,26,Classificado,43
+ET06 R2,6,R2,111,RUBENS BARRICHELLO,Toyota,26,26,27,Classificado,43
+ET06 R2,6,R2,85,GUILHERME SALAS,Chevrolet,22,22,28,Classificado,42
+ET06 R2,6,R2,30,CESAR RAMOS,Toyota,15,15,,Não classificado,15
+ET06 R2,6,R2,301,RAFAEL REIS,Toyota,23,23,,Não classificado,6
+ET06 R2,6,R2,5,DENIS NAVARRO,Toyota,30,30,,Não classificado,1
+ET07 R1,7,R1,101,GIANLUCA PETECOF,Mitsubishi,1,1,1,Classificado,19
+ET07 R1,7,R1,7,JOAO PAULO DE OLIVEIRA,Toyota,2,2,2,Classificado,19
+ET07 R1,7,R1,21,THIAGO CAMILO,Toyota,3,3,3,Classificado,19
+ET07 R1,7,R1,51,ATILA ABREU,Chevrolet,4,4,4,Classificado,19
+ET07 R1,7,R1,88,FELIPE FRAGA,Mitsubishi,8,8,5,Classificado,19
+ET07 R1,7,R1,85,GUILHERME SALAS,Chevrolet,10,10,6,Classificado,19
+ET07 R1,7,R1,121,FELIPE BAPTISTA,Mitsubishi,20,20,7,Classificado,19
+ET07 R1,7,R1,8,RAFAEL SUZUKI,Chevrolet,7,7,8,Classificado,19
+ET07 R1,7,R1,11,GAETANO DI MAURO,Mitsubishi,6,6,9,Classificado,19
+ET07 R1,7,R1,81,ARTHUR LEIST,Toyota,12,12,10,Classificado,19
+ET07 R1,7,R1,44,BRUNO BAPTISTA,Mitsubishi,16,16,11,Classificado,19
+ET07 R1,7,R1,30,CESAR RAMOS,Toyota,9,9,12,Classificado,19
+ET07 R1,7,R1,0,CACA BUENO,Chevrolet,22,22,13,Classificado,19
+ET07 R1,7,R1,6,HELIO CASTRONEVES,Chevrolet,27,27,14,Classificado,19
+ET07 R1,7,R1,29,DANIEL SERRA,Mitsubishi,14,14,15,Classificado,19
+ET07 R1,7,R1,83,GABRIEL CASAGRANDE,Chevrolet,5,5,16,Classificado,19
+ET07 R1,7,R1,9,ARTHUR GAMA,Toyota,24,24,17,Classificado,19
+ET07 R1,7,R1,10,RICARDO ZONTA,Mitsubishi,17,17,18,Classificado,19
+ET07 R1,7,R1,90,RICARDO MAURICIO,Chevrolet,25,25,19,Classificado,19
+ET07 R1,7,R1,444,VICENTE ORIGE,Mitsubishi,30,30,20,Classificado,19
+ET07 R1,7,R1,5,DENIS NAVARRO,Toyota,23,23,21,Classificado,19
+ET07 R1,7,R1,19,FELIPE MASSA,Chevrolet,19,19,22,Classificado,19
+ET07 R1,7,R1,72,ANTONELLA BASSANI,Toyota,28,28,23,Classificado,19
+ET07 R1,7,R1,33,NELSON PIQUET JR,Mitsubishi,13,13,24,Classificado,19
+ET07 R1,7,R1,12,LUCAS FORESTI,Chevrolet,29,29,25,Classificado,19
+ET07 R1,7,R1,95,LUCAS KOHL,Chevrolet,31,31,26,Classificado,19
+ET07 R1,7,R1,301,RAFAEL REIS,Toyota,21,21,27,Classificado,19
+ET07 R1,7,R1,4,JULIO CAMPOS,Toyota,11,11,28,Classificado,16
+ET07 R1,7,R1,73,ENZO ELIAS,Chevrolet,15,15,,Não classificado,3
+ET07 R1,7,R1,18,ALLAM KHODAIR,Mitsubishi,18,18,,Não classificado,1
+ET07 R1,7,R1,38,ZEZINHO MUGGIATI,Toyota,26,26,,Não classificado,1
+ET07 R2,7,R2,85,GUILHERME SALAS,Chevrolet,3,3,1,Classificado,31
+ET07 R2,7,R2,88,FELIPE FRAGA,Mitsubishi,5,5,2,Classificado,31
+ET07 R2,7,R2,11,GAETANO DI MAURO,Mitsubishi,7,7,3,Classificado,31
+ET07 R2,7,R2,83,GABRIEL CASAGRANDE,Chevrolet,8,8,4,Classificado,31
+ET07 R2,7,R2,51,ATILA ABREU,Chevrolet,9,9,5,Classificado,31
+ET07 R2,7,R2,7,JOAO PAULO DE OLIVEIRA,Toyota,11,11,6,Classificado,31
+ET07 R2,7,R2,29,DANIEL SERRA,Mitsubishi,14,14,7,Classificado,31
+ET07 R2,7,R2,21,THIAGO CAMILO,Toyota,10,10,8,Classificado,31
+ET07 R2,7,R2,18,ALLAM KHODAIR,Mitsubishi,18,18,9,Classificado,31
+ET07 R2,7,R2,44,BRUNO BAPTISTA,Mitsubishi,16,16,10,Classificado,31
+ET07 R2,7,R2,90,RICARDO MAURICIO,Chevrolet,25,25,11,Classificado,31
+ET07 R2,7,R2,5,DENIS NAVARRO,Toyota,23,23,12,Classificado,31
+ET07 R2,7,R2,6,HELIO CASTRONEVES,Chevrolet,27,27,13,Classificado,31
+ET07 R2,7,R2,10,RICARDO ZONTA,Mitsubishi,17,17,14,Classificado,31
+ET07 R2,7,R2,9,ARTHUR GAMA,Toyota,24,24,15,Classificado,31
+ET07 R2,7,R2,8,RAFAEL SUZUKI,Chevrolet,6,6,16,Classificado,31
+ET07 R2,7,R2,73,ENZO ELIAS,Chevrolet,15,15,17,Classificado,31
+ET07 R2,7,R2,72,ANTONELLA BASSANI,Toyota,28,28,18,Classificado,31
+ET07 R2,7,R2,95,LUCAS KOHL,Chevrolet,31,31,19,Classificado,31
+ET07 R2,7,R2,19,FELIPE MASSA,Chevrolet,19,19,20,Classificado,31
+ET07 R2,7,R2,38,ZEZINHO MUGGIATI,Toyota,26,26,21,Classificado,30
+ET07 R2,7,R2,444,VICENTE ORIGE,Mitsubishi,30,30,22,Classificado,30
+ET07 R2,7,R2,301,RAFAEL REIS,Toyota,21,21,23,Classificado,27
+ET07 R2,7,R2,33,NELSON PIQUET JR,Mitsubishi,13,13,24,Classificado,26
+ET07 R2,7,R2,81,ARTHUR LEIST,Toyota,1,1,,Não classificado,22
+ET07 R2,7,R2,4,JULIO CAMPOS,Toyota,2,2,,Não largou,0
+ET07 R2,7,R2,30,CESAR RAMOS,Toyota,4,4,,Não classificado,20
+ET07 R2,7,R2,101,GIANLUCA PETECOF,Mitsubishi,12,12,,Não classificado,18
+ET07 R2,7,R2,121,FELIPE BAPTISTA,Mitsubishi,20,20,,Não classificado,18
+ET07 R2,7,R2,0,CACA BUENO,Chevrolet,22,22,,Não classificado,15
+ET07 R2,7,R2,12,LUCAS FORESTI,Chevrolet,29,29,,Não classificado,16
+ET08 R1,8,R1,81,ARTHUR LEIST,Toyota,2,2,1,Classificado,20
+ET08 R1,8,R1,4,JULIO CAMPOS,Toyota,3,3,2,Classificado,20
+ET08 R1,8,R1,44,BRUNO BAPTISTA,Mitsubishi,1,1,3,Classificado,20
+ET08 R1,8,R1,111,RUBENS BARRICHELLO,Toyota,7,7,4,Classificado,20
+ET08 R1,8,R1,73,ENZO ELIAS,Chevrolet,4,4,5,Classificado,20
+ET08 R1,8,R1,21,THIAGO CAMILO,Toyota,27,27,6,Classificado,20
+ET08 R1,8,R1,6,HELIO CASTRONEVES,Chevrolet,19,19,7,Classificado,20
+ET08 R1,8,R1,11,GAETANO DI MAURO,Mitsubishi,16,16,8,Classificado,20
+ET08 R1,8,R1,8,RAFAEL SUZUKI,Chevrolet,12,12,9,Classificado,20
+ET08 R1,8,R1,85,GUILHERME SALAS,Chevrolet,15,15,10,Classificado,20
+ET08 R1,8,R1,88,FELIPE FRAGA,Mitsubishi,20,20,11,Classificado,20
+ET08 R1,8,R1,5,DENIS NAVARRO,Toyota,24,24,12,Classificado,20
+ET08 R1,8,R1,12,LUCAS FORESTI,Chevrolet,23,23,13,Classificado,20
+ET08 R1,8,R1,9,ARTHUR GAMA,Toyota,21,21,14,Classificado,20
+ET08 R1,8,R1,90,RICARDO MAURICIO,Chevrolet,30,30,15,Classificado,20
+ET08 R1,8,R1,30,CESAR RAMOS,Toyota,31,31,16,Classificado,20
+ET08 R1,8,R1,83,GABRIEL CASAGRANDE,Chevrolet,10,10,17,Classificado,20
+ET08 R1,8,R1,10,RICARDO ZONTA,Mitsubishi,29,29,18,Classificado,20
+ET08 R1,8,R1,19,FELIPE MASSA,Chevrolet,8,8,19,Classificado,20
+ET08 R1,8,R1,51,ATILA ABREU,Chevrolet,9,9,20,Classificado,20
+ET08 R1,8,R1,0,CACA BUENO,Chevrolet,18,18,21,Classificado,20
+ET08 R1,8,R1,101,GIANLUCA PETECOF,Mitsubishi,25,25,22,Classificado,20
+ET08 R1,8,R1,33,NELSON PIQUET JR,Mitsubishi,11,11,23,Classificado,20
+ET08 R1,8,R1,121,FELIPE BAPTISTA,Mitsubishi,5,5,,Desclassificado,0
+ET08 R1,8,R1,7,JOAO PAULO DE OLIVEIRA,Toyota,6,6,,Não classificado,1
+ET08 R1,8,R1,38,ZEZINHO MUGGIATI,Toyota,13,13,,Não largou,0
+ET08 R1,8,R1,18,ALLAM KHODAIR,Mitsubishi,14,14,,Não largou,0
+ET08 R1,8,R1,301,RAFAEL REIS,Toyota,17,17,,Não classificado,1
+ET08 R1,8,R1,444,VICENTE ORIGE,Mitsubishi,22,22,,Não largou,0
+ET08 R1,8,R1,29,DANIEL SERRA,Mitsubishi,26,26,,Não largou,0
+ET08 R1,8,R1,95,LUCAS KOHL,Chevrolet,28,28,,Não classificado,4
+ET08 R2,8,R2,8,RAFAEL SUZUKI,Chevrolet,1,1,1,Classificado,33
+ET08 R2,8,R2,83,GABRIEL CASAGRANDE,Chevrolet,3,3,2,Classificado,33
+ET08 R2,8,R2,33,NELSON PIQUET JR,Mitsubishi,2,2,3,Classificado,33
+ET08 R2,8,R2,19,FELIPE MASSA,Chevrolet,5,5,4,Classificado,33
+ET08 R2,8,R2,111,RUBENS BARRICHELLO,Toyota,6,6,5,Classificado,33
+ET08 R2,8,R2,51,ATILA ABREU,Chevrolet,4,4,6,Classificado,33
+ET08 R2,8,R2,81,ARTHUR LEIST,Toyota,10,10,7,Classificado,33
+ET08 R2,8,R2,4,JULIO CAMPOS,Toyota,9,9,8,Classificado,33
+ET08 R2,8,R2,73,ENZO ELIAS,Chevrolet,8,8,9,Classificado,33
+ET08 R2,8,R2,7,JOAO PAULO DE OLIVEIRA,Toyota,7,7,10,Classificado,33
+ET08 R2,8,R2,18,ALLAM KHODAIR,Mitsubishi,13,13,11,Classificado,33
+ET08 R2,8,R2,88,FELIPE FRAGA,Mitsubishi,19,19,12,Classificado,33
+ET08 R2,8,R2,44,BRUNO BAPTISTA,Mitsubishi,11,11,13,Classificado,33
+ET08 R2,8,R2,12,LUCAS FORESTI,Chevrolet,22,22,14,Classificado,33
+ET08 R2,8,R2,5,DENIS NAVARRO,Toyota,23,23,15,Classificado,33
+ET08 R2,8,R2,0,CACA BUENO,Chevrolet,17,17,16,Classificado,33
+ET08 R2,8,R2,10,RICARDO ZONTA,Mitsubishi,28,28,17,Classificado,33
+ET08 R2,8,R2,30,CESAR RAMOS,Toyota,30,30,18,Classificado,33
+ET08 R2,8,R2,101,GIANLUCA PETECOF,Mitsubishi,24,24,19,Classificado,33
+ET08 R2,8,R2,90,RICARDO MAURICIO,Chevrolet,29,29,20,Classificado,33
+ET08 R2,8,R2,6,HELIO CASTRONEVES,Chevrolet,18,18,21,Classificado,33
+ET08 R2,8,R2,95,LUCAS KOHL,Chevrolet,27,27,22,Classificado,33
+ET08 R2,8,R2,444,VICENTE ORIGE,Mitsubishi,21,21,23,Classificado,33
+ET08 R2,8,R2,21,THIAGO CAMILO,Toyota,26,26,24,Classificado,30
+ET08 R2,8,R2,301,RAFAEL REIS,Toyota,16,16,25,Classificado,26
+ET08 R2,8,R2,85,GUILHERME SALAS,Chevrolet,14,14,26,Classificado,25
+ET08 R2,8,R2,38,ZEZINHO MUGGIATI,Toyota,12,12,,Não largou,0
+ET08 R2,8,R2,11,GAETANO DI MAURO,Mitsubishi,15,15,,Não classificado,5
+ET08 R2,8,R2,9,ARTHUR GAMA,Toyota,20,20,,Não classificado,4
+ET08 R2,8,R2,29,DANIEL SERRA,Mitsubishi,25,25,,Não classificado,22
+ET09 R1,9,R1,11,GAETANO DI MAURO,Mitsubishi,3,2,1,Classificado,21
+ET09 R1,9,R1,18,ALLAM KHODAIR,Mitsubishi,4,3,2,Classificado,21
+ET09 R1,9,R1,33,NELSON PIQUET JR,Mitsubishi,7,6,3,Classificado,21
+ET09 R1,9,R1,10,RICARDO ZONTA,Mitsubishi,5,4,4,Classificado,21
+ET09 R1,9,R1,83,GABRIEL CASAGRANDE,Chevrolet,2,1,5,Classificado,21
+ET09 R1,9,R1,21,THIAGO CAMILO,Toyota,12,11,6,Classificado,21
+ET09 R1,9,R1,90,RICARDO MAURICIO,Chevrolet,9,8,7,Classificado,21
+ET09 R1,9,R1,4,JULIO CAMPOS,Toyota,10,9,8,Classificado,21
+ET09 R1,9,R1,29,DANIEL SERRA,Mitsubishi,14,13,9,Classificado,21
+ET09 R1,9,R1,51,ATILA ABREU,Chevrolet,6,5,10,Classificado,21
+ET09 R1,9,R1,19,FELIPE MASSA,Chevrolet,11,10,11,Classificado,21
+ET09 R1,9,R1,12,LUCAS FORESTI,Chevrolet,17,16,12,Classificado,21
+ET09 R1,9,R1,85,GUILHERME SALAS,Chevrolet,22,21,13,Classificado,21
+ET09 R1,9,R1,101,GIANLUCA PETECOF,Mitsubishi,18,17,14,Classificado,21
+ET09 R1,9,R1,9,ARTHUR GAMA,Toyota,19,18,15,Classificado,21
+ET09 R1,9,R1,301,RAFAEL REIS,Toyota,32,31,16,Classificado,21
+ET09 R1,9,R1,81,ARTHUR LEIST,Toyota,8,7,17,Classificado,21
+ET09 R1,9,R1,6,HELIO CASTRONEVES,Chevrolet,28,27,18,Classificado,21
+ET09 R1,9,R1,121,FELIPE BAPTISTA,Mitsubishi,25,24,19,Classificado,21
+ET09 R1,9,R1,111,RUBENS BARRICHELLO,Toyota,31,30,20,Classificado,21
+ET09 R1,9,R1,38,ZEZINHO MUGGIATI,Toyota,29,28,21,Classificado,21
+ET09 R1,9,R1,44,BRUNO BAPTISTA,Mitsubishi,26,25,22,Classificado,21
+ET09 R1,9,R1,7,JOAO PAULO DE OLIVEIRA,Toyota,24,23,23,Classificado,21
+ET09 R1,9,R1,73,ENZO ELIAS,Chevrolet,20,19,24,Classificado,21
+ET09 R1,9,R1,0,CACA BUENO,Chevrolet,15,14,25,Classificado,21
+ET09 R1,9,R1,444,VICENTE ORIGE,Mitsubishi,30,29,26,Classificado,21
+ET09 R1,9,R1,70,RAFAEL SUZUKI,Chevrolet,21,20,27,Classificado,21
+ET09 R1,9,R1,30,CESAR RAMOS,Toyota,13,12,28,Classificado,17
+ET09 R1,9,R1,5,DENIS NAVARRO,Toyota,16,15,,Não classificado,2
+ET09 R1,9,R1,88,FELIPE FRAGA,Mitsubishi,23,22,,Não classificado,8
+ET09 R1,9,R1,95,LUCAS KOHL,Chevrolet,27,26,,Não classificado,10
+ET09 R2,9,R2,21,THIAGO CAMILO,Toyota,2,1,1,Classificado,30
+ET09 R2,9,R2,4,JULIO CAMPOS,Toyota,4,3,2,Classificado,30
+ET09 R2,9,R2,88,FELIPE FRAGA,Mitsubishi,23,22,3,Classificado,30
+ET09 R2,9,R2,81,ARTHUR LEIST,Toyota,7,6,4,Classificado,30
+ET09 R2,9,R2,83,GABRIEL CASAGRANDE,Chevrolet,13,12,5,Classificado,30
+ET09 R2,9,R2,73,ENZO ELIAS,Chevrolet,20,19,6,Classificado,30
+ET09 R2,9,R2,90,RICARDO MAURICIO,Chevrolet,6,5,7,Classificado,30
+ET09 R2,9,R2,0,CACA BUENO,Chevrolet,15,14,8,Classificado,30
+ET09 R2,9,R2,101,GIANLUCA PETECOF,Mitsubishi,18,17,9,Classificado,30
+ET09 R2,9,R2,111,RUBENS BARRICHELLO,Toyota,31,30,10,Classificado,30
+ET09 R2,9,R2,11,GAETANO DI MAURO,Mitsubishi,12,11,11,Classificado,30
+ET09 R2,9,R2,9,ARTHUR GAMA,Toyota,19,18,12,Classificado,30
+ET09 R2,9,R2,70,RAFAEL SUZUKI,Chevrolet,21,20,13,Classificado,30
+ET09 R2,9,R2,7,JOAO PAULO DE OLIVEIRA,Toyota,24,23,14,Classificado,30
+ET09 R2,9,R2,38,ZEZINHO MUGGIATI,Toyota,29,28,15,Classificado,30
+ET09 R2,9,R2,6,HELIO CASTRONEVES,Chevrolet,28,27,16,Classificado,30
+ET09 R2,9,R2,85,GUILHERME SALAS,Chevrolet,22,21,17,Classificado,30
+ET09 R2,9,R2,301,RAFAEL REIS,Toyota,32,31,18,Classificado,30
+ET09 R2,9,R2,95,LUCAS KOHL,Chevrolet,27,26,19,Classificado,30
+ET09 R2,9,R2,10,RICARDO ZONTA,Mitsubishi,10,9,20,Classificado,30
+ET09 R2,9,R2,33,NELSON PIQUET JR,Mitsubishi,8,7,21,Classificado,30
+ET09 R2,9,R2,51,ATILA ABREU,Chevrolet,9,8,22,Classificado,30
+ET09 R2,9,R2,5,DENIS NAVARRO,Toyota,16,15,23,Classificado,25
+ET09 R2,9,R2,121,FELIPE BAPTISTA,Mitsubishi,25,24,24,Classificado,24
+ET09 R2,9,R2,12,LUCAS FORESTI,Chevrolet,17,16,25,Classificado,24
+ET09 R2,9,R2,29,DANIEL SERRA,Mitsubishi,14,13,26,Classificado,24
+ET09 R2,9,R2,19,FELIPE MASSA,Chevrolet,3,2,,Não classificado,5
+ET09 R2,9,R2,30,CESAR RAMOS,Toyota,5,4,,Não largou,0
+ET09 R2,9,R2,18,ALLAM KHODAIR,Mitsubishi,11,10,,Não classificado,19
+ET09 R2,9,R2,44,BRUNO BAPTISTA,Mitsubishi,26,25,,Desclassificado,27
+ET09 R2,9,R2,444,VICENTE ORIGE,Mitsubishi,30,29,,Não largou,0
+ET10 R1,10,R1,90,RICARDO MAURICIO,Chevrolet,2,1,1,Classificado,16
+ET10 R1,10,R1,81,ARTHUR LEIST,Toyota,3,2,2,Classificado,16
+ET10 R1,10,R1,33,NELSON PIQUET JR,Mitsubishi,6,5,3,Classificado,16
+ET10 R1,10,R1,83,GABRIEL CASAGRANDE,Chevrolet,5,4,4,Classificado,16
+ET10 R1,10,R1,11,GAETANO DI MAURO,Mitsubishi,8,7,5,Classificado,16
+ET10 R1,10,R1,19,FELIPE MASSA,Chevrolet,13,12,6,Classificado,16
+ET10 R1,10,R1,88,FELIPE FRAGA,Mitsubishi,10,9,7,Classificado,16
+ET10 R1,10,R1,7,JOAO PAULO DE OLIVEIRA,Toyota,9,8,8,Classificado,16
+ET10 R1,10,R1,18,ALLAM KHODAIR,Mitsubishi,14,13,9,Classificado,16
+ET10 R1,10,R1,30,CESAR RAMOS,Toyota,21,20,10,Classificado,16
+ET10 R1,10,R1,4,JULIO CAMPOS,Toyota,19,18,11,Classificado,16
+ET10 R1,10,R1,9,ARTHUR GAMA,Toyota,12,11,12,Classificado,16
+ET10 R1,10,R1,38,ZEZINHO MUGGIATI,Toyota,16,15,13,Classificado,16
+ET10 R1,10,R1,51,ATILA ABREU,Chevrolet,26,25,14,Classificado,16
+ET10 R1,10,R1,10,RICARDO ZONTA,Mitsubishi,23,22,15,Classificado,16
+ET10 R1,10,R1,5,DENIS NAVARRO,Toyota,24,23,16,Classificado,16
+ET10 R1,10,R1,0,CACA BUENO,Chevrolet,20,19,17,Classificado,16
+ET10 R1,10,R1,85,GUILHERME SALAS,Chevrolet,32,31,18,Classificado,16
+ET10 R1,10,R1,44,BRUNO BAPTISTA,Mitsubishi,27,26,19,Classificado,16
+ET10 R1,10,R1,70,RAFAEL SUZUKI,Chevrolet,11,10,20,Classificado,16
+ET10 R1,10,R1,301,RAFAEL REIS,Toyota,25,24,21,Classificado,16
+ET10 R1,10,R1,111,RUBENS BARRICHELLO,Toyota,28,27,22,Classificado,16
+ET10 R1,10,R1,29,DANIEL SERRA,Mitsubishi,22,21,23,Classificado,16
+ET10 R1,10,R1,95,LUCAS KOHL,Chevrolet,30,29,24,Classificado,16
+ET10 R1,10,R1,12,LUCAS FORESTI,Chevrolet,17,16,25,Classificado,16
+ET10 R1,10,R1,121,FELIPE BAPTISTA,Mitsubishi,4,3,26,Classificado,16
+ET10 R1,10,R1,21,THIAGO CAMILO,Toyota,18,17,27,Classificado,16
+ET10 R1,10,R1,101,GIANLUCA PETECOF,Mitsubishi,15,14,28,Classificado,16
+ET10 R1,10,R1,444,VICENTE ORIGE,Mitsubishi,31,30,29,Classificado,16
+ET10 R1,10,R1,6,HELIO CASTRONEVES,Chevrolet,29,28,30,Classificado,16
+ET10 R1,10,R1,73,ENZO ELIAS,Chevrolet,7,6,,Não classificado,5
+ET10 R2,10,R2,90,RICARDO MAURICIO,Chevrolet,13,12,1,Classificado,23
+ET10 R2,10,R2,301,RAFAEL REIS,Toyota,25,24,2,Classificado,23
+ET10 R2,10,R2,0,CACA BUENO,Chevrolet,20,19,3,Classificado,23
+ET10 R2,10,R2,73,ENZO ELIAS,Chevrolet,8,7,4,Classificado,23
+ET10 R2,10,R2,12,LUCAS FORESTI,Chevrolet,17,16,5,Classificado,23
+ET10 R2,10,R2,44,BRUNO BAPTISTA,Mitsubishi,27,26,6,Classificado,23
+ET10 R2,10,R2,5,DENIS NAVARRO,Toyota,21,20,7,Classificado,23
+ET10 R2,10,R2,88,FELIPE FRAGA,Mitsubishi,5,4,8,Classificado,23
+ET10 R2,10,R2,70,RAFAEL SUZUKI,Chevrolet,4,3,9,Classificado,23
+ET10 R2,10,R2,9,ARTHUR GAMA,Toyota,3,2,10,Classificado,23
+ET10 R2,10,R2,19,FELIPE MASSA,Chevrolet,2,1,11,Classificado,23
+ET10 R2,10,R2,83,GABRIEL CASAGRANDE,Chevrolet,10,9,12,Classificado,23
+ET10 R2,10,R2,33,NELSON PIQUET JR,Mitsubishi,9,8,13,Classificado,23
+ET10 R2,10,R2,85,GUILHERME SALAS,Chevrolet,32,31,14,Classificado,23
+ET10 R2,10,R2,7,JOAO PAULO DE OLIVEIRA,Toyota,6,5,15,Classificado,23
+ET10 R2,10,R2,6,HELIO CASTRONEVES,Chevrolet,29,28,16,Classificado,23
+ET10 R2,10,R2,95,LUCAS KOHL,Chevrolet,30,29,17,Classificado,23
+ET10 R2,10,R2,444,VICENTE ORIGE,Mitsubishi,31,30,18,Classificado,23
+ET10 R2,10,R2,111,RUBENS BARRICHELLO,Toyota,28,27,19,Classificado,23
+ET10 R2,10,R2,29,DANIEL SERRA,Mitsubishi,23,22,20,Classificado,23
+ET10 R2,10,R2,81,ARTHUR LEIST,Toyota,12,11,21,Classificado,23
+ET10 R2,10,R2,21,THIAGO CAMILO,Toyota,18,17,22,Classificado,23
+ET10 R2,10,R2,38,ZEZINHO MUGGIATI,Toyota,16,15,23,Classificado,23
+ET10 R2,10,R2,11,GAETANO DI MAURO,Mitsubishi,7,6,24,Classificado,23
+ET10 R2,10,R2,18,ALLAM KHODAIR,Mitsubishi,14,13,25,Classificado,23
+ET10 R2,10,R2,10,RICARDO ZONTA,Mitsubishi,24,23,26,Classificado,22
+ET10 R2,10,R2,121,FELIPE BAPTISTA,Mitsubishi,11,10,,Não classificado,11
+ET10 R2,10,R2,101,GIANLUCA PETECOF,Mitsubishi,15,14,,Não classificado,11
+ET10 R2,10,R2,4,JULIO CAMPOS,Toyota,19,18,,Não classificado,16
+ET10 R2,10,R2,30,CESAR RAMOS,Toyota,22,21,,Não classificado,13
+ET10 R2,10,R2,51,ATILA ABREU,Chevrolet,26,25,,Não classificado,11
+ET11 R1,11,R1,88,FELIPE FRAGA,Mitsubishi,10,9,1,Classificado,13
+ET11 R1,11,R1,81,ARTHUR LEIST,Toyota,15,14,2,Classificado,13
+ET11 R1,11,R1,33,NELSON PIQUET JR,Mitsubishi,12,11,3,Classificado,13
+ET11 R1,11,R1,29,DANIEL SERRA,Mitsubishi,18,17,4,Classificado,13
+ET11 R1,11,R1,5,DENIS NAVARRO,Toyota,22,21,5,Classificado,13
+ET11 R1,11,R1,9,ARTHUR GAMA,Toyota,21,20,6,Classificado,13
+ET11 R1,11,R1,38,ZEZINHO MUGGIATI,Toyota,19,18,7,Classificado,13
+ET11 R1,11,R1,95,LUCAS KOHL,Chevrolet,26,25,8,Classificado,13
+ET11 R1,11,R1,83,GABRIEL CASAGRANDE,Chevrolet,5,4,9,Classificado,13
+ET11 R1,11,R1,121,FELIPE BAPTISTA,Mitsubishi,16,15,10,Classificado,13
+ET11 R1,11,R1,18,ALLAM KHODAIR,Mitsubishi,28,27,11,Classificado,13
+ET11 R1,11,R1,444,VICENTE ORIGE,Mitsubishi,23,22,12,Classificado,13
+ET11 R1,11,R1,101,GIANLUCA PETECOF,Mitsubishi,29,28,13,Classificado,13
+ET11 R1,11,R1,21,THIAGO CAMILO,Toyota,27,26,14,Classificado,13
+ET11 R1,11,R1,11,GAETANO DI MAURO,Mitsubishi,2,1,,Não largou,0
+ET11 R1,11,R1,0,CACA BUENO,Chevrolet,3,2,,Desclassificado,13
+ET11 R1,11,R1,10,RICARDO ZONTA,Mitsubishi,4,3,,Desclassificado,13
+ET11 R1,11,R1,12,LUCAS FORESTI,Chevrolet,6,5,,Desclassificado,13
+ET11 R1,11,R1,4,JULIO CAMPOS,Toyota,7,6,,Desclassificado,13
+ET11 R1,11,R1,8,RAFAEL SUZUKI,Chevrolet,8,7,,Desclassificado,9
+ET11 R1,11,R1,19,FELIPE MASSA,Chevrolet,9,8,,Desclassificado,13
+ET11 R1,11,R1,85,GUILHERME SALAS,Chevrolet,11,10,,Não classificado,4
+ET11 R1,11,R1,111,RUBENS BARRICHELLO,Toyota,13,12,,Não classificado,1
+ET11 R1,11,R1,90,RICARDO MAURICIO,Chevrolet,14,13,,Desclassificado,13
+ET11 R1,11,R1,301,RAFAEL REIS,Toyota,17,16,,Desclassificado,13
+ET11 R1,11,R1,51,ATILA ABREU,Chevrolet,20,19,,Desclassificado,13
+ET11 R1,11,R1,73,ENZO ELIAS,Chevrolet,24,23,,Desclassificado,9
+ET11 R1,11,R1,30,CESAR RAMOS,Toyota,25,24,,Não classificado,7
+ET11 R1,11,R1,6,HELIO CASTRONEVES,Chevrolet,30,29,,Desclassificado,13
+ET11 R2,11,R2,33,,Mitsubishi,,,1,Classificado,26
+ET11 R2,11,R2,88,,Mitsubishi,,,2,Classificado,26
+ET11 R2,11,R2,12,,Chevrolet,,,3,Classificado,26
+ET11 R2,11,R2,4,,Toyota,,,4,Classificado,26
+ET11 R2,11,R2,85,,Chevrolet,,,5,Classificado,26
+ET11 R2,11,R2,10,,Mitsubishi,,,6,Classificado,26
+ET11 R2,11,R2,19,,Chevrolet,,,7,Classificado,26
+ET11 R2,11,R2,121,,Mitsubishi,,,8,Classificado,26
+ET11 R2,11,R2,0,,Chevrolet,,,9,Classificado,26
+ET11 R2,11,R2,11,,Mitsubishi,,,10,Classificado,26
+ET11 R2,11,R2,51,,Chevrolet,,,11,Classificado,26
+ET11 R2,11,R2,111,,Toyota,,,12,Classificado,26
+ET11 R2,11,R2,90,,Chevrolet,,,13,Classificado,26
+ET11 R2,11,R2,9,,Toyota,,,14,Classificado,26
+ET11 R2,11,R2,18,,Mitsubishi,,,15,Classificado,26
+ET11 R2,11,R2,30,,Toyota,,,16,Classificado,26
+ET11 R2,11,R2,101,,Mitsubishi,,,17,Classificado,26
+ET11 R2,11,R2,8,,Chevrolet,,,18,Classificado,26
+ET11 R2,11,R2,38,,Toyota,,,19,Classificado,26
+ET11 R2,11,R2,21,,Toyota,,,20,Classificado,26
+ET11 R2,11,R2,73,,Chevrolet,,,21,Classificado,26
+ET11 R2,11,R2,301,,Toyota,,,22,Classificado,26
+ET11 R2,11,R2,29,,Mitsubishi,,,23,Classificado,25
+ET11 R2,11,R2,81,,Toyota,,,24,Classificado,22
+ET11 R2,11,R2,5,,Toyota,,,25,Classificado,22
+ET11 R2,11,R2,6,,Chevrolet,,,,Não classificado,12
+ET11 R2,11,R2,83,,Chevrolet,,,,Não classificado,9
+ET11 R2,11,R2,95,,Chevrolet,,,,Não classificado,13
+ET11 R2,11,R2,444,,Mitsubishi,,,,Não classificado,17
+ET12 R1,12,R1,88,FELIPE FRAGA,Mitsubishi,2,1,1,Classificado,16
+ET12 R1,12,R1,12,LUCAS FORESTI,Chevrolet,7,6,2,Classificado,16
+ET12 R1,12,R1,30,CESAR RAMOS,Toyota,5,4,3,Classificado,16
+ET12 R1,12,R1,85,GUILHERME SALAS,Chevrolet,13,12,4,Classificado,16
+ET12 R1,12,R1,4,JULIO CAMPOS,Toyota,6,5,5,Classificado,16
+ET12 R1,12,R1,33,NELSON PIQUET JR,Mitsubishi,9,8,6,Classificado,16
+ET12 R1,12,R1,81,ARTHUR LEIST,Toyota,12,11,7,Classificado,16
+ET12 R1,12,R1,10,RICARDO ZONTA,Mitsubishi,16,15,8,Classificado,16
+ET12 R1,12,R1,83,GABRIEL CASAGRANDE,Chevrolet,10,9,9,Classificado,16
+ET12 R1,12,R1,5,DENIS NAVARRO,Toyota,14,13,10,Classificado,16
+ET12 R1,12,R1,11,GAETANO DI MAURO,Mitsubishi,3,2,11,Classificado,16
+ET12 R1,12,R1,51,ATILA ABREU,Chevrolet,29,28,12,Classificado,16
+ET12 R1,12,R1,101,GIANLUCA PETECOF,Mitsubishi,4,3,13,Classificado,16
+ET12 R1,12,R1,121,FELIPE BAPTISTA,Mitsubishi,30,29,14,Classificado,16
+ET12 R1,12,R1,444,VICENTE ORIGE,Mitsubishi,32,31,15,Classificado,16
+ET12 R1,12,R1,9,ARTHUR GAMA,Toyota,28,27,16,Classificado,16
+ET12 R1,12,R1,19,FELIPE MASSA,Chevrolet,17,16,17,Classificado,16
+ET12 R1,12,R1,8,RAFAEL SUZUKI,Chevrolet,18,17,18,Classificado,16
+ET12 R1,12,R1,95,LUCAS KOHL,Chevrolet,31,30,19,Classificado,16
+ET12 R1,12,R1,38,ZEZINHO MUGGIATI,Toyota,21,20,20,Classificado,16
+ET12 R1,12,R1,90,RICARDO MAURICIO,Chevrolet,19,18,21,Classificado,16
+ET12 R1,12,R1,72,ANTONELLA BASSANI,Toyota,24,23,22,Classificado,16
+ET12 R1,12,R1,301,RAFAEL REIS,Toyota,23,22,23,Classificado,16
+ET12 R1,12,R1,73,ENZO ELIAS,Chevrolet,11,10,24,Classificado,14
+ET12 R1,12,R1,21,THIAGO CAMILO,Toyota,8,7,,Não classificado,8
+ET12 R1,12,R1,0,CACA BUENO,Chevrolet,15,14,,Não classificado,2
+ET12 R1,12,R1,6,HELIO CASTRONEVES,Chevrolet,20,19,,Não classificado,8
+ET12 R1,12,R1,29,DANIEL SERRA,Mitsubishi,22,21,,Não classificado,8
+ET12 R1,12,R1,31,MARCOS REGADAS,Mitsubishi,25,24,,Não classificado,8
+ET12 R1,12,R1,111,RUBENS BARRICHELLO,Toyota,26,25,,Não classificado,11
+ET12 R1,12,R1,18,ALLAM KHODAIR,Mitsubishi,27,26,,Desclassificado,16
+ET12 R2,12,R2,81,ARTHUR LEIST,Toyota,3,2,1,Classificado,30
+ET12 R2,12,R2,83,GABRIEL CASAGRANDE,Chevrolet,5,4,2,Classificado,30
+ET12 R2,12,R2,85,GUILHERME SALAS,Chevrolet,2,1,3,Classificado,30
+ET12 R2,12,R2,21,THIAGO CAMILO,Toyota,7,6,4,Classificado,30
+ET12 R2,12,R2,111,RUBENS BARRICHELLO,Toyota,26,25,5,Classificado,30
+ET12 R2,12,R2,12,LUCAS FORESTI,Chevrolet,8,7,6,Classificado,30
+ET12 R2,12,R2,88,FELIPE FRAGA,Mitsubishi,13,12,7,Classificado,30
+ET12 R2,12,R2,11,GAETANO DI MAURO,Mitsubishi,12,11,8,Classificado,30
+ET12 R2,12,R2,10,RICARDO ZONTA,Mitsubishi,16,15,9,Classificado,30
+ET12 R2,12,R2,8,RAFAEL SUZUKI,Chevrolet,18,17,10,Classificado,30
+ET12 R2,12,R2,51,ATILA ABREU,Chevrolet,29,28,11,Classificado,30
+ET12 R2,12,R2,18,ALLAM KHODAIR,Mitsubishi,27,26,12,Classificado,30
+ET12 R2,12,R2,19,FELIPE MASSA,Chevrolet,17,16,13,Classificado,30
+ET12 R2,12,R2,73,ENZO ELIAS,Chevrolet,4,3,14,Classificado,30
+ET12 R2,12,R2,0,CACA BUENO,Chevrolet,15,14,15,Classificado,30
+ET12 R2,12,R2,38,ZEZINHO MUGGIATI,Toyota,21,20,16,Classificado,30
+ET12 R2,12,R2,90,RICARDO MAURICIO,Chevrolet,19,18,17,Classificado,30
+ET12 R2,12,R2,72,ANTONELLA BASSANI,Toyota,24,23,18,Classificado,30
+ET12 R2,12,R2,31,MARCOS REGADAS,Mitsubishi,25,24,19,Classificado,30
+ET12 R2,12,R2,9,ARTHUR GAMA,Toyota,28,27,20,Classificado,30
+ET12 R2,12,R2,301,RAFAEL REIS,Toyota,23,22,21,Classificado,30
+ET12 R2,12,R2,33,NELSON PIQUET JR,Mitsubishi,6,5,22,Classificado,30
+ET12 R2,12,R2,121,FELIPE BAPTISTA,Mitsubishi,30,29,23,Classificado,30
+ET12 R2,12,R2,444,VICENTE ORIGE,Mitsubishi,32,31,24,Classificado,30
+ET12 R2,12,R2,101,GIANLUCA PETECOF,Mitsubishi,11,10,25,Classificado,29
+ET12 R2,12,R2,4,JULIO CAMPOS,Toyota,9,8,26,Classificado,24
+ET12 R2,12,R2,30,CESAR RAMOS,Toyota,10,9,,Não classificado,7
+ET12 R2,12,R2,5,DENIS NAVARRO,Toyota,14,13,,Não classificado,13
+ET12 R2,12,R2,6,HELIO CASTRONEVES,Chevrolet,20,19,,Não largou,0
+ET12 R2,12,R2,29,DANIEL SERRA,Mitsubishi,22,21,,Não classificado,8
+ET12 R2,12,R2,95,LUCAS KOHL,Chevrolet,31,30,,Não classificado,12

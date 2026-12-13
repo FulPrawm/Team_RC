@@ -2,22 +2,27 @@
 Update the Stock Car Pro data used by the app from the timing provider (crono.audacetech.com.br).
 
 1. Lap by lap ("Volta a Volta CSV" of every session) -> the same Excel files as before:
-       Data/Y26/Excel_Files/Races/ET12_Interlagos_II/ET12_R1.xlsx               (R1, R2, Endurance)
-       Data/Y26/Excel_Files/Practice_And_Qualy/ET12_Interlagos_II/ET12_TL1.xlsx  (SD, TL, Q, WU...)
+       Data/YXX/Excel_Files/Races/ET12_Interlagos_II/ET12_R1.xlsx               (R1, R2, Endurance)
+       Data/YXX/Excel_Files/Practice_And_Qualy/ET12_Interlagos_II/ET12_TL1.xlsx  (SD, TL, Q, WU...)
    plus ET12_Q1 (Q1 G1 + Q1 G2) and ET12_Q (every qualifying session) once qualifying is over.
    Existing files are never overwritten (unless --overwrite), so files edited by hand stay as they are.
    By default only the round in progress and newer rounds are imported (see --round / --all-rounds).
 
-2. Official documents -> Data/Y26/Official/*.csv (all rounds, rebuilt every time):
+2. Official documents -> Data/YXX/Official/*.csv (all rounds, rebuilt every time):
        results.csv              grid (Grid PDF, with pre-race penalties) and official finish of every race
        race_notes.csv           penalty notes printed on each grid and result
        championship.csv         points per race of each driver / team / make
                                 (Type 'pole': the pole points, which count for race 1)
        championship_totals.csv  official totals and discards
+   (the standings PDFs are the "Stock Car Pro Series" ones on the site's Campeonatos page of the season;
+   the 2025 season, timed by Chronon, is mirrored on the same site and reads the same way)
        sources.csv              which PDF each race came from
 
 3. Checks: championship rows add up to the printed totals and discards, and finishing positions
    match the points scale. Problems are printed and written to the --summary file.
+
+The season is the newest one listed on the timing site's home page (YXX = Y26 for 2026, Y27 for
+2027...), so a new season needs no change here; --year picks another one.
 
 Run it after each session or round (the app itself does not need pdfplumber):
 
@@ -38,6 +43,7 @@ import re
 import sys
 import unicodedata
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -47,7 +53,10 @@ import pandas as pd
 import pdfplumber
 
 SITE = 'https://crono.audacetech.com.br'
-SEEDS = {2026: f'{SITE}/resultados/2026/interlagos-12-etapa-stock-car-pro/'}
+# Any round page of a season (its calendar lists every round). Seasons not listed here are found
+# on the home page of the site.
+SEEDS = {2025: f'{SITE}/resultados/2025/12-interlagos-sp/',
+         2026: f'{SITE}/resultados/2026/interlagos-12-etapa-stock-car-pro/'}
 MAKE_CODES = {'Q': 'Mitsubishi', 'A': 'Chevrolet', 'S': 'Toyota'}
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -67,15 +76,50 @@ def _get(url: str, tries: int = 4) -> bytes:
             time.sleep(2 * (i + 1))
 
 
+def _is_stock_pro(slug: str) -> bool:
+    if re.search(r'light|-sl$|f4|tcr|turismo|-tn$|-tc[bs]$', slug, re.I):
+        return False
+    return bool(re.search(r'stock|-sp$', slug, re.I))
+
+
+def site_seasons() -> dict[int, str]:
+    """{year: a Stock Car Pro round page} for the seasons linked from the home page of the site."""
+    page = _get(SITE + '/').decode('utf-8', 'replace')
+    out = {}
+    for href, year in re.findall(r'href="([^"]*resultados/(\d{4})/[^"]+)"', page):
+        if _is_stock_pro(href.rstrip('/').split('/')[-1]):
+            out.setdefault(int(year), urllib.parse.urljoin(SITE + '/', href))
+    return out
+
+
+def championship_links(year: int) -> dict[str, str]:
+    """{'Pilotos'|'Equipes'|'Marcas': url} of the Stock Car Pro Series standings, from the site's
+    championships page of the season (the file names change from one season to another)."""
+    url = f'{SITE}/campeonatos/{year}/'
+    try:
+        page = _get(url).decode('utf-8', 'replace')
+    except urllib.error.HTTPError:
+        page = ''
+    out = {}
+    for row in re.findall(r'<div class="drow">(.*?)</div></div>', page, re.S):
+        if not re.search(r'Stock Car Pro', re.sub('<[^>]+>', '', row)):
+            continue
+        for href, label in re.findall(r'<a class="fbtn" href="([^"]+)"[^>]*>(.*?)</a>', row, re.S):
+            label = html.unescape(re.sub('<[^>]+>', '', label))
+            kind = next((k for k in ('Pilotos', 'Equipes', 'Marcas', 'Montadoras') if k.lower() in label.lower()), None)
+            if kind:
+                out['Marcas' if kind == 'Montadoras' else kind] = urllib.parse.urljoin(url, href)
+    base = f'{SITE}/arquivos/{year}/campeonatos/Stock_Campeonato_{year}_'
+    return {k: out.get(k, base + k + '.pdf') for k in ('Pilotos', 'Equipes', 'Marcas')}
+
+
 def round_pages(seed: str, year: int) -> list[tuple[int, str]]:
     """Stock Car Pro round pages of the season, from the calendar printed on any round page."""
     page = _get(seed).decode('utf-8', 'replace')
     out = {}
     for href in re.findall(r'href="([^"]*resultados/%d/[^"]+)"' % year, page):
         slug = href.rstrip('/').split('/')[-1]
-        if re.search(r'light|-sl$|f4|tcr|turismo|-tn$|-tc[bs]$', slug, re.I):
-            continue
-        if not re.search(r'stock|-sp$', slug, re.I):
+        if not _is_stock_pro(slug):
             continue
         m = re.search(r'-(\d+)-etapa', slug) or re.match(r'(\d+)-', slug)
         if m:
@@ -398,7 +442,11 @@ def parse_grid(path: Path) -> tuple[list[dict], list[str]]:
 
 _TIME = r'(?:\d+:)?\d+:\d+\.\d+|\d+\.\d+'
 RE_CLASSIFIED = re.compile(rf'^(?P<pos>\d+) (?P<car>\d+) (?:(?P<rest>.*?) )?(?P<code>[QAS]) (?P<laps>\d+) (?P<time>{_TIME})\b')
-RE_NOT_CLASS = re.compile(rf'^(?:(?P<dq>DQ|DSQ|EXC|DNS) )?(?P<car>\d+) (?:(?P<rest>.*?) )?(?P<code>[QAS12]) (?P<laps>\d+)(?: (?P<time>{_TIME}|DQ|DNF|DNS|0,00))?\b')
+# Not classified: under a "Not classified" title (older layout, where the team and the make letter can be
+# missing) or in the same table with a prefix ("NC 83 GABRIEL CASAGRANDE VOGEL MOTORSPORT A 7 14:57.140 ...")
+RE_NOT_CLASS = re.compile(rf'^(?:(?P<dq>NC|DNF|DNS|DQ|DSQ|EXC) )?(?P<car>\d+) (?P<rest>.*?) (?:(?P<code>[QAS12]) )?'
+                          rf'(?P<laps>\d+)(?: (?P<time>{_TIME}|DQ|DNF|DNS|0,00))?(?: |$)')
+NC_PREFIX = re.compile(r'^(NC|DNF|DNS|DQ|DSQ|EXC) \d')
 
 
 def parse_result(path: Path) -> tuple[list[dict], list[str]]:
@@ -421,7 +469,7 @@ def parse_result(path: Path) -> tuple[list[dict], list[str]]:
             if line and not re.match(r'^\d+ª Etapa|^\d{2}-\d{2}-\d{4}|^Pos #|^Team$|^\(km/h\)', line):
                 notes.append(line)
             continue
-        if section == 'classified':
+        if section == 'classified' and not NC_PREFIX.match(line):
             m = RE_CLASSIFIED.match(line)
             if m:
                 rows.append({'Car_ID': int(m['car']), 'Finish': int(m['pos']), 'Status': 'Classificado',
@@ -429,9 +477,10 @@ def parse_result(path: Path) -> tuple[list[dict], list[str]]:
         else:
             m = RE_NOT_CLASS.match(line)
             if m:
-                dq = m['dq']
+                dq = m['dq'] in ('DQ', 'DSQ', 'EXC')
+                no_start = m['dq'] == 'DNS' or int(m['laps']) == 0
                 rows.append({'Car_ID': int(m['car']), 'Finish': None,
-                             'Status': 'Desclassificado' if dq else ('Não largou' if int(m['laps']) == 0 else 'Não classificado'),
+                             'Status': 'Desclassificado' if dq else ('Não largou' if no_start else 'Não classificado'),
                              'Laps': int(m['laps']), 'Make Code': m['code'] if m['code'] in MAKE_CODES else None,
                              'Result Text': m['rest'] or ''})
     return rows, notes
@@ -448,9 +497,10 @@ def _header_and_rows(page, header_word: str, label_re: str):
               (re.fullmatch(label_re, w['text']) and -30 < w['top'] - htop < 30)]
     data_top = max(w['top'] for w in header) + 6
     chars = [c for c in page.chars if c['top'] > data_top - 8 and c['text'].strip()]
-    big = [c for c in chars if c['size'] > 10]          # make logos (symbol font)
+    logo_size = _logo_size(page)
+    big = [c for c in chars if c['size'] > logo_size]   # make logos (symbol font, bigger than the text)
     rows = []
-    for c in sorted((c for c in chars if c['size'] <= 10 and c['top'] > data_top), key=lambda c: c['top']):
+    for c in sorted((c for c in chars if c['size'] <= logo_size and c['top'] > data_top), key=lambda c: c['top']):
         for r in rows:
             if abs(r['top'] - c['top']) < 3:
                 r['chars'].append(c)
@@ -463,6 +513,43 @@ def _header_and_rows(page, header_word: str, label_re: str):
         if near:
             min(near, key=lambda r: abs((r['top'] + 4) - mid))['chars'].append(c)
     return header, rows
+
+
+def _logo_size(page) -> float:
+    """Chars bigger than this are make logos: 20% above the most common text size of the page."""
+    sizes = pd.Series([round(c['size'], 1) for c in page.chars if c['text'].strip()])
+    return float(sizes.mode().iat[0]) * 1.2 if len(sizes) else 10.0
+
+
+def _group_rounds(labels: list[dict], kind: str, races_per_round: dict | None) -> list[dict]:
+    """Race columns (header labels, left to right) -> [{'round', 'tag', 'center', 'label'}].
+    Makes: each round's columns are P1 / P2 (or ES / END). Drivers and teams: the columns are numbered
+    races (1ª, 2ª, ... or 17S for the endurance segment); how many belong to each round comes from the
+    grids/results of the season (a round can have a single race, as the first round of 2025), and the
+    rounds not run yet are taken as two races."""
+    centers = [(w['x0'] + w['x1']) / 2 for w in labels]
+    out = []
+    if kind == 'makes':
+        rnd = 0
+        for w, x in zip(labels, centers):
+            t = w['text']
+            if t in ('P1', 'ES') or rnd == 0:
+                rnd += 1
+            tag = {'P1': 'R1', 'P2': 'R2', 'ES': 'ES', 'END': 'End'}.get(t, 'R1')
+            out.append({'round': rnd, 'tag': tag, 'center': x, 'label': t})
+        return out
+    known = dict(sorted((races_per_round or {}).items()))
+    i, rnd = 0, 0
+    while i < len(labels):
+        rnd += 1
+        tags = known.get(rnd)
+        if tags is None:
+            pair = [w['text'] for w in labels[i:i + 2]]
+            tags = ['ES', 'End'] if pair and pair[0].endswith('S') else ['R1', 'R2'][:len(pair)]
+        for j, tag in enumerate(tags[:len(labels) - i]):
+            out.append({'round': rnd, 'tag': tag, 'center': centers[i + j], 'label': labels[i + j]['text']})
+        i += len(tags)
+    return out
 
 
 def _cell_text(chars, lo, hi):
@@ -494,10 +581,12 @@ def _num(text):
     return int(text) if re.fullmatch(r'\d+', text or '') else None
 
 
-def parse_championship(path: Path, kind: str) -> tuple[list[dict], list[dict]]:
+def parse_championship(path: Path, kind: str, races_per_round: dict | None = None) -> tuple[list[dict], list[dict]]:
     """
     Points table of the drivers', teams' or makes' championship.
-    Returns (events, totals). Events have one row per name per race, plus a "pole" row (pole points count for race 1).
+    races_per_round: {round: ['R1', 'R2'] / ['R1'] / ['ES', 'End']} of the rounds already run.
+    Returns (events, totals). Events have one row per name per race, plus a "pole" row (pole points count for
+    race 1) when the table has pole columns (2026 on; in 2025 there are none).
     """
     events, totals = [], []
     with pdfplumber.open(path) as pdf:
@@ -509,17 +598,14 @@ def parse_championship(path: Path, kind: str) -> tuple[list[dict], list[dict]]:
         # Race columns in order, grouped by round
         labels = [w for w in header if re.fullmatch(label_re, w['text'])]
         labels.sort(key=lambda w: w['x0'])
-        centers = [(w['x0'] + w['x1']) / 2 for w in labels]
-        rounds, rnd, i = [], 0, 0
-        while i < len(labels):
-            rnd += 1
-            pair = labels[i:i + 2]
-            for j, w in enumerate(pair):
-                t = w['text']
-                tag = 'ES' if t in ('ES', '17S') or t.endswith('S') else ('End' if t == 'END' or (j == 1 and pair[0]['text'] in ('ES', '17S')) else f'R{j + 1}')
-                rounds.append({'round': rnd, 'tag': tag, 'center': centers[i + j], 'label': t})
-            i += 2
-        half = 7.4
+        rounds = _group_rounds(labels, kind, races_per_round)
+        xs = [k['center'] for k in rounds]
+        step = float(np.median(np.diff(xs))) if len(xs) > 1 else 15.0
+        half = max(7.4, 0.45 * step)
+        # pole columns: an extra column before the first race of every round (wider gap between rounds)
+        between = [b['center'] - a['center'] for a, b in zip(rounds, rounds[1:]) if b['round'] != a['round']]
+        has_pole = kind != 'makes' and bool(between) and float(np.median(between)) > 1.5 * step
+        logo_size = _logo_size(page)
         total_x = hx.get(total_col)
         dsc_x = hx.get('Dsc')
         for r in rows:
@@ -528,7 +614,7 @@ def parse_championship(path: Path, kind: str) -> tuple[list[dict], list[dict]]:
             if not re.search(r'\d', line):
                 continue
             first_race_x = rounds[0]['center'] - half - 9
-            logo = [c for c in chars if c['text'] in MAKE_CODES and c['size'] > 10]
+            logo = [c for c in chars if c['text'] in MAKE_CODES and c['size'] > logo_size]
             name_chars = sorted([c for c in chars if (c['x0'] + c['x1']) / 2 < first_race_x - 22 and c not in logo],
                                 key=lambda c: c['x0'])
             if not name_chars:
@@ -573,7 +659,7 @@ def parse_championship(path: Path, kind: str) -> tuple[list[dict], list[dict]]:
                 events.append({**rec, 'Round': k['round'], 'Event': race_id(k['round'], k['tag']), 'Type': 'race',
                                'Raw': text, 'Points': _num(text) or 0, 'Discarded': red, 'Locked': green})
             # pole points: the column just before each round's first race; they count for race 1
-            for k in [k for k in rounds if k['tag'] in ('R1', 'ES')]:
+            for k in [k for k in rounds if k['tag'] in ('R1', 'ES') and has_pole]:
                 lo, hi = k['center'] - half - 16, k['center'] - half
                 text, red, green = _cell_text(chars, lo, hi)
                 if _num(text):
@@ -633,6 +719,9 @@ def build_official(year: int, seed: str, cache: Path, out_dir: Path, log: dict) 
                 no_grid = m[m['Grid Slot'].isna() & m['Status'].ne('Não largou')]['Car_ID'].tolist()
                 if len(no_grid) > 2:
                     log['warnings'].append(f'{rid}: {len(no_grid)} carros do resultado não foram achados no grid')
+    if not results:
+        print(f'no grid or result of {year} published yet')
+        return
     res = pd.concat(results, ignore_index=True)
     # make of each car: its own code, else the code it had in other races
     code = res.dropna(subset=['Make Code']).groupby('Car_ID')['Make Code'].agg(lambda s: s.mode().iat[0])
@@ -647,20 +736,35 @@ def build_official(year: int, seed: str, cache: Path, out_dir: Path, log: dict) 
 
     # Championships
     ev_all, tot_all = [], []
-    base = f'{SITE}/arquivos/{year}/campeonatos/Stock_Campeonato_{year}_'
+    champ_urls = championship_links(year)
+    tag_order = {'R1': 0, 'ES': 0, 'R2': 1, 'End': 1}
+    races_per_round = {int(r): sorted(g.unique(), key=tag_order.get)
+                       for r, g in res.groupby('Round')['Race Tag']}
     for kind, name in [('drivers', 'Pilotos'), ('teams', 'Equipes'), ('makes', 'Marcas')]:
         fn = cache / f'Campeonato_{name}.pdf'
-        fn.write_bytes(_get(base + name + '.pdf'))
-        sources.append({'Race': '', 'Document': f'championship {kind}', 'URL': base + name + '.pdf'})
-        ev, tot = parse_championship(fn, kind)
+        try:
+            fn.write_bytes(_get(champ_urls[name]))
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+            # first round of a season: the standings come out a while after the race
+            print(f'championship {kind}: not published yet')
+            continue
+        sources.append({'Race': '', 'Document': f'championship {kind}', 'URL': champ_urls[name]})
+        ev, tot = parse_championship(fn, kind, races_per_round)
         for e in ev:
             e['Championship'] = kind
         for t in tot:
             t['Championship'] = kind
         ev_all += ev
         tot_all += tot
+    pd.DataFrame(sources).to_csv(out_dir / 'sources.csv', index=False)
+    if not ev_all:
+        log['official'].append(f'Tabelas de campeonato de {year} ainda não publicadas')
+        return
     ev = pd.DataFrame(ev_all)
     tot = pd.DataFrame(tot_all)
+    _name_makes(ev, tot, res, log)
     # columns of races not run yet are printed as '.'
     ran = ev[ev['Raw'].fillna('').str.strip().isin(['', '.']) == False].groupby(['Championship', 'Event']).size()
     ev = ev[[(c, e) in ran.index for c, e in zip(ev['Championship'], ev['Event'])]]
@@ -680,6 +784,36 @@ def build_official(year: int, seed: str, cache: Path, out_dir: Path, log: dict) 
     log['checks'] += check_official(out_dir)
 
 
+def _name_makes(ev: pd.DataFrame, tot: pd.DataFrame, res: pd.DataFrame, log: dict) -> None:
+    """Makes table rows whose logo is a picture (2025), not a font character: the make is the one whose
+    two best cars of each race add up to the row's points (points of the drivers' table, make of each car
+    from the grids/results)."""
+    rows = tot[(tot['Championship'] == 'makes') & tot['Make'].isna()]
+    if rows.empty:
+        return
+    drv = ev[(ev['Championship'] == 'drivers') & (ev['Type'] == 'race')].dropna(subset=['Car_ID'])
+    car_make = res.dropna(subset=['Make']).groupby('Car_ID')['Make'].agg(lambda m: m.mode().iat[0])
+    drv = drv.assign(MakeOfCar=drv['Car_ID'].astype(int).map(car_make))
+    calc = (drv.sort_values('Points', ascending=False).groupby(['Event', 'MakeOfCar']).head(2)
+            .groupby(['MakeOfCar', 'Event'])['Points'].sum().unstack(fill_value=0))
+    mk = ev[ev['Championship'] == 'makes']
+    free = set(calc.index)
+    for pos in rows['Pos']:
+        got = mk[mk['Pos'] == pos].set_index('Event')['Points']
+        dist = {m: float((calc.loc[m].reindex(got.index).fillna(0) - got).abs().sum()) for m in free}
+        if not dist:
+            break
+        best = min(dist, key=dist.get)
+        free.discard(best)
+        for df in (ev, tot):
+            sel = (df['Championship'] == 'makes') & (df['Pos'] == pos)
+            df.loc[sel, 'Make'] = best
+            df.loc[sel, 'Name'] = best
+        if dist[best] > 0.05 * max(float(got.sum()), 1):
+            log['warnings'].append(f'Ranking de marcas: {pos}º lugar identificado como {best}, mas os pontos não batem '
+                                   'com os dois melhores carros da marca (conferir)')
+
+
 def _official_state(out_dir: Path) -> dict:
     races, events = [], []
     if (out_dir / 'results.csv').exists():
@@ -688,6 +822,28 @@ def _official_state(out_dir: Path) -> dict:
     if (out_dir / 'championship.csv').exists():
         events = pd.read_csv(out_dir / 'championship.csv')['Event'].drop_duplicates().tolist()
     return {'races': races, 'events': events}
+
+
+def _check_starters(out_dir: Path, res: pd.DataFrame) -> list[tuple[bool, str]]:
+    """Cars marked as "Não largou" must not have laps in the lap-by-lap file of the race."""
+    races_dir = out_dir.parent / 'Excel_Files' / 'Races'
+    found = []
+    for race, g in res[res['Status'] == 'Não largou'].groupby('Race'):
+        rnd, tag = race.split()[0], race.split()[1].rstrip('.')
+        files = sorted(races_dir.glob(f'{rnd}_*/{rnd}_{tag}*.xlsx'))
+        if not files:
+            continue
+        try:
+            laps = pd.read_excel(files[0], usecols=['Car_ID']).groupby('Car_ID').size()
+        except Exception:
+            continue
+        cars = [int(c) for c in g['Car_ID'] if laps.get(c, 0) > 1]
+        if cars:
+            found.append(f"{race} (#{', #'.join(map(str, cars))})")
+    if not found:
+        return [(True, 'Carros que não largaram: nenhum aparece no volta a volta da corrida')]
+    return [(False, 'Carros marcados como "Não largou" que têm voltas no volta a volta (conferir o resultado): '
+                    + '; '.join(found))]
 
 
 def check_official(out_dir: Path) -> list[tuple[bool, str]]:
@@ -706,18 +862,38 @@ def check_official(out_dir: Path) -> list[tuple[bool, str]]:
         out.append((bad == 0, f'Campeonato de {names.get(kind, kind)}: '
                                + ('todas as linhas somam o total impresso e os descartes'
                                   if bad == 0 else f'{bad} linhas não somam o total impresso')))
+    out += _check_starters(out_dir, res)
     drv = ev[(ev['Championship'] == 'drivers') & (ev['Type'] == 'race')]
     scorers = set(drv['Car_ID'].dropna().astype(int))
     cls = res.dropna(subset=['Finish'])
     cls = cls[cls['Car_ID'].isin(scorers)].copy()
+    # points go by position among the championship drivers (2026) or by the finishing position itself,
+    # guests included (2025); the 2 pole points can be inside the race-1 column (2025)
     cls['Scoring Pos'] = cls.groupby('Race')['Finish'].rank(method='first')
-    m = cls.merge(drv[['Event', 'Car_ID', 'Points']], left_on=['Race', 'Car_ID'], right_on=['Event', 'Car_ID'])
+    m = cls.merge(drv[['Event', 'Car_ID', 'Points', 'Raw']], left_on=['Race', 'Car_ID'], right_on=['Event', 'Car_ID'])
+    m = m[m['Raw'].astype(str).str.fullmatch(r'\d+')]          # NC, NP, DSC... are not points by position
     m['Scale'] = m['Race Tag'].replace({'ES': 'R1', 'End': 'R2'})
-    amb = m.groupby(['Scale', 'Scoring Pos'])['Points'].nunique()
-    bad = amb[amb > 1]
-    out.append((bad.empty, 'Resultados × pontos: cada posição de chegada vale sempre os mesmos pontos'
-                if bad.empty else f'Resultados × pontos: {len(bad)} posições com pontos diferentes entre provas '
-                                  '(conferir grid/resultado da etapa nova)'))
+    bad_rows, own_scale = 0, []
+    for race, g in m.groupby('Race'):
+        best = None
+        for col in ('Scoring Pos', 'Finish'):
+            ref = m[m['Race'] != race].groupby(['Scale', col])['Points'].agg(lambda s: s.mode().iat[0])
+            exp = [ref.get((sc, p)) for sc, p in zip(g['Scale'], g[col])]
+            ok = [e is None or pd.isna(e) or pts in (e, e + 2) for e, pts in zip(exp, g['Points'])]  # no reference: ok
+            if best is None or sum(ok) > sum(best):
+                best = ok
+        if sum(best) < len(best) / 2:
+            own_scale.append(race)            # a race scored on its own scale (or annulled)
+        else:
+            bad_rows += len(best) - sum(best)
+    if bad_rows:
+        out.append((False, f'Resultados × pontos: {bad_rows} chegadas com pontos fora da tabela '
+                           '(conferir grid/resultado da etapa nova)'))
+    else:
+        out.append((True, 'Resultados × pontos: cada posição de chegada vale os pontos da tabela'))
+    if own_scale:
+        out.append((False, 'Provas com pontos que não seguem a tabela de nenhuma outra (pontuação diferente, prova '
+                           f"anulada ou erro de leitura): {', '.join(own_scale)}"))
     return out
 
 
@@ -756,7 +932,7 @@ def write_summary(path: Path, log: dict) -> None:
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--year', type=int, default=2026)
+    ap.add_argument('--year', type=int, help='season (default: the newest one on the home page of the site)')
     ap.add_argument('--seed', help='URL of any round page of the season (its calendar lists every round)')
     ap.add_argument('--round', type=int, action='append', help='import the lap files of this round (repeatable)')
     ap.add_argument('--all-rounds', action='store_true', help='import the lap files of every round of the season')
@@ -766,9 +942,16 @@ def main():
     ap.add_argument('--summary', help='write a Markdown summary of what changed to this file')
     ap.add_argument('--cache', default=str(ROOT / '.official_cache'))
     a = ap.parse_args()
-    seed = a.seed or SEEDS.get(a.year)
+    if a.seed and not a.year:
+        m = re.search(r'resultados/(\d{4})/', a.seed)
+        a.year = int(m.group(1)) if m else None
+    seasons = {} if a.seed or (a.year and a.year in SEEDS) else site_seasons()
+    if not a.year:
+        a.year = max(seasons) if seasons else max(SEEDS)
+    seed = a.seed or SEEDS.get(a.year) or seasons.get(a.year)
     if not seed:
-        sys.exit('Pass --seed with the URL of a round page of that season.')
+        sys.exit(f'No Stock Car Pro round of {a.year} on {SITE}. Pass --seed with the URL of a round page of that season.')
+    print(f'Season {a.year} ({seed})')
     data_dir = ROOT / 'Data' / f'Y{a.year % 100}'
     cache = Path(a.cache)
     cache.mkdir(parents=True, exist_ok=True)

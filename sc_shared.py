@@ -2,7 +2,10 @@
 # Shared constants and utility functions used by both Race and Practice modules.
 
 import re
+import unicodedata
 from dataclasses import dataclass
+from functools import lru_cache
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -276,8 +279,69 @@ SEASONS: dict[int, SeasonConfig] = {
 }
 
 
+DATA_DIR = Path(__file__).resolve().parent / 'Data'
+
+
 def get_season(year: int = 2026) -> SeasonConfig:
-    return SEASONS[year]
+    """Lookups of a season. A season not configured in SEASONS yet (e.g. 2027) is built from its
+    official documents, with colors and highlighted cars carried over from the latest season."""
+    if year in SEASONS:
+        return SEASONS[year]
+    official = DATA_DIR / f'Y{year % 100}' / 'Official'
+    sig = tuple((f.name, f.stat().st_mtime_ns) for f in sorted(official.glob('*.csv'))) if official.is_dir() else ()
+    return _unconfigured_season(year, sig)
+
+
+def _plain(s: str) -> str:
+    s = unicodedata.normalize('NFKD', str(s))
+    return ' '.join(''.join(c for c in s if not unicodedata.combining(c)).replace('.', ' ').casefold().split())
+
+
+def _person_name(s: str) -> str:
+    """'GAETANO DI MAURO' -> 'Gaetano Di Mauro', 'NELSON PIQUET JR' -> 'Nelson Piquet Jr'."""
+    small = {'da', 'de', 'do', 'das', 'dos', 'e'}
+    return ' '.join(w.lower() if w.lower() in small and i else w.capitalize() for i, w in enumerate(str(s).split()))
+
+
+@lru_cache(maxsize=8)
+def _unconfigured_season(year: int, sig: tuple) -> SeasonConfig:
+    from sc_official import nice_name  # sc_official imports this module
+
+    earlier = [y for y in SEASONS if y < year]
+    base = SEASONS[max(earlier) if earlier else max(SEASONS)]
+    teams, drivers = dict(base.teams), dict(base.drivers)
+    team_to_make = dict(base.team_to_manufacturer)
+    # same spelling as the rest of the app for drivers already known
+    known = {_plain(n): n for s in SEASONS.values() for n in s.drivers.values()}
+
+    def driver(name):
+        return known.get(_plain(name), _person_name(name))
+
+    official = DATA_DIR / f'Y{year % 100}' / 'Official'
+    res_f, tot_f = official / 'results.csv', official / 'championship_totals.csv'
+    if res_f.exists():
+        res = pd.read_csv(res_f)
+        for car, name in zip(res['Car_ID'], res['Grid Name']):
+            if pd.notna(car) and isinstance(name, str):
+                drivers[int(car)] = driver(name.split(' / ')[0])
+    if tot_f.exists():
+        tot = pd.read_csv(tot_f)
+        d = tot[(tot['Championship'] == 'drivers') & tot['Car_ID'].notna()]
+        for car, name, team, make in zip(d['Car_ID'], d['Name'], d['Team'], d['Make']):
+            drivers[int(car)] = driver(name)
+            if isinstance(team, str):
+                teams[int(car)] = nice_name(team)
+                if isinstance(make, str):
+                    team_to_make[nice_name(team)] = make
+    present = set(drivers.values())
+    return SeasonConfig(
+        year=year, teams=teams, team_to_manufacturer=team_to_make, drivers=drivers, team_changes={},
+        colors_driver=base.colors_driver, colors_team=base.colors_team,
+        colors_manufacturer=base.colors_manufacturer, cores_personalizadas=base.cores_personalizadas,
+        team_car_colors=base.team_car_colors,
+        team_car_names={c: drivers.get(c, n) for c, n in base.team_car_names.items()},
+        default_drivers=[n for n in base.default_drivers if n in present],
+    )
 
 
 # ---------------------------------------------------------------------------

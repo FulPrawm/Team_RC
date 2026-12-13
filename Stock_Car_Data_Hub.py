@@ -1,4 +1,6 @@
-import os
+import re
+from pathlib import Path
+
 import streamlit as st
 
 from auth import require_password
@@ -13,16 +15,32 @@ require_password()
 # Imports (only after auth)
 # ======================================
 
-from Data.Y25.Stock_Car_2025_Race_Data import show as show_race_2025
-from Data.Y25.Stock_Car_2025_Practice_Data import show as show_practice_2025
-from Data.Y25.Stock_Car_2025_Round_Analysis import show as show_round_2025
-from Data.Y25.Stock_Car_2025_Season_Analysis import show as show_season_2025
-from Data.Y25.Stock_Car_2025_Season_Pace import show as show_pace_2025
-from Data.Y26.Stock_Car_2026_Race_Data import show as show_race_2026
-from Data.Y26.Stock_Car_2026_Practice_Data import show as show_practice_2026
-from Data.Y26.Stock_Car_2026_Round_Analysis import show as show_round_2026
-from Data.Y26.Stock_Car_2026_Season_Analysis import show as show_season_2026
-from Data.Y26.Stock_Car_2026_Season_Pace import show as show_pace_2026
+# One module per view, the same for every season: each one takes the year (see sc_shared.get_season).
+from Data.Y26.Stock_Car_2026_Race_Data import show as show_race
+from Data.Y26.Stock_Car_2026_Practice_Data import show as show_practice
+from Data.Y26.Stock_Car_2026_Round_Analysis import show as show_round
+from Data.Y26.Stock_Car_2026_Season_Pace import show as show_pace
+from Data.Y26.Stock_Car_2026_Championship_View import show as show_championship
+
+VIEWS = {
+    "Dados de Corrida": show_race,
+    "Dados de Treino": show_practice,
+    "Análise da Etapa": show_round,
+    "Ritmo da Temporada": show_pace,
+    "Championship View": show_championship,
+}
+
+
+def available_years() -> list[str]:
+    """Seasons with data in the repo: every Data/YXX folder with lap files or official documents.
+    A new season (e.g. Data/Y27, created by the data update) shows up on its own."""
+    data = Path(__file__).resolve().parent / "Data"
+    years = []
+    for d in data.glob("Y[0-9][0-9]"):
+        if (d / "Excel_Files").is_dir() or (d / "Official").is_dir():
+            years.append(2000 + int(re.sub(r"\D", "", d.name)))
+    return [str(y) for y in sorted(years)]
+
 
 # ======================================
 # Sidebar Configuration Panel
@@ -33,10 +51,10 @@ st.title("Sistema de Análise de Corridas")
 with st.sidebar:
     st.header("Configuração da Sessão")
 
-    year_options = ["Selecione um ano...", "2025", "2026"]
+    year_options = ["Selecione um ano...", *available_years()]
     selected_year = st.selectbox("Escolha o ano:", year_options)
 
-    session_options = ["Selecione uma sessão...", "Dados de Corrida", "Dados de Treino", "Análise da Etapa", "Análise da Temporada", "Ritmo da Temporada"]
+    session_options = ["Selecione uma sessão...", *VIEWS]
     selected_session = st.selectbox("Escolha a sessão:", session_options)
 
 # ======================================
@@ -50,26 +68,4 @@ elif selected_session == "Selecione uma sessão...":
     st.warning("Por favor, selecione um tipo de sessão.")
 
 else:
-    if selected_year == "2025":
-        if selected_session == "Dados de Corrida":
-            show_race_2025()
-        elif selected_session == "Dados de Treino":
-            show_practice_2025()
-        elif selected_session == "Análise da Etapa":
-            show_round_2025()
-        elif selected_session == "Análise da Temporada":
-            show_season_2025()
-        elif selected_session == "Ritmo da Temporada":
-            show_pace_2025()
-
-    elif selected_year == "2026":
-        if selected_session == "Dados de Corrida":
-            show_race_2026()
-        elif selected_session == "Dados de Treino":
-            show_practice_2026()
-        elif selected_session == "Análise da Etapa":
-            show_round_2026()
-        elif selected_session == "Análise da Temporada":
-            show_season_2026()
-        elif selected_session == "Ritmo da Temporada":
-            show_pace_2026()
+    VIEWS[selected_session](year=int(selected_year))
