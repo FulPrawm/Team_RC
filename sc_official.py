@@ -233,7 +233,7 @@ def points_per_race(official: dict, races: pd.DataFrame, year: int) -> pd.DataFr
     ch, res = official['champ'], official['results']
     drv = ch[(ch['Championship'] == 'drivers') & ch['Type'].isin(['race', 'pole']) & ch['Event'].isin(races['Race'])]
     drv = drv.groupby(['Event', 'Car_ID'], as_index=False)['Points'].sum()
-    started = res[res['Race'].isin(races['Race']) & (res['Status'] != 'Não largou')][['Race', 'Car_ID']]
+    started = res[res['Race'].isin(races['Race']) & res['Status'].notna() & (res['Status'] != 'Não largou')][['Race', 'Car_ID']]
     started = started.assign(Started=True)
     d = drv.merge(started, left_on=['Event', 'Car_ID'], right_on=['Race', 'Car_ID'], how='inner')
     names = driver_names(official, year)
