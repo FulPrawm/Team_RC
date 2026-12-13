@@ -7,7 +7,7 @@ st.subheader('Dados por Ano e Sessão')
 
 # Main data filtering information
 st.info(
-    "Nas páginas de Dados de Corrida, Dados de Treino, Análise da Etapa e Análise da Temporada, "
+    "Nas páginas de Dados de Corrida, Dados de Treino e Análise da Etapa, "
     "o **Filtro** está sempre ativo e é controlado por dois sliders:\n"
     "- **Volta mais rápida da sessão (%):** mantém apenas as voltas dentro dessa porcentagem "
     "acima da volta mais rápida da sessão (padrão: 3%).\n"
@@ -35,6 +35,8 @@ st.markdown("""
 Este painel fornece dados de desempenho de várias sessões de corrida, organizados por **ano** e tipo de sessão.
 
 Antes de acessar os dados de Corrida ou Treino, o usuário deve selecionar o **ano** desejado na barra lateral.
+Os anos aparecem sozinhos conforme existem dados no repositório (uma temporada nova, como 2027, entra assim que a
+atualização automática gravar os primeiros arquivos dela).
 
 Cada série de corrida tem uma página dedicada. Dados de uma série não podem ser analisados pela página de outra série.
 """)
@@ -55,7 +57,7 @@ with col2:
 
 # Optional section for explaining the charts
 with st.expander("Como interpretar os gráficos"):
-    st.write("- Todos os gráficos são baseados nos dados fornecidos pelo provedor de cronometragem da categoria (Chronon, no caso da Stock Car).")
+    st.write("- Todos os gráficos são baseados nos dados fornecidos pelo provedor de cronometragem da categoria (Stock Car: Chronon até 2025, Audace a partir de 2026).")
     st.write("- Os gaps são exibidos em deltas de tempo relativos à sessão.")
     st.write("- Linhas, cores, boxes e pontos representam pilotos individuais ou agrupamentos de dados.")
 
@@ -110,12 +112,12 @@ st.info(
     "- **Posições ganhas** e **Ritmo × pontos:** usam o grid e o resultado oficiais e os pontos do campeonato."
 )
 
-# Section for the Championship View page
-st.subheader("Página Championship View")
+# Section for the Championship View
+st.subheader("Championship View")
 st.info(
-    "A página **Championship View** mostra os campeonatos oficiais de montadoras, equipes e pilotos: classificação, "
-    "evolução prova a prova, pontos por prova e quem pontuou para cada marca.\n\n"
-    "Os dados oficiais (grids, resultados e campeonatos) ficam em `Data/Y26/Official`."
+    "Em **Escolha a sessão › Championship View**, aparecem os campeonatos oficiais de montadoras, equipes e pilotos "
+    "do ano escolhido: classificação, evolução prova a prova, pontos por prova e quem pontuou para cada marca.\n\n"
+    "Os dados oficiais (grids, resultados e campeonatos) ficam em `Data/YXX/Official` (por exemplo, `Data/Y26/Official`)."
 )
 
 # Section on how the data is updated
@@ -131,5 +133,10 @@ st.info(
     "**Manual:**\n"
     "1. `pip install pandas openpyxl pdfplumber`\n"
     "2. `python tools/update_official_data.py`\n"
-    "3. Faça commit das pastas novas em `Data/Y26`."
+    "3. Faça commit das pastas novas em `Data/YXX` (`Y26` para 2026, `Y27` para 2027...).\n\n"
+    "**Temporada nova:** o script usa a temporada mais recente listada na página inicial da Audace, então 2027 entra "
+    "sem mudar nada. Nomes, equipes e marcas vêm dos documentos oficiais e as cores de destaque são as da temporada "
+    "anterior; para ajustar (nomes como o app usa, troca de equipe no meio do ano, cores), acrescente a temporada em "
+    "`SEASONS`, no `sc_shared.py`. Para atualizar uma temporada anterior: `python tools/update_official_data.py "
+    "--year 2026 --skip-laps`."
 )

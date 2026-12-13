@@ -1,0 +1,109 @@
+Race,Document,Note
+ET01 R1,grid,#38 Perd0a4/ d05e/ 2302 5p 1o1s:2 7n:0o8 grid -troca de motor-Dec 01
+ET01 R1,grid,#4 Perda de 3 pos no grid -troca de motor-Dec 02
+ET01 R1,result,#18 ADVERTENCIA POR INCIDENTE #21
+ET01 R1,result,#30 - DRIVE THROUGH POR QUEIMA DE LARGADA
+ET01 R1,result,#44 - ADVERTÊNCIA POR INCIDENTE COM O #38
+ET01 R1,result,#73 - PENALIZADO EM 05 SEGUNDOS PELO INCIDENTE COM #95
+ET01 R1,result,#38 - PENALIZADO EM 10 SEGUNDOS PELO INCIDENTE COM #73
+ET01 R1,result,#7 - Penalizado com acréscimo de 20 seg pelo incidente com os carros #9 e #29 - Decisão 03
+ET02 R1,grid,#33 - PENALIZADO COM A PERDA DE 10 POSIÇÕES POR IRREGULARIDADE TECNICA - DECISÃO 01
+ET02 R1,result,"#29 - DRIVE THROUGH POR EXCESSO DE VELOCIDADE NO BOX (50,5 KM/H)"
+ET02 R1,result,"#7 - DRIVE THROUGH POR EXCESSO DE VELOCIDADE NO BOX (50,6 KM/H)"
+ET02 R1,result,#18 - DRIVE THROUGH POR EXCESSO DE VELOCIDADE NO BOX (50.2 KM/H)
+ET02 R1,result,#83 PENALIZADO COM ACRÉSCIMO DE 5 SEGUNDOS PELO INCIDENTE COM O CARRO #21 - DECISÃO 02
+ET02 R2,grid,#33 - PENALIZADO COM A PERDA DE 10 POSIÇÕES POR IRREGULARIDADE TECNICA - DECISÃO 01
+ET02 R2,result,#29 - ADVERTÊNCIA POR INCIDENTE COM O #88
+ET03 R2,result,#33 PENALIZADO ACRESCIMO 20 SEGUNDOS POR INCIDENTE COM #38 - DECISÃO 07
+ET03 R2,result,#88 PENALIZADO ACRESCIMO 20 SEGUNDOS POR INCIDENTE COM #44 - DECISÃO 08
+ET04 R1,grid,#88 - Penalizado com a perda de 10 posições - Dec. 02 - 3ª etapa
+ET04 R1,grid,#38 - Penalizado com a perda de 10 posições - Dec. 03 - 3ª etapa
+ET04 R1,result,#07 #33 #10 DRIVE THROUGH POR QUEIMA DE LARGADA
+ET04 R2,result,#90 ADVERTÊNCIA POR INCIDENTE COM #444
+ET04 R2,result,#444 - Penalizado com acréscimo de 20 segundos pelo incidente com carro #90 - Decisão 05
+ET04 R2,result,#44 - Desclassificado da prova pelo incidente com o carro #301 - Decisão 06
+ET04 R2,result,#0 - Penalizado com acréscimo de 20 segundos por não utilizar pit limit - Decisão 08
+ET04 R2,result,#38 - Penalizado com acréscimo de 20 segundos por não utilizar pit limit - Decisão 09
+ET05 R1,grid,#0 - Penalizado com a perda de 3 posições no grid por troca de motor - Decisão 01
+ET05 R1,result,#9 - DRIVE THROUGH POR QUEIMA DE LARGADA
+ET05 R1,result,#101 - Penalizado com acréscimo de 20 segundos por irregularidade no Pit - Decisão 02
+ET05 R2,result,#11 - DRIVE THROUGH POR QUEIMA DE LARGADA
+ET05 R2,result,#101 - Penalizado com acréscimo de 20 segundos pelo incidente com o carro #51 - Decisão 03
+ET05 R2,result,#101 - Penalizado com acréscimo de 20 segundos pelo incidente com o carro #29 - Decisão 04
+ET05 R2,result,#4 - Penalizado com acréscimo de 20 segundos por uso indevido do Push - Decisão 05
+ET06 R1,grid,#38 - Penalizado com a perda de 3 posições por troca de motor - Decisão 01
+ET06 R1,result,#18 - PENALIZADO EM 5 SEGUNDOS POR IRREGULARIDADE NO RETORNO A FASTLANE
+ET06 R2,grid,#121 - Penalizado com a perda de 3 posições por troca de motor - Decisão 03
+ET06 R2,result,#7 PENALIZADO EM 10 SEGUNDOS NA PARADA POR INCIDENTE COM #121
+ET06 R2,result,#4 - PENALIZADO EM 5 SEGUNDOS POR IRREGULARIDADE NO RETORNO A FASTLANE
+ET06 R2,result,#111 - DRIVE THROUGH POR EXCESSO DE VELOCIDADE NO BOX
+ET06 R2,result,#9 PENALIZADO EM 5 SEGUNDOS POR INCIDENTE COM #12
+ET06 R2,result,#12 - PENALIZADO COM ACRÉSCIMO DE 20 SEG POR USO INDEVIDO DO PUSH - DECISÃO 05
+ET06 R2,result,#51 - PENALIZADO COM ACRÉSCIMO DE 20 SEG POR USO INDEVIDO DO PUSH - DECISÃO 06
+ET06 R2,result,#444 - PENALIZADO COM ACRÉSCIMO DE 20 SEG POR USO INDEVIDO DO PUSH - DECISÃO 07
+ET06 R2,result,#44 - PENALIZADO COM ACRÉSCIMO DE 20 SEG POR USO INDEVIDO DO PIT LIMITER - DECISÃO 08
+ET07 R1,result,#83 PENALIZADO EM 5 SEGUNDOS NA PARADA POR INCIDENTE COM #11
+ET07 R1,result,#301 PENALIZADO EM 20 SEGUNDOS POR INCIDENTE COM #33
+ET07 R1,result,#18 - Penalizado com a perda de 10 pos na próxima prova da etapa seguinte - Decisão 01
+ET07 R2,result,#121 - DRIVE THROUGH PELO INCIDENTE COM #18 #19
+ET07 R2,result,#73 - Penalizado com acréscimo de 20 seg por uso indevido do push - Decisão 05
+ET08 R1,result,#121 - Excluido do evento pelo incidente com o carro #4 - Decisão 02
+ET08 R2,grid,#121 - Excluído do evento - Decisão 02
+ET08 R2,result,#44 ADVERTÊNCIA POR INCIDENTE COM #12
+ET08 R2,result,#444 - Penalizado com acréscimo de 20 seg pelo incidente com o carro #6 - Decisão 03
+ET09 R1,grid,#30 - Penalizado com a perda de 3 posições no grid - Decisão 01
+ET09 R1,result,#81 - PENALIZADO EM 5 SEGUNDOS PELO INCIDENTE COM #9
+ET09 R1,result,#301 ADVERTÊNCIA POR INCIDENTE COM #9
+ET09 R2,result,#51 ACRESCIMO DE 20 SEGUNDOS + MULTA PARA EQUIPE IRREGULARIDADE NA PARADA DE BOX
+ET09 R2,result,#44 EXCLUIDO POR NÃO REALIZAR PROCEDIMENTO OBRIGATÓRIO
+ET09 R2,result,#10 - Penalizado com acréscimo de 10 seg pelo incidente com #85 - Decisão 04
+ET10 R1,grid,"#05 - PENALIZADO EM 03 POSIÇÕES NO GRID POR EXCESSO DE VELOCIDADE EM BOX (52,5 KM/H)"
+ET10 R1,result,#70 - DRIVE THROUGH POR QUEIMA DE LARGADA
+ET10 R2,result,#4 - DRIVE THROUGH POR INCIDENTE COM #38
+ET10 R2,result,"#4 - DRIVE THROUGH POR EXCESSO POR EXCESSO DE VELOCIDADE EM BOX (54,3 KM/H)"
+ET10 R2,result,"#4 PENALIZADO COM ACRES DE 20 SEG POR EXCESSO DE VELOC. BOX (54,3 KM/H)"
+ET10 R2,result,POR NÃO CUMPRIR DRIVE THROUGH
+ET10 R2,result,#121 Penalizado com a perda de 10 (dez) posições no grid da próxima prova
+ET10 R2,result,da etapa seguinte em que participar - Decisão 4.
+ET10 R2,result,#101 Penalizado com a perda de 10 (dez) posições no grid da próxima prova
+ET10 R2,result,da etapa seguinte em que participar - Decisão 5
+ET10 R2,result,#11 Penalizado com o acréscimo de 20 (vinte) segundos
+ET10 R2,result,no tempo de prova incidente com #7 - Decisão 6
+ET11 R1,grid,#121 - perda de 10 posições- decisão 04 10ª etapa
+ET11 R1,grid,#101 - perda de 10 posições- decisão 05 10ª etapa
+ET11 R1,result,#18 - DRIVE THROUGH POR QUEIMA DE LARGADA
+ET11 R1,result,#38 ADV TRACK LIMITS CURVA 1
+ET11 R1,result,#444 ADV TRACK LIMITS CURVA 1
+ET11 R1,result,#10 #4 #0 #19 #12 #90 #51 #301 #6 DESCLASSIFICADOS POR NÃO CUMPRIR PROCEDIMENTO OBRIGATÓRIO NO INTER
+ET11 R1,result,#8 #73 DESCLASSIFICADOS POR NÃO CUMPRIR PROCEDIMENTO OBRIGATÓRIO NO INTERVALO PREVISTO
+ET11 R1,result,#21 PENALIZADO EM 5 SEGUNDOS POR INCIDENTE COM #83
+ET11 R1,result,#8 RETIFICAÇÃO DO TOTAL DO NÚMERO DE VOLTAS.
+ET11 R2,result,#8 - DRIVE THROUGH POR QUEIMA DE LARGADA
+ET11 R2,result,#19 #30 #101 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#38 DRIVE THHROUGH POR INCIDENTE COM #95
+ET11 R2,result,#85 ADV TRACK LIMITS CURVA 0
+ET11 R2,result,#101 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#4 #88 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#21 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#121 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#4 #101 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#8 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#38 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#10 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#85 #90 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#121 #301 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#29 #38 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#19 ADV TRACK LIMITS CURVA 1
+ET11 R2,result,#73 - Penalizado com o acréscimo de 5 segundos pelo incidente com o carro #18 - Decisão 10
+ET12 R1,result,#121 - PENALIZADO EM 05 SEG POR ULTRAPASSAGEM EM PITLANE
+ET12 R1,result,#9 - ADVERTÊNCIA POR INCIDENTE COM #95
+ET12 R1,result,#301 - Penalizado com acréscimo de 20 segundos por uso indevido do push - Decisão 01
+ET12 R1,result,#18 - Desclassificado da prova pelo incidente com o carro #0 - Decisão 02
+ET12 R2,result,#72 - ADVERTÊNCIA POR INCIDENTE COM #444
+ET12 R2,result,#72 - DRIVE THROUGH POR INCIDENTE COM #95
+ET12 R2,result,#121 - DRIVE THROUGH POR INCIDENTE COM #0
+ET12 R2,result,#18 - PENALIZADO EM 5 SEGUNDOS POR USO DE TRAÇADO NÃO OFICIAL E GANHO DE POSIÇÃO
+ET12 R2,result,#301 - PENALIZADO EM 10 SEGUNDOS POR ATRAPALHAR SAIDA DE BOX #101
+ET12 R2,result,#9 - DRIVE THROUGH POR INCIDENTE COM #90
+ET12 R2,result,#301 - DRIVE THROUGH POR INCIDENTE COM #4 E #101
+ET12 R2,result,#81 - ADVERTÊNCIA POR INCIDENTE COM #21
