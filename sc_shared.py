@@ -39,7 +39,11 @@ TEAMS_DICT: dict[int, str] = {
     7:  'Team RC',           38: 'Team RC',
     4:  'TMG Racing',        19: 'TMG Racing',
     6:  'Mercado Livre Racing Team', 24: 'Albatroz Racing',
-    72: 'Full Time GR'
+    72: 'Full Time GR',
+    300: 'Fittipaldi',                    # Caio Collet (ET12)
+    54: 'Mercado Livre Racing',           # Caio Chaves (ET04)
+    77: 'Scuderia Bandeiras',             # Christian Fittipaldi (ET03 shakedown)
+    26: 'SG28',                           # Rafael Martins (ET01 R2)
 }
 
 # Mid-season team changes: car -> [(first_round, last_round, team)].
@@ -48,6 +52,7 @@ TEAM_CHANGES: dict[int, list[tuple[int, int, str]]] = {
     8:   [(6, 99, 'Full Time Sports')],   # Rafael Suzuki (Scuderia Bandeiras until ET05)
     111: [(9, 99, 'Full Time Sports')],   # Rubens Barrichello (Scuderia Bandeiras Sports until ET08)
     24:  [(1, 2, 'SG28')],                # Pipe Bartz (Albatroz Racing from ET03)
+    33:  [(11, 99, 'Fittipaldi')],        # Nelson Piquet Jr (Scuderia Bandeiras until ET05, back at ET11)
 }
 
 TEAM_TO_MANUFACTURER: dict[str, str] = {
@@ -69,6 +74,8 @@ TEAM_TO_MANUFACTURER: dict[str, str] = {
     'Scuderia Bandeiras Sports':'Mitsubishi',
     'Sterling Racing':          'Mitsubishi',
     'Team RC':                  'Mitsubishi',
+    'Fittipaldi':               'Chevrolet',
+    'SG28':                     'Mitsubishi',
 }
 
 DRIVERS_DICT: dict[int, str] = {
@@ -89,7 +96,9 @@ DRIVERS_DICT: dict[int, str] = {
     111: 'Rubens Barrichello', 121: 'Felipe Baptista',
     293: 'Léo Reis',       301: 'Rafa Reis',
     444: 'Vicente Orige',   25: 'Tatiana Calderón',
-    72: 'Antonella Bassani'
+    72: 'Antonella Bassani', 300: 'Caio Collet',
+    54: 'Caio Chaves',     77: 'Christian Fittipaldi',
+    26: 'Rafael Martins',
 }
 
 # Colors for specific drivers / teams / manufacturers
@@ -151,6 +160,14 @@ TEAMS_DICT_2025: dict[int, str] = {
     7: 'FT Gazoo Racing', 9: 'FT Gazoo Racing', 72: 'FT Gazoo Racing',
     95: 'Scuderia Chiarelli', 0: 'Scuderia Chiarelli',
     6: 'A. Mattheis Motorsport',
+    25: 'Audace', 26: 'Audace',          # Renan Guerra, practice only (ET07, ET09, ET12)
+    77: 'Scuderia Bandeiras Sports',     # Christian Fittipaldi, practice only (ET12)
+}
+
+# Mid-season team changes of 2025: car -> [(first_round, last_round, team)]
+TEAM_CHANGES_2025: dict[int, list[tuple[int, int, str]]] = {
+    6:  [(1, 1, 'RTR Sport Team')],      # Hélio Castroneves (A. Mattheis Motorsport from ET03)
+    72: [(7, 7, 'FT Cavaleiro')],        # Antonella Bassani (FT Gazoo Racing at ET12)
 }
 
 TEAM_TO_MANUFACTURER_2025: dict[str, str] = {
@@ -170,6 +187,7 @@ TEAM_TO_MANUFACTURER_2025: dict[str, str] = {
     'Scuderia Bandeiras':        'Chevrolet',
     'Scuderia Chiarelli':        'Chevrolet',
     'A. Mattheis Motorsport':    'Chevrolet',
+    'Audace':                    'Toyota',
 }
 
 DRIVERS_DICT_2025: dict[int, str] = {
@@ -190,6 +208,8 @@ DRIVERS_DICT_2025: dict[int, str] = {
     95: 'Lucas Kohl',        0: 'Cacá Bueno',
     6: 'Hélio Castroneves',  72: 'Antonella Bassani',
     31: 'Marcos Regadas',
+    25: 'Renan Guerra',      26: 'Renan Guerra',
+    77: 'Christian Fittipaldi',
 }
 
 COLORS_DRIVER_2025: dict[str, tuple[str, str]] = {
@@ -253,7 +273,7 @@ SEASONS: dict[int, SeasonConfig] = {
         teams=TEAMS_DICT_2025,
         team_to_manufacturer=TEAM_TO_MANUFACTURER_2025,
         drivers=DRIVERS_DICT_2025,
-        team_changes={},
+        team_changes=TEAM_CHANGES_2025,
         colors_driver=COLORS_DRIVER_2025,
         colors_team=COLORS_TEAM_2025,
         colors_manufacturer=COLORS_MANUFACTURER,
