@@ -88,16 +88,27 @@ def _base_layout(fig: go.Figure, height: int, x_title: str = '', y_title: str = 
     return fig
 
 
+def _tick_color() -> str:
+    """Median/mean ticks: white on the dark theme (the default here), black on the light one."""
+    try:
+        return 'black' if st.context.theme.type == 'light' else 'white'
+    except Exception:
+        return 'white'
+
+
 def _strip_chart(df: pd.DataFrame, cat: str, val: str, order: list, hover_race: str,
                  x_title: str, x_max: float | None = None, x_min: float | None = None,
                  color_by: str | None = 'Manufacturer', ref_zero: bool = False) -> go.Figure:
-    """One dot per race for each row of `order`, and the median as a black tick."""
+    """One dot per race for each row of `order`, the median as a solid tick and the mean as a dashed one."""
     fig = go.Figure()
     d = df[df[cat].isin(order)].copy()
     lo = x_min if x_min is not None else d[val].min()
     hi = x_max if x_max is not None else d[val].max()
     d['x'] = d[val].clip(lower=lo, upper=hi)
     d['out'] = (d[val] > hi) | (d[val] < lo)
+    # numeric rows (first of `order` on top), so the ticks can span the row height
+    pos = {name: len(order) - 1 - i for i, name in enumerate(order)}
+    d['y'] = d[cat].map(pos)
     if color_by:
         groups = [(m, d[d[color_by] == m]) for m in S.MAKE_ORDER] + [('Outros', d[~d[color_by].isin(S.MAKE_ORDER)])]
     else:
@@ -111,23 +122,40 @@ def _strip_chart(df: pd.DataFrame, cat: str, val: str, order: list, hover_race: 
             if gg.empty:
                 continue
             fig.add_trace(go.Scatter(
-                x=gg['x'], y=gg[cat], mode='markers', name=name,
+                x=gg['x'], y=gg['y'], mode='markers', name=name,
                 legendgroup=name, showlegend=not out_flag,
                 marker=dict(size=9, color=color, symbol=sym, opacity=0.75,
                             line=dict(width=1.5 if out_flag else 1, color=color if out_flag else 'white')),
-                customdata=np.stack([gg[hover_race], gg[val]], axis=1),
-                hovertemplate='<b>%{y}</b><br>%{customdata[0]}: %{customdata[1]:.2f}<extra></extra>',
+                customdata=np.stack([gg[cat], gg[hover_race], gg[val]], axis=1),
+                hovertemplate='<b>%{customdata[0]}</b><br>%{customdata[1]}: %{customdata[2]:.2f}<extra></extra>',
             ))
-    med = d.groupby(cat)[val].median().reindex(order)
+    stats = d.groupby(cat)[val].agg(['median', 'mean']).reindex(order).dropna(how='all')
+    ys = stats.index.map(pos).to_numpy(dtype=float)
+    tick = _tick_color()
+    med_x = stats['median'].clip(lower=lo, upper=hi).to_numpy()
     fig.add_trace(go.Scatter(
-        x=med.clip(lower=lo, upper=hi).values, y=med.index, mode='markers', name='Mediana',
-        marker=dict(symbol='line-ns', size=18, line=dict(width=3, color='black')),
-        customdata=med.values,
-        hovertemplate='<b>%{y}</b><br>Mediana: %{customdata:.2f}<extra></extra>',
+        x=np.column_stack([med_x, med_x, np.full_like(med_x, np.nan)]).ravel(),
+        y=np.column_stack([ys - 0.38, ys + 0.38, np.full_like(ys, np.nan)]).ravel(),
+        mode='lines', name='Mediana', line=dict(color=tick, width=3), hoverinfo='skip',
+    ))
+    # one trace per row, so every dashed tick starts its dash pattern at the top
+    for i, (x, y) in enumerate(zip(stats['mean'].clip(lower=lo, upper=hi), ys)):
+        fig.add_trace(go.Scatter(
+            x=[x, x], y=[y - 0.38, y + 0.38], mode='lines', name='Média', legendgroup='Média',
+            showlegend=i == 0, line=dict(color=tick, width=2.5, dash='5px,3px'), hoverinfo='skip',
+        ))
+    # hover on the ticks: invisible point at the median of each row
+    fig.add_trace(go.Scatter(
+        x=stats['median'].clip(lower=lo, upper=hi), y=ys, mode='markers', showlegend=False,
+        marker=dict(size=14, color='rgba(0,0,0,0)'),
+        customdata=np.stack([stats.index, stats['median'], stats['mean']], axis=1),
+        hovertemplate='<b>%{customdata[0]}</b><br>Mediana: %{customdata[1]:.2f}<br>'
+                      'Média: %{customdata[2]:.2f}<extra></extra>',
     ))
     if ref_zero:
         fig.add_vline(x=0, line_dash='dash', line_color='gray', line_width=1)
-    fig.update_yaxes(categoryorder='array', categoryarray=list(reversed(order)))
+    fig.update_yaxes(tickmode='array', tickvals=list(pos.values()), ticktext=list(pos.keys()),
+                     range=[-0.6, len(order) - 0.4])
     return _base_layout(fig, height=max(320, 26 * len(order) + 90), x_title=x_title)
 
 
@@ -252,7 +280,8 @@ def show(year: int = 2026):
             n_top = min(30, len(sd))
             st.caption(
                 f'Os {n_top} pilotos com o melhor gap mediano: um ponto por corrida, colorido pela marca, e a '
-                'mediana como traço preto. Pontos mais espalhados = temporada menos constante. Pontos vazados '
+                'mediana como traço contínuo e a média como traço tracejado. Pontos mais espalhados = temporada '
+                'menos constante; a média longe da mediana indica corridas fora da curva. Pontos vazados '
                 'ficaram além da borda do gráfico.'
             )
             order = sd['Driver'].head(n_top).tolist()
@@ -366,7 +395,8 @@ def show(year: int = 2026):
                 'usando as voltas dentro do filtro 10%/5% e pelo menos 10 voltas. O valor é comparado com o carro '
                 'mediano da mesma corrida, em segundos a cada 10 voltas: **positivo = ficou mais lento que o '
                 'pelotão** com o passar das voltas (por exemplo, desgaste de pneu). Pista, combustível e safety car '
-                'afetam todos, então se cancelam. Um ponto por corrida; o traço preto é a mediana da temporada. '
+                'afetam todos, então se cancelam. Um ponto por corrida; o traço contínuo é a mediana da temporada e o '
+                'tracejado, a média. '
                 'Esta análise usa sempre o filtro 10%/5%, independentemente do filtro acima.'
             )
             pm = per_make.merge(races[['Race', 'Venue']], on='Race', how='left')
