@@ -65,7 +65,7 @@ ET01 R2,1,R2,24,FELIPE BARTZ,Mitsubishi,26,25,30,Classificado,29
 ET01 R2,1,R2,11,GAETANO DI MAURO,Mitsubishi,2,1,,Não classificado,20
 ET01 R2,1,R2,301,RAFAEL REIS,Toyota,32,31,,Não classificado,2
 ET01 R2,1,R2,97,BRUNA TOMASELLI,,34,33,,Não largou,
-ET01 R2,1,R2,26,,,,,,Não largou,0
+ET01 R2,1,R2,26,,,,,,Não classificado,4
 ET02 R1,2,R1,85,GUILHERME SALAS,Chevrolet,1,1,1,Classificado,28
 ET02 R1,2,R1,38,ZEZINHO MUGGIATI,Mitsubishi,4,4,2,Classificado,28
 ET02 R1,2,R1,19,FELIPE MASSA,Chevrolet,3,3,3,Classificado,28
@@ -700,11 +700,11 @@ ET12 R1,12,R1,27,RENAN GUERRA,Toyota,28,27,24,Classificado,19
 ET12 R1,12,R1,80,ALFREDINHO IBIAPINA,Toyota,33,32,25,Classificado,19
 ET12 R1,12,R1,8,RAFAEL SUZUKI,Chevrolet,16,15,26,Classificado,19
 ET12 R1,12,R1,22,ANDRE MORAES JR,Chevrolet,17,16,27,Classificado,16
-ET12 R1,12,R1,21,THIAGO CAMILO,Toyota,7,6,,Não largou,
-ET12 R1,12,R1,121,FELIPE BAPTISTA,Mitsubishi,9,8,,Não largou,
-ET12 R1,12,R1,33,NELSON PIQUET JR,Chevrolet,11,10,,Não largou,
-ET12 R1,12,R1,83,GABRIEL CASAGRANDE,Chevrolet,12,11,,Não largou,
-ET12 R1,12,R1,24,FELIPE BARTZ,Mitsubishi,30,29,,Não largou,
+ET12 R1,12,R1,21,THIAGO CAMILO,Toyota,7,6,,Não classificado,9
+ET12 R1,12,R1,121,FELIPE BAPTISTA,Mitsubishi,9,8,,Não classificado,9
+ET12 R1,12,R1,33,NELSON PIQUET JR,Chevrolet,11,10,,Não classificado,9
+ET12 R1,12,R1,83,GABRIEL CASAGRANDE,Chevrolet,12,11,,Não classificado,3
+ET12 R1,12,R1,24,FELIPE BARTZ,Mitsubishi,30,29,,Não classificado,3
 ET12 R2,12,R2,85,GUILHERME SALAS,Chevrolet,2,1,1,Classificado,30
 ET12 R2,12,R2,11,GAETANO DI MAURO,Mitsubishi,5,4,2,Classificado,30
 ET12 R2,12,R2,19,FELIPE MASSA,Chevrolet,12,11,3,Classificado,30
@@ -730,10 +730,10 @@ ET12 R2,12,R2,444,VICENTE ORIGE,Mitsubishi,28,27,22,Classificado,30
 ET12 R2,12,R2,301,RAFAEL REIS,Toyota,17,16,23,Classificado,29
 ET12 R2,12,R2,1,FELIPE FRAGA,Mitsubishi,7,6,24,Classificado,29
 ET12 R2,12,R2,24,FELIPE BARTZ,Mitsubishi,33,32,25,Classificado,26
-ET12 R2,12,R2,83,GABRIEL CASAGRANDE,Chevrolet,3,2,,Não largou,
-ET12 R2,12,R2,33,NELSON PIQUET JR,Chevrolet,4,3,,Não largou,
-ET12 R2,12,R2,0,CACA BUENO,Chevrolet,13,12,,Não largou,
-ET12 R2,12,R2,4,JULIO CAMPOS,Chevrolet,16,15,,Não largou,
-ET12 R2,12,R2,12,LUCAS FORESTI,Chevrolet,19,18,,Não largou,
-ET12 R2,12,R2,6,HELIO CASTRONEVES,Toyota,22,21,,Não largou,
-ET12 R2,12,R2,22,ANDRE MORAES JR,Chevrolet,32,31,,Não largou,
+ET12 R2,12,R2,83,GABRIEL CASAGRANDE,Chevrolet,3,2,,Não classificado,7
+ET12 R2,12,R2,33,NELSON PIQUET JR,Chevrolet,4,3,,Não classificado,10
+ET12 R2,12,R2,0,CACA BUENO,Chevrolet,13,12,,Não largou,0
+ET12 R2,12,R2,4,JULIO CAMPOS,Chevrolet,16,15,,Não largou,0
+ET12 R2,12,R2,12,LUCAS FORESTI,Chevrolet,19,18,,Não largou,0
+ET12 R2,12,R2,6,HELIO CASTRONEVES,Toyota,22,21,,Não classificado,20
+ET12 R2,12,R2,22,ANDRE MORAES JR,Chevrolet,32,31,,Não classificado,17
