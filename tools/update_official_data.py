@@ -658,9 +658,13 @@ def parse_championship(path: Path, kind: str, races_per_round: dict | None = Non
                 text, red, green = _cell_text(chars, k['center'] - half, k['center'] + half)
                 events.append({**rec, 'Round': k['round'], 'Event': race_id(k['round'], k['tag']), 'Type': 'race',
                                'Raw': text, 'Points': _num(text) or 0, 'Discarded': red, 'Locked': green})
-            # pole points: the column just before each round's first race; they count for race 1
+            # pole points: the column just before each round's first race; they count for race 1.
+            # In the final standings the discards column sits before the last round (no pole column there
+            # in the teams' table), so a window that reaches the discards column is not a pole column.
             for k in [k for k in rounds if k['tag'] in ('R1', 'ES') and has_pole]:
                 lo, hi = k['center'] - half - 16, k['center'] - half
+                if dsc_x and lo - 2 <= dsc_x <= hi + 2:
+                    continue
                 text, red, green = _cell_text(chars, lo, hi)
                 if _num(text):
                     events.append({**rec, 'Round': k['round'], 'Event': race_id(k['round'], k['tag']), 'Type': 'pole',
@@ -669,7 +673,23 @@ def parse_championship(path: Path, kind: str, races_per_round: dict | None = Non
             tot_text, _, _ = _cell_text(chars, (total_x or last_x + 30) - 14, (total_x or last_x + 30) + 14)
             dsc_text = _cell_text(chars, dsc_x - 7, dsc_x + 7)[0] if dsc_x else ''
             totals.append({**rec, 'Discards': _num(dsc_text) or 0, 'Total': _num(tot_text)})
+            _fill_overflow(events, totals[-1])
     return events, totals
+
+
+def _fill_overflow(events: list[dict], total: dict) -> None:
+    """A cell printed as '##' (number too wide for the column, e.g. 114 in the teams' table): when it is the
+    only one in its row, its points are what is missing from the printed total."""
+    row = [e for e in events if e['Pos'] == total['Pos'] and e.get('Name') == total.get('Name')]
+    hidden = [e for e in row if '#' in str(e['Raw'])]
+    if len(hidden) != 1 or total['Total'] is None:
+        return
+    e = hidden[0]
+    kept = sum(x['Points'] for x in row if x is not e and not x['Discarded'])
+    gone = sum(x['Points'] for x in row if x is not e and x['Discarded'])
+    missing = (total['Total'] - kept) if not e['Discarded'] else (total['Discards'] - gone)
+    if missing >= 0:
+        e['Points'] = missing
 
 
 # ---------------------------------------------------------------------------
@@ -752,6 +772,10 @@ def build_official(year: int, seed: str, cache: Path, out_dir: Path, log: dict) 
             continue
         sources.append({'Race': '', 'Document': f'championship {kind}', 'URL': champ_urls[name]})
         ev, tot = parse_championship(fn, kind, races_per_round)
+        for e in ev:
+            if '#' in str(e['Raw']):
+                log['official'].append(f"Campeonato de {name.lower()}: {e['Name']} na {e['Event']} veio como '##' no "
+                                       f"PDF; usei {e['Points']:.0f} pontos, o que falta para o total impresso")
         for e in ev:
             e['Championship'] = kind
         for t in tot:
