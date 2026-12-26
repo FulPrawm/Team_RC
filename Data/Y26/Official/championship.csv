@@ -830,7 +830,7 @@ Pos,Make,Car_ID,Name,Team,Round,Event,Type,Raw,Points,Discarded,Locked,Champions
 2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,11,ET11 R1,race,56,56,False,False,teams
 2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,11,ET11 R2,race,55,55,False,False,teams
 2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,12,ET12 R1,race,68,68,False,False,teams
-2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,12,ET12 R2,race,##,114,False,False,teams
+2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,12,ET12 R2,race,114,114,False,False,teams
 2,Chevrolet,,VALDA-CAVALEIRO SPORTS,,3,ET03 R1,pole,2,2,False,False,teams
 3,Chevrolet,,TIME LUBRAX TMG,,1,ET01 R1,race,56,56,False,False,teams
 3,Chevrolet,,TIME LUBRAX TMG,,1,ET01 R2,race,125,125,False,False,teams
